@@ -1,0 +1,7 @@
+# Paid tools and Patreon packs are never uploaded
+_private/
+packs/
+_test_lib/
+*.part
+*.toe
+Backup/

@@ -1,0 +1,88 @@
+{
+  "name": "PO Tools",
+  "author": "Pao Olea",
+  "updated": "2026-12-05",
+  "release": "v0.1",
+  "tools": [
+    {
+      "id": "PO_DOF",
+      "name": "DOF",
+      "version": "0.3",
+      "tier": "patreon",
+      "file": "PO_DOF.tox",
+      "description_en": "Depth of field with bokeh",
+      "description_es": "Profundidad de campo con bokeh",
+      "sha256": "5fdf58a2af52356d50ca361cf5b089b2bb280c20d4554a2fe3b82da4d2fb7b6f",
+      "td_build": "2025.33230"
+    },
+    {
+      "id": "PO_Glass",
+      "name": "Glass",
+      "version": "0.2",
+      "tier": "patreon",
+      "file": "PO_Glass.tox",
+      "description_en": "Glass refraction: shape, optics and depth",
+      "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
+      "sha256": "2586dafa2df95619f0187ddbd489fd2ec4abd6529a1a5ad8cebd7e3afbb2700c",
+      "td_build": "2025.33230"
+    },
+    {
+      "id": "PO_Movie",
+      "name": "Movie",
+      "version": "0.2",
+      "tier": "patreon",
+      "file": "PO_Movie.tox",
+      "description_en": "Film look: grade, halation, lens and frame",
+      "description_es": "Look de cine: color, halación, lente y formato",
+      "sha256": "1cb8fca26dd39ae53503b45664dba58a65f59431441630283922e64e1ed2ff7f",
+      "td_build": "2025.33230"
+    },
+    {
+      "id": "PO_Shots",
+      "name": "Shots",
+      "version": "0.1",
+      "tier": "patreon",
+      "file": "PO_Shots.tox",
+      "description_en": "Camera shots: cues, playback and curves",
+      "description_es": "Planos de cámara: cues, reproducción y curvas",
+      "sha256": "baf5a5cb9509d6183f109a5d593f0d0537be821a7efaf759c736e80741a61d3b",
+      "td_build": "2025.33230"
+    },
+    {
+      "id": "PO_LensFX",
+      "name": "Lens FX",
+      "version": "0.1",
+      "tier": "free",
+      "file": "PO_LensFX.tox",
+      "description_en": "Bloom, flares, vignette and grain",
+      "description_es": "Bloom, destellos, viñeta y grano",
+      "sha256": "d2c05936961b183aab526c1e30724179452190640b05e890ee8d4dab6d1ac4bf",
+      "td_build": "2025.33230",
+      "url": "tools/PO_LensFX.tox"
+    },
+    {
+      "id": "PO_Palette",
+      "name": "Palette",
+      "version": "0.1",
+      "tier": "free",
+      "file": "PO_Palette.tox",
+      "description_en": "Extract a color palette from an image",
+      "description_es": "Extrae la paleta de colores de una imagen",
+      "sha256": "32e5bf0c17b91c260775db45edfe202041587bb52fff6f4320f482818b7269d6",
+      "td_build": "2025.33230",
+      "url": "tools/PO_Palette.tox"
+    },
+    {
+      "id": "PO_Particles_POP",
+      "name": "Particles",
+      "version": "0.1",
+      "tier": "free",
+      "file": "PO_Particles_POP.tox",
+      "description_en": "POP particles for your creature",
+      "description_es": "Partículas POP para tu criatura",
+      "sha256": "6484af8036536b080b5995e71d26a67ea3a1d19b2e1b563123ff4bf3c6ad7374",
+      "td_build": "2025.33230",
+      "url": "tools/PO_Particles_POP.tox"
+    }
+  ]
+}
