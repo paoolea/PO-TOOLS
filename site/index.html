@@ -4,64 +4,158 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PO Tools · TouchDesigner tools by Pao Olea</title>
-<meta name="description" content="Native TouchDesigner post-processing and creative tools by Pao Olea. Install and update from TouchDesigner.">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Native TouchDesigner post-processing tools by Pao Olea: depth of field, glass, film look, lens FX, particles, camera shots and palettes. Install and update from inside TouchDesigner.">
+<meta property="og:title" content="PO Tools · TouchDesigner tools by Pao Olea">
+<meta property="og:description" content="Make your render feel alive. DOF, Glass, Movie, Lens FX, Particles, Shots and Palette for TouchDesigner.">
+<meta property="og:image" content="https://tools.paoolea.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-<main>
-<header>
-  <div class="logo"><b>PO</b> Tools <span>by Pao Olea</span></div>
-  <div class="lang"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-es" onclick="setLang('es')">ES</button></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="/"><span class="mark">PO</span>PO Tools</a>
+  <div class="links">
+    <a href="#pipeline"><span class="en">Pipeline</span><span class="es">Flujo</span></a>
+    <a href="#tools"><span class="en">Tools</span><span class="es">Herramientas</span></a>
+    <a href="#install"><span class="en">Install</span><span class="es">Instalar</span></a>
+    <a href="#patreon">Patreon</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <div class="right">
+    <div class="lang"><button data-lang="en">EN</button><button data-lang="es">ES</button></div>
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="en">Download</span><span class="es">Descargar</span></a>
+  </div>
+</div></nav>
+
+<header class="hero">
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="kicker mono"><i></i><span class="en">TouchDesigner tools · by Pao Olea</span><span class="es">Herramientas para TouchDesigner · por Pao Olea</span></div>
+    <h1 class="en" data-split><span class="line">Make your</span><span class="line ind">render <span class="stroke">feel</span></span><span class="line">alive.</span></h1>
+    <h1 class="es" data-split><span class="line">Haz que tu</span><span class="line ind">render se</span><span class="line"><span class="stroke">sienta</span> vivo.</span></h1>
+    <div class="hero-grid">
+      <div class="meta rv" data-d=".5">
+        <div class="mono dim">( 01 ) <span class="en">Native · GPU · Bilingual</span><span class="es">Nativas · GPU · Bilingües</span></div>
+        <p><span class="en">Depth of field, glass, film look, lens light, particles and camera shots. Install and update them from inside TouchDesigner.</span><span class="es">Profundidad de campo, vidrio, look de cine, luz de lente, partículas y planos de cámara. Se instalan y actualizan desde dentro de TouchDesigner.</span></p>
+      </div>
+      <div class="cta rv" data-d=".6">
+        <a class="btn solid" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span class="en">Get PO Tools free</span><span class="es">Descargar gratis</span></a>
+        <a class="btn line" href="#tools"><span class="en">See the tools</span><span class="es">Ver herramientas</span></a>
+      </div>
+      <div class="coords rv" data-d=".7">
+        <div class="mono dim"><span class="en">In the box</span><span class="es">En la caja</span></div>
+        <div class="big"><b data-count="8">08</b> <span class="en">tools</span><span class="es">piezas</span><br><b data-count="4">04</b> <span class="en">free</span><span class="es">gratis</span></div>
+      </div>
+    </div>
+  </div>
 </header>
 
-<section class="hero">
-  <h1><span class="en">Native TouchDesigner tools for post-processing and creative work.</span><span class="es">Herramientas nativas de TouchDesigner para post-procesamiento y trabajo creativo.</span></h1>
-  <p><span class="en">Lightweight and GPU-friendly, with a bilingual interface. Install, update and add them to any network from inside TouchDesigner.</span><span class="es">Livianas y pensadas para GPU, con interfaz bilingüe. Se instalan, actualizan y agregan a cualquier red desde dentro de TouchDesigner.</span></p>
-  <a class="btn" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">⬇ <span class="en">Download PO_Tools.tox</span><span class="es">Descargar PO_Tools.tox</span></a>
-  <a class="btn ghost" href="https://www.patreon.com/pao_olea"><span class="en">Patreon tools</span><span class="es">Herramientas de Patreon</span></a>
+<section class="wrap" style="padding-bottom:40px">
+  <div class="rv" id="heroBA"></div>
+  <div class="mono dim" style="display:flex;justify-content:space-between;margin-top:12px;gap:12px">
+    <span><span class="en">Drag to compare</span><span class="es">Arrastra para comparar</span></span>
+    <span>Render TOP → DOF → Glass → Movie → Lens FX</span>
+  </div>
 </section>
 
-<h2><span class="en">TOOLS</span><span class="es">HERRAMIENTAS</span></h2>
-<div class="grid" id="tools"><p class="dim"><span class="en">Loading tools…</span><span class="es">Cargando herramientas…</span></p></div>
+<div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
-<h2><span class="en">INSTALL</span><span class="es">INSTALAR</span></h2>
-<div class="box"><ol>
-  <li><span class="en">Download <a href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">PO_Tools.tox</a> and drag it into the root (<code>/</code>) of your project.</span><span class="es">Descarga <a href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">PO_Tools.tox</a> y arrástralo a la raíz (<code>/</code>) de tu proyecto.</span></li>
-  <li><span class="en">The PO Bar appears in TouchDesigner’s top bar and the installer opens.</span><span class="es">La PO Bar aparece en la barra superior de TouchDesigner y se abre el instalador.</span></li>
-  <li><span class="en">Tick the tools you want and press <b>Install selected</b>.</span><span class="es">Marca las herramientas que quieres y presiona <b>Install selected</b>.</span></li>
-  <li><span class="en">In any network, press <b>+</b> on the PO Bar and click a tool to add it.</span><span class="es">En cualquier red, presiona <b>+</b> en la PO Bar y haz clic en una herramienta para agregarla.</span></li>
-</ol></div>
+<!-- Flujo: el diagrama isométrico -->
+<section class="pipe" id="pipeline">
+  <div class="stage" id="stage">
+    <div class="head"><div class="wrap">
+      <div>
+        <div class="mono dim">( 02 ) <span class="en">How it works</span><span class="es">Cómo funciona</span></div>
+        <h2 style="margin-top:14px"><span class="en">Everything starts at your Render TOP.</span><span class="es">Todo parte en tu Render TOP.</span>
+          <small><span class="en">Stack the tools in this order. Each one is a box you connect.</span><span class="es">Conecta las herramientas en este orden. Cada una es una caja.</span></small></h2>
+      </div>
+    </div></div>
+    <svg class="arcs" id="arcs"><defs><linearGradient id="arcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3e0a3" stop-opacity=".05"/><stop offset=".5" stop-color="#cfd8d3" stop-opacity=".55"/><stop offset="1" stop-color="#e8efe9" stop-opacity=".9"/></linearGradient></defs></svg>
+    <div class="stack" id="stack"></div>
+    <div class="labels" id="plabels"></div>
+    <div class="side" id="sideShots"><a href="/tools/shots"><div class="t">SHOTS<small><span class="en">Moves the camera and every effect, shot by shot</span><span class="es">Mueve la cámara y cada efecto, plano a plano</span></small></div></a></div>
+    <div class="side" id="sidePal"><a href="/tools/palette"><div class="t">PALETTE<small><span class="en">Takes the colors of your output back to your design</span><span class="es">Lleva los colores de tu salida de vuelta a tu diseño</span></small></div></a></div>
+    <div class="hint mono dim"><span class="en">Scroll</span><span class="es">Scroll</span> ↓</div>
+  </div>
+</section>
 
-<h2>PATREON</h2>
-<div class="box">
-  <p class="first"><span class="en">DOF, Glass, Movie and Shots are for Patreon members from the <b>Adventurer</b> tier up. In the installer press <b>Sign in with Patreon</b>, sign in in your browser and install them like the free ones.</span><span class="es">DOF, Glass, Movie y Shots son para mecenas de Patreon desde el nivel <b>Adventurer</b>. En el instalador presiona <b>Sign in with Patreon</b>, entra en tu navegador e instálalas igual que las gratis.</span></p>
-  <ul>
-    <li><span class="en">Access lasts 14 days, then sign in again with one click.</span><span class="es">El acceso dura 14 días; después vuelves a entrar con un clic.</span></li>
-    <li><span class="en">Installed tools keep working if your membership ends; new downloads and updates need an active membership.</span><span class="es">Las herramientas instaladas siguen funcionando si terminas tu membresía; las descargas nuevas y las actualizaciones necesitan una membresía activa.</span></li>
-  </ul>
-  <a class="btn ghost" href="https://www.patreon.com/pao_olea"><span class="en">Join on Patreon</span><span class="es">Únete en Patreon</span></a>
-</div>
+<section class="sec" id="tools">
+  <div class="wrap">
+    <div class="shead">
+      <div class="idx mono dim">( 03 ) <span class="en">The tools</span><span class="es">Las herramientas</span></div>
+      <h2 class="rv"><span class="en">Eight tools, one look.</span><span class="es">Ocho herramientas, un look.</span></h2>
+      <p class="rv"><span class="en">Hover an image to see the render before the tool. Open a tool to see all its styles and controls.</span><span class="es">Pasa el mouse sobre una imagen para ver el render antes de la herramienta. Abre una para ver todos sus estilos y controles.</span></p>
+    </div>
+    <div id="toolList"></div>
+  </div>
+</section>
 
-<h2>PO BAR</h2>
-<div class="box"><ul>
-  <li><span class="en">Click an icon: open the tool’s panel.</span><span class="es">Clic en un icono: abre el panel de la herramienta.</span></li>
-  <li><span class="en">Right-click: turn the tool on / off (green = on).</span><span class="es">Clic derecho: activa / desactiva la herramienta (verde = activa).</span></li>
-  <li><span class="en"><b>+</b>: add a tool from your library to the network you are looking at.</span><span class="es"><b>+</b>: agrega una herramienta de tu librería a la red que estás mirando.</span></li>
-  <li><span class="en">Download icon: open the installer. <b>Hub</b>: all tools in one window.</span><span class="es">Icono de descarga: abre el instalador. <b>Hub</b>: todas las herramientas en una ventana.</span></li>
-</ul></div>
+<section class="sec" id="install" style="padding-top:40px">
+  <div class="wrap">
+    <div class="shead">
+      <div class="idx mono dim">( 04 ) <span class="en">Install</span><span class="es">Instalar</span></div>
+      <h2 class="rv"><span class="en">Three steps. No folders to manage.</span><span class="es">Tres pasos. Sin carpetas que ordenar.</span></h2>
+      <p class="rv"><span class="en">TouchDesigner 2025.33230 or newer · tested on Windows.</span><span class="es">TouchDesigner 2025.33230 o más nuevo · probado en Windows.</span></p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h4><span class="en">Download</span><span class="es">Descarga</span></h4><p><span class="en">Get <code>PO_Tools.tox</code> and drag it into the root of your project.</span><span class="es">Baja <code>PO_Tools.tox</code> y arrástralo a la raíz de tu proyecto.</span></p></div>
+      <div class="step rv" data-d=".1"><div class="n">02</div><h4><span class="en">Pick your tools</span><span class="es">Elige tus herramientas</span></h4><p><span class="en">The installer opens. Tick the tools you want and press <b>Install selected</b>. Patreon members press <b>Sign in with Patreon</b> first.</span><span class="es">Se abre el instalador. Marca las herramientas y presiona <b>Install selected</b>. Si eres mecenas, presiona antes <b>Sign in with Patreon</b>.</span></p></div>
+      <div class="step rv" data-d=".2"><div class="n">03</div><h4><span class="en">Use them anywhere</span><span class="es">Úsalas donde quieras</span></h4><p><span class="en">Press <b>+</b> on the PO Bar in the top bar and click a tool to add it to the network you are looking at.</span><span class="es">Presiona <b>+</b> en la PO Bar de la barra superior y haz clic en una herramienta para agregarla a la red que estás mirando.</span></p></div>
+    </div>
+    <div class="shot clip"><img src="/img/ui_installer.webp" alt="PO Tools installer inside TouchDesigner" loading="lazy" width="1200" height="740"></div>
+  </div>
+</section>
 
-<h2><span class="en">REQUIREMENTS</span><span class="es">REQUISITOS</span></h2>
-<p>TouchDesigner 2025.33230+ · <span class="en">tested on Windows</span><span class="es">probado en Windows</span></p>
+<section class="sec" id="patreon" style="padding-top:40px">
+  <div class="wrap">
+    <div class="pat-box rv">
+      <div>
+        <div class="mono dim">( 05 ) Patreon</div>
+        <h2 style="margin-top:16px"><span class="en">Get the full kit<br>on Patreon.</span><span class="es">Llévate el kit<br>completo en Patreon.</span></h2>
+        <p><span class="en">DOF, Glass, Movie and Shots are for members from the <b>Adventurer</b> tier up. Sign in once from the installer and they download like the free ones. You also support new tools and tutorials.</span><span class="es">DOF, Glass, Movie y Shots son para mecenas desde el nivel <b>Adventurer</b>. Entras una vez desde el instalador y se descargan igual que las gratis. Además apoyas nuevas herramientas y tutoriales.</span></p>
+        <div class="cta"><a class="btn solid" href="https://www.patreon.com/pao_olea"><span class="en">Join on Patreon</span><span class="es">Únete en Patreon</span></a><a class="btn line" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="en">Start with the free tools</span><span class="es">Empieza con las gratis</span></a></div>
+      </div>
+      <ul id="tierList"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:40px">
+  <div class="wrap faq">
+    <div><div class="mono dim">( 06 ) FAQ</div><h2 class="rv" style="margin-top:16px"><span class="en">Quick<br>answers</span><span class="es">Respuestas<br>rápidas</span></h2></div>
+    <div class="acc-list">
+      <div class="acc-item"><button aria-expanded="false"><span><span class="en">Can I use the tools in paid work?</span><span class="es">¿Puedo usarlas en trabajos pagados?</span></span><i class="pm"></i></button><div class="acc-body"><div><span class="en">Yes. Use them in installations, live shows, music videos, client work, social media and classes, and sell what you make. You can't share or resell the tools themselves.</span><span class="es">Sí. Úsalas en instalaciones, shows en vivo, videoclips, trabajos para clientes, redes y clases, y vende lo que hagas. No puedes compartir ni revender las herramientas.</span> <a class="acc" href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="en">Read the license</span><span class="es">Leer la licencia</span></a></div></div></div>
+      <div class="acc-item"><button aria-expanded="false"><span><span class="en">What happens if my Patreon membership ends?</span><span class="es">¿Qué pasa si termina mi membresía de Patreon?</span></span><i class="pm"></i></button><div class="acc-body"><div><span class="en">Tools you already installed keep working. New downloads and updates need an active membership.</span><span class="es">Las herramientas que ya instalaste siguen funcionando. Las descargas nuevas y las actualizaciones necesitan una membresía activa.</span></div></div></div>
+      <div class="acc-item"><button aria-expanded="false"><span><span class="en">Which TouchDesigner version do I need?</span><span class="es">¿Qué versión de TouchDesigner necesito?</span></span><i class="pm"></i></button><div class="acc-body"><div><span class="en">TouchDesigner 2025.33230 or newer. Particles uses POPs. Tested on Windows.</span><span class="es">TouchDesigner 2025.33230 o más nuevo. Particles usa POPs. Probado en Windows.</span></div></div></div>
+      <div class="acc-item"><button aria-expanded="false"><span><span class="en">How do I update a tool?</span><span class="es">¿Cómo actualizo una herramienta?</span></span><i class="pm"></i></button><div class="acc-body"><div><span class="en">Open the installer from the PO Bar, press the reload icon and then <b>Update all</b>.</span><span class="es">Abre el instalador desde la PO Bar, presiona el icono de recarga y luego <b>Update all</b>.</span></div></div></div>
+      <div class="acc-item"><button aria-expanded="false"><span><span class="en">Are the panels in Spanish?</span><span class="es">¿Los paneles están en español?</span></span><i class="pm"></i></button><div class="acc-body"><div><span class="en">Every panel has an English / Español switch.</span><span class="es">Cada panel tiene un selector English / Español.</span></div></div></div>
+    </div>
+  </div>
+</section>
 
 <footer>
-  <span>© <span id="year">2026</span> Pao Olea</span>
-  <a href="https://www.paoolea.com">paoolea.com</a>
-  <a href="https://github.com/paoolea/PO-TOOLS">GitHub</a>
-  <a href="https://www.patreon.com/pao_olea">Patreon</a>
-  <a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW">PayPal</a>
-  <a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="en">License</span><span class="es">Licencia</span></a>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="#tools"><span class="en">Tools</span><span class="es">Herramientas</span></a><a href="#install"><span class="en">Install</span><span class="es">Instalar</span></a><a href="#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="en">Support</span><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS">GitHub</a></div>
+      <div class="c"><span class="mono dim"><span class="en">Legal</span><span class="es">Legal</span></span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="en">License</span><span class="es">Licencia</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">PO TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
 </footer>
-</main>
-<script src="app.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/home.js"></script>
 </body>
 </html>

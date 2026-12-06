@@ -1,0 +1,2 @@
+/tools/:slug  /tool  200
+/tools/:slug/  /tool  200
