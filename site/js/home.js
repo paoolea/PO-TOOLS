@@ -224,7 +224,7 @@
     PO.magnetic();
   }
 
-  document.getElementById('heroBA').innerHTML = PO.baHTML('/img/v_normal.webp', '/img/v_full.webp', 'Render TOP', 'PO Tools');
+  document.getElementById('heroBA').innerHTML = PO.baHTML('/img/l_render.webp', '/img/l_movie.webp', 'Render TOP', 'PO Tools');
   PO.beforeAfter(document.querySelector('#heroBA .ba'));
 
   // todo se arma debajo del velo; recién cuando la página tiene su alto final, se muestra
