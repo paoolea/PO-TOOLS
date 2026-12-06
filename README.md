@@ -4,6 +4,12 @@
 
 **Herramientas nativas para TouchDesigner de Pao Olea**: post-procesamiento y flujo creativo, livianas y pensadas para GPU, con interfaz bilingüe (EN / ES).
 
+<p align="center">
+  <a href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-PO__Tools.tox-B3E0A3?style=for-the-badge&labelColor=0E0E0E" alt="Download PO_Tools.tox" height="44"></a>
+</p>
+
+<p align="center"><b><a href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">Download PO_Tools.tox</a></b> · drag it into the root (<code>/</code>) of your TouchDesigner project<br>arrástralo a la raíz (<code>/</code>) de tu proyecto de TouchDesigner</p>
+
 ---
 
 ## Tools · Herramientas
@@ -26,7 +32,7 @@ Las herramientas de Patreon no están en este repositorio: los mecenas las insta
 
 ## Install (English)
 
-1. Download **`PO_Tools.tox`** from this repository.
+1. Download **[`PO_Tools.tox`](https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox)** (click, it downloads directly).
 2. Drag it into the **root** of your TouchDesigner project (`/`).
 3. The **PO Bar** appears in TouchDesigner's top bar (next to *New Layout*).
 4. The **installer** opens by itself the first time. Later, open it with the **download icon** on the PO Bar, or with **Open installer** on the `/PO_Tools` parameters.
@@ -50,7 +56,7 @@ If you have a Patreon pack (`.zip`), you can also use **Install from file**.
 
 ## Instalación (Español)
 
-1. Descarga **`PO_Tools.tox`** desde este repositorio.
+1. Descarga **[`PO_Tools.tox`](https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox)** (clic y se descarga directo).
 2. Arrástralo a la **raíz** de tu proyecto de TouchDesigner (`/`).
 3. La **PO Bar** aparece en la barra superior de TouchDesigner (junto a *New Layout*).
 4. El **instalador** se abre solo la primera vez. Después lo abres con el **icono de descarga** de la PO Bar, o con **Open installer** en los parámetros de `/PO_Tools`.
