@@ -19,8 +19,8 @@
 | **Movie** | Film look: grade, halation, lens and frame | Look de cine: color, halación, lente y formato | Patreon |
 | **Shots** | Camera shots: cues, playback and curves | Planos de cámara: cues, reproducción y curvas | Patreon |
 
-Patreon tools are not in this repository. They come in the PO Tools pack for Patreon members.
-Las herramientas de Patreon no están en este repositorio: vienen en el pack PO Tools para mecenas de Patreon.
+Patreon tools are not in this repository: Patreon members install them from the installer with **Sign in with Patreon**.
+Las herramientas de Patreon no están en este repositorio: los mecenas las instalan desde el instalador con **Sign in with Patreon**.
 
 ---
 
@@ -29,20 +29,23 @@ Las herramientas de Patreon no están en este repositorio: vienen en el pack PO 
 1. Download **`PO_Tools.tox`** from this repository.
 2. Drag it into the **root** of your TouchDesigner project (`/`).
 3. The **PO Bar** appears in TouchDesigner's top bar (next to *New Layout*).
-4. The **installer** opens by itself the first time (later: click the download icon on the PO Bar). It connects to this repository and lists the tools.
-5. Go to the network where you want the tools, tick them and press **Install selected**. They are downloaded, checked (sha256), saved in your user palette folder (`Derivative/Palette/PO_Tools`) and added to that network.
-6. Later, in any other network, press **+** on the PO Bar and click a tool to add it there.
+4. The **installer** opens by itself the first time. Later, open it with the **download icon** on the PO Bar, or with **Open installer** on the `/PO_Tools` parameters.
+5. Tick the tools you want and press **Install selected**. They are downloaded, checked (sha256) and saved in your user palette folder (`Derivative/Palette/PO_Tools`), so they are ready in all your projects. Nothing is added to your network yet.
+6. In any network, press **+** on the PO Bar and click a tool to add it there.
 
-**Patreon pack:** in the installer press **Install from file** and choose the `PO_Tools_Patreon_vX.zip` you downloaded from Patreon.
+**Patreon tools:** in the installer press **Sign in with Patreon** (bottom right). Sign in in your browser, go back to TouchDesigner and the Patreon tools can be installed like the free ones. Access lasts 14 days, then sign in again with one click.
+If you have a Patreon pack (`.zip`), you can also use **Install from file**.
 
-**Updates:** press **Check updates**. Tools with a new version show *Update*; press **Update all**.
+**Updates:** press the **reload icon** above the list. Tools with a new version show *Update available*; press **Update all**.
+
+**Remove:** tick downloaded tools and press **Remove selected**. They leave your library (a copy is kept in `_removed`); tools already in your networks stay there.
 
 **Using the PO Bar**
 - Click an icon: open the tool's panel.
 - Right-click: turn the tool on / off (green = on).
 - Hover: short description of the tool.
 - **+**: add a tool from your library to the network you are looking at.
-- **Download icon**: open the installer (install / update tools).
+- **Download icon**: open the installer.
 - **Hub**: open all the tools in one window.
 
 ## Instalación (Español)
@@ -50,20 +53,23 @@ Las herramientas de Patreon no están en este repositorio: vienen en el pack PO 
 1. Descarga **`PO_Tools.tox`** desde este repositorio.
 2. Arrástralo a la **raíz** de tu proyecto de TouchDesigner (`/`).
 3. La **PO Bar** aparece en la barra superior de TouchDesigner (junto a *New Layout*).
-4. El **instalador** se abre solo la primera vez (después: clic en el icono de descarga de la PO Bar). Se conecta a este repositorio y muestra las herramientas.
-5. Ve a la red donde quieres las herramientas, márcalas y presiona **Install selected**. Se descargan, se verifican (sha256), se guardan en tu carpeta de paleta de usuario (`Derivative/Palette/PO_Tools`) y se agregan a esa red.
-6. Después, en cualquier otra red, presiona **+** en la PO Bar y haz clic en una herramienta para agregarla ahí.
+4. El **instalador** se abre solo la primera vez. Después lo abres con el **icono de descarga** de la PO Bar, o con **Open installer** en los parámetros de `/PO_Tools`.
+5. Marca las herramientas que quieres y presiona **Install selected**. Se descargan, se verifican (sha256) y se guardan en tu carpeta de paleta de usuario (`Derivative/Palette/PO_Tools`), así quedan listas en todos tus proyectos. Todavía no se agregan a tu red.
+6. En cualquier red, presiona **+** en la PO Bar y haz clic en una herramienta para agregarla ahí.
 
-**Pack de Patreon:** en el instalador presiona **Install from file** y elige el `PO_Tools_Patreon_vX.zip` que bajaste de Patreon.
+**Herramientas de Patreon:** en el instalador presiona **Sign in with Patreon** (abajo a la derecha). Entra en tu navegador, vuelve a TouchDesigner y las herramientas de Patreon se instalan igual que las gratis. El acceso dura 14 días; después vuelves a entrar con un clic.
+Si tienes un pack de Patreon (`.zip`), también puedes usar **Install from file**.
 
-**Actualizaciones:** presiona **Check updates**. Las herramientas con versión nueva muestran *Update*; presiona **Update all**.
+**Actualizaciones:** presiona el **icono de recargar** sobre la lista. Las herramientas con versión nueva muestran *Update available*; presiona **Update all**.
+
+**Quitar:** marca herramientas descargadas y presiona **Remove selected**. Salen de tu librería (queda una copia en `_removed`); las que ya pusiste en tus redes se quedan ahí.
 
 **Uso de la PO Bar**
 - Clic en un icono: abre el panel de la herramienta.
 - Clic derecho: activa / desactiva la herramienta (verde = activa).
 - Pasar el mouse: descripción corta de la herramienta.
 - **+**: agrega una herramienta de tu librería a la red que estás mirando.
-- **Icono de descarga**: abre el instalador (instalar / actualizar).
+- **Icono de descarga**: abre el instalador.
 - **Hub**: abre todas las herramientas en una sola ventana.
 
 ---
