@@ -87,6 +87,8 @@
   function pipeline(d) {
     var stage = document.getElementById('stage'), stack = document.getElementById('stack'), labs = document.getElementById('plabels'), svg = document.getElementById('arcs');
     var P = d.pipeline, L = [], T = [], N = P.length, MID = (N - 1) / 2;
+    // número de cada capa = número de la herramienta (el Render TOP es 00)
+    var NUM = {}; d.tools.forEach(function (t) { NUM[t.slug] = t.num; });
     P.forEach(function (p, i) {
       var a = document.createElement('a');
       a.className = 'layer'; a.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : '#tools'); a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
@@ -95,7 +97,7 @@
       stack.appendChild(a); L.push(a);
       var lb = document.createElement('a');
       lb.className = 'plabel'; lb.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : '#tools');
-      lb.innerHTML = '<span class="tick"></span><span class="n">0' + (i + 1) + '</span><span class="t">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></span><span class="brk"></span>';
+      lb.innerHTML = '<span class="tick"></span><span class="n">' + (p.slug ? (NUM[p.slug] || '') : '00') + '</span><span class="t">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></span><span class="brk"></span>';
       labs.appendChild(lb); T.push(lb);
       var hover = function (on) { a.classList.toggle('on', on); lb.classList.toggle('on', on); };
       [a, lb].forEach(function (el) { el.addEventListener('pointerenter', function () { hover(true); }); el.addEventListener('pointerleave', function () { hover(false); }); });
