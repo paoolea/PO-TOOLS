@@ -77,7 +77,7 @@ PO.beforeAfter = function (el) {
   el.addEventListener('pointercancel', function () { drag = false; });
   set(.5);
   // movimiento suave al aparecer, para que se note que se puede arrastrar
-  if (!PO.reduce && window.gsap) {
+  if (!PO.reduce && window.gsap && !(PO.arrived() && PO.inView(el))) {
     var o = { p: .5 };
     gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 75%', once: true } })
       .to(o, { p: .22, duration: 1.1, ease: 'power3.inOut', onUpdate: function () { if (!el.dataset.touched) set(o.p); } })
@@ -109,6 +109,10 @@ PO.accordion = function (root) {
 // ---------- animaciones comunes ----------
 PO.reveals = function (root) {
   if (!window.gsap || PO.reduce) return;
+  var skip = PO.arrived();
+  (root || document).querySelectorAll('.rv:not([data-rv]), .rule:not([data-rv]), .clip:not([data-rv])').forEach(function (el) {
+    if (skip && PO.inView(el)) el.dataset.rv = 1;
+  });
   (root || document).querySelectorAll('.rv:not([data-rv])').forEach(function (el) {
     el.dataset.rv = 1;
     gsap.from(el, { y: 40, opacity: 0, duration: 1.1, ease: 'power3.out', delay: +(el.dataset.d || 0), scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
@@ -158,7 +162,11 @@ PO.fonts = function () {
   var fr = document.fonts ? document.fonts.ready : Promise.resolve();
   return Promise.race([fr, new Promise(function (r) { setTimeout(r, 1500); })]);
 };
+// llegó con la banda: la página aparece completa, sin su cascada de entrada
+PO.arrived = function () { return !!(window.POVT && POVT.inTransition); };
+PO.inView = function (el) { var r = el.getBoundingClientRect(); return r.top < window.innerHeight && r.bottom > 0; };
 PO.unveil = function () {
+  if (window.POVT) POVT.ready();
   var v = document.querySelector('.veil');
   if (!v || v.dataset.gone) return;
   v.dataset.gone = 1;
@@ -190,6 +198,7 @@ PO.init = function () {
     var u = new URL(a.href, location.href);
     if (u.origin !== location.origin || /\.(tox|zip|jpg|webp)$/i.test(u.pathname)) return;
     if (u.pathname === location.pathname) return;      // misma página (anclas): lo maneja Lenis
+    if (window.POVT && POVT.on) return;                 // la banda la hace el navegador (View Transitions)
     e.preventDefault(); PO.leave(u.href);
   });
   var l = 'en';

@@ -47,6 +47,11 @@
   // ---------- héroe ----------
   function heroIntro() {
     if (!window.gsap || PO.reduce) return;
+    if (PO.arrived()) {   // llegó con la banda: el héroe ya está en su lugar, solo queda el efecto al hacer scroll
+      gsap.fromTo('.hero .htitle', { yPercent: 0, opacity: 1 }, { yPercent: -18, opacity: .25, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+      document.querySelectorAll('.hero .rv').forEach(function (el) { el.dataset.rv = 1; });
+      return;
+    }
     // solo el título visible se divide en letras (el oculto daría espacios raros)
     var split = function () {
       var h = document.querySelector('h1[data-split].' + PO.lang); if (!h || h.dataset.done) return;
@@ -207,6 +212,7 @@
     }).join('');
     if (anim && window.gsap && !PO.reduce) {
       box.querySelectorAll('.trow').forEach(function (row) {
+        if (PO.arrived() && PO.inView(row)) return;
         var num = row.querySelector('.num b');
         gsap.from(num, { yPercent: 60, duration: 1.3, ease: 'power4.out', scrollTrigger: { trigger: row, start: 'top 80%', once: true } });
         gsap.from(row.querySelectorAll('h3, p, .stagel, .ico, .more'), { y: 24, opacity: 0, stagger: .05, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: row, start: 'top 78%', once: true } });

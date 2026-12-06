@@ -24,6 +24,37 @@ body.es .en, body:not(.es) .es { display: none !important; }
 .acc { color: var(--acc); }
 .rule { height: 1px; background: var(--line); transform-origin: left center; }
 
+/* ---------- transición entre páginas: banda diagonal que invierte ---------- */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+:root { --vt-ease: cubic-bezier(.45, .05, .55, .95); --vt-dur: .85s; }
+::view-transition { background: #1a1a1b; }
+::view-transition-group(root) { animation: none; }
+::view-transition-image-pair(root) { isolation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: vt-reveal var(--vt-dur) var(--vt-ease) both; }
+/* la banda nace en la página que se va (pageswap) y cruza encima de todo */
+.vt-band { position: fixed; inset: 0; z-index: 999; pointer-events: none; view-transition-name: po-band; }
+::view-transition-group(po-band) { animation: none; mix-blend-mode: difference; }
+::view-transition-old(po-band) { animation: vt-band var(--vt-dur) var(--vt-ease) both; }
+@keyframes vt-band {
+  from { clip-path: polygon(-34% 0, 0 0, -20% 100%, -54% 100%); }
+  to   { clip-path: polygon(126% 0, 160% 0, 140% 100%, 106% 100%); }
+}
+@keyframes vt-reveal {
+  from { clip-path: polygon(0 0, 0 0, -20% 100%, 0 100%); }
+  to   { clip-path: polygon(0 0, 160% 0, 140% 100%, 0 100%); }
+}
+/* línea de carga de 3 px si la página nueva tarda más de 250 ms */
+.vt-load { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 998; pointer-events: none; view-transition-name: po-load; }
+.vt-load i { position: absolute; inset: 0; opacity: 0; background: linear-gradient(90deg, transparent 0%, var(--vt-color, #8f8cf0) 45%, #fff 50%, var(--vt-color, #8f8cf0) 55%, transparent 100%) 0 0 / 50% 100% no-repeat; }
+.vt-wait .vt-load i { opacity: 1; animation: vt-shine 1s linear infinite; }
+@keyframes vt-shine { from { background-position: -100% 0; } to { background-position: 200% 0; } }
+::view-transition-group(po-load), ::view-transition-old(po-load), ::view-transition-new(po-load) { animation: none; }
+::view-transition-old(po-load) { display: none; }
+/* llegando con la banda, el velo no se usa */
+.vt-in .veil { display: none; }
+
 /* ---------- velo de carga / transición ---------- */
 .veil { position: fixed; inset: 0; z-index: 45;   /* debajo del menú: el menú queda fijo y solo cambia el contenido */
   background: var(--bg); display: grid; place-items: center; }

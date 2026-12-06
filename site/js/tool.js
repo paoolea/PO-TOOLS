@@ -75,6 +75,7 @@
     show(cur, false);
     PO.reveals(root);
     PO.magnetic();
+    if (first && PO.arrived()) first = false;
     if (first && window.gsap && !PO.reduce) {
       first = false;
       var o = { v: 0 }, big = document.getElementById('bignum'), target = +t.num;
