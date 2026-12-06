@@ -154,8 +154,12 @@ PO.magnetic = function () {
 PO.footer = function () {
   var w = document.querySelector('.wordmark');
   if (!w || !window.gsap || PO.reduce) return;
-  w.innerHTML = w.textContent.split('').map(function (ch) { return '<span>' + (ch === ' ' ? '&nbsp;' : ch) + '</span>'; }).join('');
-  gsap.from(w.children, { yPercent: 100, opacity: 0, stagger: .05, duration: 1.2, ease: 'power4.out', scrollTrigger: { trigger: w, start: 'top 95%', once: true } });
+  // letra por letra, sin perder el <b> de "PO" (grueso) frente a "TOOLS" (fino)
+  var chars = function (t) { return t.split('').map(function (ch) { return '<span>' + (ch === ' ' ? '&nbsp;' : ch) + '</span>'; }).join(''); };
+  w.innerHTML = Array.prototype.map.call(w.childNodes, function (n) {
+    return n.nodeType === 1 ? '<' + n.tagName.toLowerCase() + '>' + chars(n.textContent) + '</' + n.tagName.toLowerCase() + '>' : chars(n.textContent);
+  }).join('');
+  gsap.from(w.querySelectorAll('span'), { yPercent: 100, opacity: 0, stagger: .05, duration: 1.2, ease: 'power4.out', scrollTrigger: { trigger: w, start: 'top 95%', once: true } });
 };
 
 // ---------- velo: tapa la carga y hace la transición entre páginas ----------

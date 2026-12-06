@@ -259,6 +259,7 @@ footer { padding: 90px 0 30px; border-top: 1px solid var(--line); overflow: hidd
 .foot .c a:hover { color: var(--txt); }
 .wordmark { font: 300 clamp(80px, 21vw, 340px)/.8 var(--disp); letter-spacing: -.05em; margin-top: 70px; white-space: nowrap; }
 .wordmark span { display: inline-block; }
+.wordmark b { font-weight: 600; letter-spacing: -.07em; }
 .foot-b { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); }
 @media (max-width: 900px) { .foot .c { grid-column: span 6; } }
 
