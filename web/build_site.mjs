@@ -154,8 +154,7 @@ function page(tpl, o, fill) {
   for (const [k, v] of Object.entries(fill || {})) s = s.replace(k, () => v);
   s = stripLang(s, o.lang === 'en' ? 'es' : 'en');
   s = localize(s, o.lang);
-  s = s.replace('<!doctype html>', '<!doctype html>\n<!-- Generado por web/build_site.mjs desde web/templates/. Los cambios se hacen allí y después: node web/build_site.mjs -->')
-    .replace('<html lang="@LANG">', `<html lang="${o.lang}">`)
+  s = s.replace('<html lang="@LANG">', `<html lang="${o.lang}">`)
     .replace('<body>', o.lang === 'es' ? '<body class="es">' : '<body>')
     .replace('<!--@HEAD-->', () => head(o))
     .replace('<!--@LANGSWITCH-->', () => langSwitch(o.p))
