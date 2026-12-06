@@ -25,9 +25,10 @@ body.es .en, body:not(.es) .es { display: none !important; }
 .rule { height: 1px; background: var(--line); transform-origin: left center; }
 
 /* ---------- velo de carga / transición ---------- */
-.veil { position: fixed; inset: 0; z-index: 300; background: var(--bg); display: grid; place-items: center; }
+.veil { position: fixed; inset: 0; z-index: 45;   /* debajo del menú: el menú queda fijo y solo cambia el contenido */
+  background: var(--bg); display: grid; place-items: center; }
 .veil .vmark { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--dim); display: grid; place-items: center; font: 700 10px var(--mono); color: var(--dim);
-  opacity: 0; animation: vin .4s .45s forwards, pulse 1.4s .85s infinite; }
+  opacity: 0; animation: vin .4s .7s forwards, pulse 1.4s 1.1s infinite; }
 @keyframes vin { to { opacity: 1; } }
 
 /* ---------- grain + cursor ---------- */

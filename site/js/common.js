@@ -163,7 +163,7 @@ PO.unveil = function () {
   if (!v || v.dataset.gone) return;
   v.dataset.gone = 1;
   if (window.ScrollTrigger) ScrollTrigger.refresh();
-  if (window.gsap && !PO.reduce) gsap.to(v, { opacity: 0, duration: .55, ease: 'power2.out', onComplete: function () { v.style.display = 'none'; } });
+  if (window.gsap && !PO.reduce) gsap.to(v, { opacity: 0, duration: .22, ease: 'power1.out', onComplete: function () { v.style.display = 'none'; } });
   else v.style.display = 'none';
 };
 PO.goHash = function () {
@@ -175,7 +175,7 @@ PO.leave = function (href) {
   var v = document.querySelector('.veil');
   if (!v || !window.gsap || PO.reduce) { location.href = href; return; }
   v.style.display = ''; v.dataset.gone = '';
-  gsap.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .3, ease: 'power2.in', onComplete: function () { location.href = href; } });
+  gsap.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .14, ease: 'power1.in', onComplete: function () { location.href = href; } });
 };
 
 // ---------- inicio ----------
