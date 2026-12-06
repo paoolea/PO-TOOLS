@@ -34,9 +34,9 @@ body.es .en, body:not(.es) .es { display: none !important; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 ::view-transition-new(root) { animation: vt-reveal var(--vt-dur) var(--vt-ease) both; }
 /* la banda nace en la página que se va (pageswap) y cruza encima de todo */
-.vt-band { position: fixed; inset: 0; z-index: 999; pointer-events: none; view-transition-name: po-band; }
+.vt-band { position: fixed; inset: 0; z-index: 999; pointer-events: none; background: transparent; view-transition-name: po-band; }
 ::view-transition-group(po-band) { animation: none; mix-blend-mode: difference; }
-::view-transition-old(po-band) { animation: vt-band var(--vt-dur) var(--vt-ease) both; }
+::view-transition-old(po-band) { background: var(--vt-color, #8f8cf0); animation: vt-band var(--vt-dur) var(--vt-ease) both; }
 @keyframes vt-band {
   from { clip-path: polygon(-34% 0, 0 0, -20% 100%, -54% 100%); }
   to   { clip-path: polygon(126% 0, 160% 0, 140% 100%, 106% 100%); }

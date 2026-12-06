@@ -32,11 +32,10 @@
   // página que se va: agrega la banda con el color de la página de destino
   window.addEventListener('pageswap', function (e) {
     if (!e.viewTransition) return;
-    var url = e.activation && e.activation.entry ? e.activation.entry.url : '';
-    var path = ''; try { path = new URL(url).pathname; } catch (er) {}
+    // la banda es transparente en esta página (así no hay pestañazo antes de la captura);
+    // el color lo pinta la página nueva sobre ::view-transition-old(po-band)
     var b = document.createElement('div');
     b.className = 'vt-band';
-    b.style.background = colorFor(path);
     document.body.appendChild(b);
   });
 
