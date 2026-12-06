@@ -1,669 +1,669 @@
 {
- "tools": [
-  {
-   "slug": "particles",
-   "id": "PO_Particles_POP",
-   "name": "Particles",
-   "tier": "free",
-   "stage_en": "Inside the render",
-   "stage_es": "Dentro del render",
-   "tag_en": "Floating GPU particles that live inside your scene.",
-   "tag_es": "Partículas GPU que flotan dentro de tu escena.",
-   "desc_en": "Thousands of POP particles around your creature: snow, plankton, microscope dust or light specks. They move with a current, float with turbulence and twinkle, and always stay around your camera.",
-   "desc_es": "Miles de partículas POP alrededor de tu criatura: nieve, plancton, polvo de microscopio o motas de luz. Se mueven con una corriente, flotan con turbulencia, titilan y siempre quedan alrededor de tu cámara.",
-   "icons": [
-    "particles",
-    "motion",
-    "styles",
-    "camera"
-   ],
-   "icons_en": [
-    "GPU POPs",
-    "Current + float",
-    "5 styles",
-    "Follows camera"
-   ],
-   "icons_es": [
-    "POPs en GPU",
-    "Corriente + flotar",
-    "5 estilos",
-    "Sigue la cámara"
-   ],
-   "caps_en": [
-    "Snow, Plankton, Microscope, Light dust and Custom styles",
-    "Amount, size and size variety, brightness and color",
-    "Current speed and direction, float (turbulence) and twinkle",
-    "Brownian motion for a microscope look",
-    "The particle volume follows your camera, so it never runs out"
-   ],
-   "caps_es": [
-    "Estilos Nieve, Plancton, Microscopio, Polvo de luz y Personalizado",
-    "Cantidad, tamaño y variedad, brillo y color",
-    "Velocidad y dirección de la corriente, flotación (turbulencia) y titileo",
-    "Movimiento browniano para un look de microscopio",
-    "El volumen de partículas sigue a tu cámara, nunca se acaba"
-   ],
-   "styles": [
-    "Snow",
-    "Plankton",
-    "Microscope",
-    "Light dust",
-    "Custom"
-   ],
-   "controls": [
-    [
-     "Simple",
-     "Active, Style, Amount, Size, Size variety, Brightness, Color, Current speed, Current direction, Float, Twinkle"
-    ],
-    [
-     "Advanced",
-     "Volume (camera), Min. distance, Brownian, Seed, Render TOP, Preview"
-    ]
-   ],
-   "before": "v_normal",
-   "after": "v_particles",
-   "gallery": [
-    [
-     "v_particles",
-     "Particles"
-    ]
-   ],
-   "ui": "ui_particles_v2"
-  },
-  {
-   "slug": "dof",
-   "id": "PO_DOF",
-   "name": "DOF",
-   "tier": "patreon",
-   "stage_en": "Right after the Render TOP",
-   "stage_es": "Justo después del Render TOP",
-   "tag_en": "Real depth of field with cinematic bokeh.",
-   "tag_es": "Profundidad de campo real con bokeh de cine.",
-   "desc_en": "Reads the depth of your Render TOP and blurs what is out of focus, with shaped bokeh like a real lens. Focus with a slider, by clicking on the image, or let it follow an object.",
-   "desc_es": "Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente real. Enfoca con un slider, haciendo clic en la imagen o siguiendo un objeto.",
-   "icons": [
-    "focus",
-    "bokeh",
-    "styles",
-    "depth"
-   ],
-   "icons_en": [
-    "3 focus modes",
-    "Shaped bokeh",
-    "6 styles",
-    "Auto depth"
-   ],
-   "icons_es": [
-    "3 modos de foco",
-    "Bokeh con forma",
-    "6 estilos",
-    "Profundidad automática"
-   ],
-   "caps_en": [
-    "Focus modes: slider, click on the image, or follow an object",
-    "Styles: Soft, Cinema, Macro, Dream, Bokeh and Custom",
-    "Bokeh with blades (0 = round), rotation, threshold and intensity",
-    "Separate front and back blur, sharp zone and focus smoothing",
-    "Finds your Render TOP automatically · Fast, Medium and High quality"
-   ],
-   "caps_es": [
-    "Modos de foco: slider, clic en la imagen o seguir un objeto",
-    "Estilos: Suave, Cine, Macro, Sueño, Bokeh y Personalizado",
-    "Bokeh con aspas (0 = redondo), rotación, umbral e intensidad",
-    "Desenfoque delantero y trasero por separado, zona nítida y suavizado del foco",
-    "Encuentra tu Render TOP solo · Calidad Rápida, Media y Alta"
-   ],
-   "styles": [
-    "Soft",
-    "Cinema",
-    "Macro",
-    "Dream",
-    "Bokeh",
-    "Custom"
-   ],
-   "controls": [
-    [
-     "Simple",
-     "Active, Focus mode, Focus, Blur, Sharp zone, Style, Show focus zone"
-    ],
-    [
-     "Advanced",
-     "Object to follow, Click point, Focus fine-tune, Focus smoothing, Max blur, Front / Back blur, Quality, Blades, Blade rotation, Bokeh threshold, Bokeh intensity, Render TOP"
-    ]
-   ],
-   "before": "v_particles",
-   "after": "v_dof",
-   "gallery": [
-    [
-     "v_dof",
-     "Depth of field"
-    ]
-   ],
-   "ui": "ui_dof"
-  },
-  {
-   "slug": "glass",
-   "id": "PO_Glass",
-   "name": "Glass",
-   "tier": "patreon",
-   "stage_en": "Last step",
-   "stage_es": "Último paso",
-   "tag_en": "Look at your scene through glass.",
-   "tag_es": "Mira tu escena a través de un vidrio.",
-   "desc_en": "Prisms, fluted glass, facets and tunnels with real optics: RGB dispersion, light on the edges and small imperfections. Perfect for music videos and dreamy shots.",
-   "desc_es": "Prismas, vidrio acanalado, facetas y túneles con óptica real: dispersión RGB, luz en los bordes y pequeñas imperfecciones. Ideal para videoclips y planos de ensueño.",
-   "icons": [
-    "prism",
-    "styles",
-    "color",
-    "depth"
-   ],
-   "icons_en": [
-    "6 glass modes",
-    "6 styles",
-    "RGB dispersion",
-    "Depth aware"
-   ],
-   "icons_es": [
-    "6 tipos de vidrio",
-    "6 estilos",
-    "Dispersión RGB",
-    "Usa profundidad"
-   ],
-   "caps_en": [
-    "Modes: Prism, Split, Fluted, Facets, Diopter and Tunnel",
-    "Styles: Soft, Music video, Dream, Crystal, Chaos and Custom",
-    "Copies, spread, rotation, zoom, strip / cell size and center",
-    "Dispersion, copy blur and falloff, edge light and imperfection",
-    "Optional depth TOP so near and far objects bend differently"
-   ],
-   "caps_es": [
-    "Modos: Prisma, Split, Acanalado, Facetas, Dioptría y Túnel",
-    "Estilos: Suave, Videoclip, Sueño, Cristal, Caos y Personalizado",
-    "Copias, separación, rotación, zoom, tamaño de franja / celda y centro",
-    "Dispersión, blur y caída de las copias, luz de borde e imperfección",
-    "Depth TOP opcional para que lo cercano y lo lejano se doblen distinto"
-   ],
-   "styles": [
-    "Soft",
-    "Music video",
-    "Dream",
-    "Crystal",
-    "Chaos",
-    "Custom"
-   ],
-   "controls": [
-    [
-     "Glass",
-     "Active, Mode, Mix, Copies, Spread, Rotation, Zoom, Strip / cell size, Center, Style, Dispersion, Copy blur, Copy falloff, Edge light, Imperfection, Depth amount, Quality"
-    ],
-    [
-     "Advanced",
-     "Depth TOP"
-    ]
-   ],
-   "before": "v_particles",
-   "after": "v_glass_fluted",
-   "gallery": [
-    [
-     "v_glass_fluted",
-     "Fluted"
-    ],
-    [
-     "v_glass_split",
-     "Split"
-    ],
-    [
-     "v_glass_facets",
-     "Facets"
-    ],
-    [
-     "v_glass_diopter",
-     "Diopter"
-    ],
-    [
-     "v_glass_tunnel",
-     "Tunnel"
-    ]
-   ],
-   "ui": "ui_glass"
-  },
-  {
-   "slug": "movie",
-   "id": "PO_Movie",
-   "name": "Movie",
-   "tier": "patreon",
-   "stage_en": "After Lens FX",
-   "stage_es": "Después de Lens FX",
-   "tag_en": "A film look in one node.",
-   "tag_es": "Un look de cine en un solo nodo.",
-   "desc_en": "Color grade, halation, lens distortion, chromatic aberration, gate weave and cinema frames. Pick a look and fine-tune it, or build your own.",
-   "desc_es": "Corrección de color, halación, distorsión de lente, aberración cromática, vaivén de película y formatos de cine. Elige un look y ajústalo, o crea el tuyo.",
-   "icons": [
-    "film",
-    "color",
-    "frame",
-    "styles"
-   ],
-   "icons_en": [
-    "Halation",
-    "Color grade",
-    "Cinema frames",
-    "7 looks"
-   ],
-   "icons_es": [
-    "Halación",
-    "Color",
-    "Formatos de cine",
-    "7 looks"
-   ],
-   "caps_en": [
-    "Looks: Neutral, Warm, Cold, Bleach, Faded, Noir and Custom",
-    "Exposure, contrast, saturation, temperature and fade",
-    "Halation with threshold, radius and warmth",
-    "Lens distortion, chromatic aberration and gate weave",
-    "Frames 1.85, 2.00 and 2.39"
-   ],
-   "caps_es": [
-    "Looks: Neutral, Cálido, Frío, Bleach, Desvanecido, Noir y Personalizado",
-    "Exposición, contraste, saturación, temperatura y fade",
-    "Halación con umbral, radio y calidez",
-    "Distorsión de lente, aberración cromática y vaivén de película",
-    "Formatos 1.85, 2.00 y 2.39"
-   ],
-   "styles": [
-    "Neutral",
-    "Warm",
-    "Cold",
-    "Bleach",
-    "Faded",
-    "Noir",
-    "Custom"
-   ],
-   "controls": [
-    [
-     "Movie",
-     "Active, Mix, Look, Exposure, Contrast, Saturation, Temperature, Fade, Halation, Threshold, Radius, Warmth, Distortion, Chromatic, Gate weave, Weave speed, Frame"
-    ]
-   ],
-   "before": "v_particles",
-   "after": "v_movie_warm",
-   "gallery": [
-    [
-     "v_movie_warm",
-     "Warm"
-    ],
-    [
-     "v_movie_cold",
-     "Cold"
-    ],
-    [
-     "v_movie_bleach",
-     "Bleach"
-    ],
-    [
-     "v_movie_faded",
-     "Faded"
-    ],
-    [
-     "v_movie_noir",
-     "Noir"
-    ]
-   ],
-   "ui": "ui_movie"
-  },
-  {
-   "slug": "lens-fx",
-   "id": "PO_LensFX",
-   "name": "Lens FX",
-   "tier": "free",
-   "stage_en": "Right after DOF",
-   "stage_es": "Justo después de DOF",
-   "tag_en": "Bloom, flares, vignette and grain.",
-   "tag_es": "Bloom, destellos, viñeta y grano.",
-   "desc_en": "The final touch of a real camera: light that glows, lens flares with ghosts and anamorphic streaks, a soft vignette and animated film grain.",
-   "desc_es": "El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave y grano de película animado.",
-   "icons": [
-    "bloom",
-    "flare",
-    "vignette",
-    "grain"
-   ],
-   "icons_en": [
-    "Bloom",
-    "Flares",
-    "Vignette",
-    "Film grain"
-   ],
-   "icons_es": [
-    "Bloom",
-    "Destellos",
-    "Viñeta",
-    "Grano"
-   ],
-   "caps_en": [
-    "Bloom with threshold, radius, fill, tint, Add / Screen blend and light quality",
-    "Flares: Subtle, Anamorphic, Vintage, Sci-fi, Dream and Custom",
-    "Ghosts, halo, RGB dispersion and anamorphic streaks",
-    "Vignette from frame to circle, with center and color",
-    "Animated grain with size, color, shadows and highlights"
-   ],
-   "caps_es": [
-    "Bloom con umbral, radio, relleno, tinte, mezcla Add / Screen y calidad liviana",
-    "Destellos: Sutil, Anamórfico, Vintage, Sci-fi, Sueño y Personalizado",
-    "Fantasmas, halo, dispersión RGB y rayas anamórficas",
-    "Viñeta de marco a círculo, con centro y color",
-    "Grano animado con tamaño, color, sombras y luces"
-   ],
-   "styles": [
-    "Subtle",
-    "Anamorphic",
-    "Vintage",
-    "Sci-fi",
-    "Dream",
-    "Custom"
-   ],
-   "controls": [
-    [
-     "Bloom",
-     "On, Intensity, Threshold, Radius, Softness, Tint, Blend, Quality"
-    ],
-    [
-     "Flares",
-     "On, Style, Intensity, Threshold, Softness, Ghosts, Ghost spacing, Lens color, RGB dispersion, Halo, Anamorphic streaks"
-    ],
-    [
-     "Vignette",
-     "On, Amount, Size, Softness, Roundness, Center, Color"
-    ],
-    [
-     "Grain",
-     "On, Amount, Size, Softness, Color, Shadows, Highlights, Animate, Speed, Seed"
-    ]
-   ],
-   "before": "v_particles",
-   "after": "v_lens_full",
-   "gallery": [
-    [
-     "v_lens_full",
-     "All effects"
-    ],
-    [
-     "v_lens_bloom",
-     "Bloom"
-    ],
-    [
-     "v_lens_flares",
-     "Flares"
-    ],
-    [
-     "v_lens_vignette",
-     "Vignette"
-    ],
-    [
-     "v_lens_grain",
-     "Grain"
-    ]
-   ],
-   "ui": "ui_lensfx"
-  },
-  {
-   "slug": "shots",
-   "id": "PO_Shots",
-   "name": "Shots",
-   "tier": "patreon",
-   "stage_en": "Moves the camera and the effects",
-   "stage_es": "Mueve la cámara y los efectos",
-   "tag_en": "Camera shots, cues and scenes.",
-   "tag_es": "Planos de cámara, cues y escenas.",
-   "desc_en": "Save camera shots together with your effects, jump between them with smooth curves, and play them on a timeline. Scenes keep everything for your next show.",
-   "desc_es": "Guarda planos de cámara junto con tus efectos, salta entre ellos con curvas suaves y reprodúcelos en una línea de tiempo. Las escenas guardan todo para tu próximo show.",
-   "icons": [
-    "camera",
-    "timeline",
-    "scenes",
-    "motion"
-   ],
-   "icons_en": [
-    "Camera shots",
-    "Timeline cues",
-    "Scenes",
-    "Any parameter"
-   ],
-   "icons_es": [
-    "Planos de cámara",
-    "Cues en timeline",
-    "Escenas",
-    "Cualquier parámetro"
-   ],
-   "caps_en": [
-    "Save a shot: camera + DOF, Lens FX and Particles settings",
-    "Transitions with Cut, Linear, Smooth, Ease in and Ease out curves",
-    "Timeline with cues, play / pause and preview",
-    "Scenes: save, load, rename and update",
-    "Add any operator and parameter to your shots"
-   ],
-   "caps_es": [
-    "Guarda un plano: cámara + ajustes de DOF, Lens FX y Particles",
-    "Transiciones con curvas Corte, Lineal, Suave, Ease in y Ease out",
-    "Línea de tiempo con cues, play / pausa y preview",
-    "Escenas: guardar, cargar, renombrar y actualizar",
-    "Agrega cualquier operador y parámetro a tus planos"
-   ],
-   "styles": [
-    "Cut",
-    "Linear",
-    "Smooth",
-    "Ease in",
-    "Ease out"
-   ],
-   "controls": [
-    [
-     "Simple",
-     "Shot, Shot name, Save shot, Go to shot, Transition, Effects follow the camera, Include DOF / Lens FX / Particles, New shot, Edit camera"
-    ],
-    [
-     "Timeline",
-     "Play on timeline, Cue curve, Add / Delete cue, Cue transition, Play / pause, Go to start, Preview"
-    ],
-    [
-     "Scenes",
-     "Save as new, Load, Delete, Rename, Update"
-    ],
-    [
-     "Extra",
-     "Operators and parameters"
-    ]
-   ],
-   "before": "",
-   "after": "ui_shots",
-   "gallery": [
-    [
-     "v_particles",
-     "Shot 01"
-    ],
-    [
-     "v_movie_warm",
-     "Shot 02"
-    ],
-    [
-     "v_full",
-     "Shot 03"
-    ]
-   ],
-   "ui": "ui_shots"
-  },
-  {
-   "slug": "palette",
-   "id": "PO_Palette",
-   "name": "Palette",
-   "tier": "free",
-   "stage_en": "Colors for your design",
-   "stage_es": "Colores para tu diseño",
-   "tag_en": "Extract a color palette from any image.",
-   "tag_es": "Extrae la paleta de colores de cualquier imagen.",
-   "desc_en": "Load a file, a URL or any TOP and get its main colors. Copy the HEX codes or export them for TouchDesigner, Adobe or the web.",
-   "desc_es": "Carga un archivo, una URL o cualquier TOP y obtén sus colores principales. Copia los códigos HEX o expórtalos para TouchDesigner, Adobe o la web.",
-   "icons": [
-    "palette",
-    "color",
-    "export",
-    "styles"
-   ],
-   "icons_en": [
-    "File / URL / TOP",
-    "Sorted colors",
-    "PNG · ASE · JSON",
-    "Copy HEX"
-   ],
-   "icons_es": [
-    "Archivo / URL / TOP",
-    "Colores ordenados",
-    "PNG · ASE · JSON",
-    "Copiar HEX"
-   ],
-   "caps_en": [
-    "Sources: file, URL or a TOP input",
-    "Choose how many colors and sort by presence, light or hue",
-    "Ignore black and white",
-    "Copy all HEX codes in one click",
-    "Export PNG, ASE (Adobe) and JSON"
-   ],
-   "caps_es": [
-    "Fuentes: archivo, URL o entrada TOP",
-    "Elige cuántos colores y ordénalos por presencia, luz o tono",
-    "Ignora el negro y el blanco",
-    "Copia todos los HEX con un clic",
-    "Exporta PNG, ASE (Adobe) y JSON"
-   ],
-   "styles": [
-    "Presence",
-    "Light",
-    "Hue"
-   ],
-   "controls": [
-    [
-     "Palette",
-     "Active, Source, File, URL, Choose file, Load, Colors, Order, Ignore black & white, Copy all HEX, Save PNG, Save ASE, Save JSON, Export folder"
-    ]
-   ],
-   "before": "",
-   "after": "ui_palette",
-   "gallery": [
-    [
-     "ui_palette",
-     "Panel"
-    ]
-   ],
-   "ui": "ui_palette"
-  },
-  {
-   "slug": "po-bar",
-   "id": "PO_Bar",
-   "name": "PO Bar",
-   "tier": "free",
-   "stage_en": "In TouchDesigner's top bar",
-   "stage_es": "En la barra superior de TouchDesigner",
-   "tag_en": "All your PO tools one click away.",
-   "tag_es": "Todas tus herramientas PO a un clic.",
-   "desc_en": "Comes with PO_Tools.tox. Icons in TouchDesigner's top bar open each tool, turn it on and off, add it to the network you are looking at, and open the installer.",
-   "desc_es": "Viene con PO_Tools.tox. Iconos en la barra superior de TouchDesigner que abren cada herramienta, la activan y desactivan, la agregan a la red que estás mirando y abren el instalador.",
-   "icons": [
-    "bar",
-    "export",
-    "styles",
-    "motion"
-   ],
-   "icons_en": [
-    "Top bar",
-    "Installer",
-    "Add to network",
-    "On / off"
-   ],
-   "icons_es": [
-    "Barra superior",
-    "Instalador",
-    "Agregar a la red",
-    "Activar / desactivar"
-   ],
-   "caps_en": [
-    "Click an icon to open the tool's panel",
-    "Right-click to turn it on or off (green = on)",
-    "+ adds a tool from your library to the network you are looking at",
-    "Download icon opens the installer: install, update and remove tools",
-    "Hub: all tools in one window"
-   ],
-   "caps_es": [
-    "Clic en un icono: abre el panel de la herramienta",
-    "Clic derecho: la activa o desactiva (verde = activa)",
-    "+ agrega una herramienta de tu librería a la red que estás mirando",
-    "Icono de descarga: abre el instalador para instalar, actualizar y quitar",
-    "Hub: todas las herramientas en una ventana"
-   ],
-   "styles": [],
-   "controls": [
-    [
-     "PO Tools",
-     "Open installer, Open Hub, Show PO Bar in top bar, About"
-    ]
-   ],
-   "before": "",
-   "after": "ui_installer_win",
-   "gallery": [
-    [
-     "ui_installer_win",
-     "Installer"
-    ],
-    [
-     "ui_bar",
-     "Top bar"
-    ]
-   ],
-   "ui": "ui_installer_win"
-  }
- ],
- "pipeline": [
-  {
-   "img": "l_render",
-   "slug": null,
-   "label": "RENDER TOP",
-   "sub_en": "Your scene, as it comes out of TouchDesigner",
-   "sub_es": "Tu escena, tal como sale de TouchDesigner"
-  },
-  {
-   "img": "l_particles",
-   "slug": "particles",
-   "label": "PARTICLES",
-   "sub_en": "Drawn inside the render",
-   "sub_es": "Se dibujan dentro del render"
-  },
-  {
-   "img": "l_dof",
-   "slug": "dof",
-   "label": "DOF",
-   "sub_en": "Depth of field and bokeh",
-   "sub_es": "Profundidad de campo y bokeh"
-  },
-  {
-   "img": "l_lens",
-   "slug": "lens-fx",
-   "label": "LENS FX",
-   "sub_en": "Bloom, flares, vignette, grain",
-   "sub_es": "Bloom, destellos, viñeta, grano"
-  },
-  {
-   "img": "l_movie",
-   "slug": "movie",
-   "label": "MOVIE",
-   "sub_en": "Color, halation, frame",
-   "sub_es": "Color, halación, formato"
-  },
-  {
-   "img": "l_glass",
-   "slug": "glass",
-   "label": "GLASS",
-   "sub_en": "Glass in front of the camera → out",
-   "sub_es": "Vidrio delante de la cámara → salida"
-  }
- ]
+  "tools": [
+    {
+      "slug": "particles",
+      "id": "PO_Particles_POP",
+      "name": "Particles",
+      "tier": "free",
+      "stage_en": "Inside the render",
+      "stage_es": "Dentro del render",
+      "tag_en": "Floating GPU particles that live inside your scene.",
+      "tag_es": "Partículas GPU que flotan dentro de tu escena.",
+      "desc_en": "Thousands of POP particles around your creature: snow, plankton, microscope dust or light specks. They move with a current, float with turbulence and twinkle, and always stay around your camera.",
+      "desc_es": "Miles de partículas POP alrededor de tu criatura: nieve, plancton, polvo de microscopio o motas de luz. Se mueven con una corriente, flotan con turbulencia, titilan y siempre quedan alrededor de tu cámara.",
+      "icons": [
+        "particles",
+        "motion",
+        "styles",
+        "camera"
+      ],
+      "icons_en": [
+        "GPU POPs",
+        "Current + float",
+        "5 styles",
+        "Follows camera"
+      ],
+      "icons_es": [
+        "POPs en GPU",
+        "Corriente + flotar",
+        "5 estilos",
+        "Sigue la cámara"
+      ],
+      "caps_en": [
+        "Snow, Plankton, Microscope, Light dust and Custom styles",
+        "Amount, size and size variety, brightness and color",
+        "Current speed and direction, float (turbulence) and twinkle",
+        "Brownian motion for a microscope look",
+        "The particle volume follows your camera, so it never runs out"
+      ],
+      "caps_es": [
+        "Estilos Nieve, Plancton, Microscopio, Polvo de luz y Personalizado",
+        "Cantidad, tamaño y variedad, brillo y color",
+        "Velocidad y dirección de la corriente, flotación (turbulencia) y titileo",
+        "Movimiento browniano para un look de microscopio",
+        "El volumen de partículas sigue a tu cámara, nunca se acaba"
+      ],
+      "styles": [
+        "Snow",
+        "Plankton",
+        "Microscope",
+        "Light dust",
+        "Custom"
+      ],
+      "controls": [
+        [
+          "Simple",
+          "Active, Style, Amount, Size, Size variety, Brightness, Color, Current speed, Current direction, Float, Twinkle"
+        ],
+        [
+          "Advanced",
+          "Volume (camera), Min. distance, Brownian, Seed, Render TOP, Preview"
+        ]
+      ],
+      "before": "v_normal",
+      "after": "v_particles",
+      "gallery": [
+        [
+          "v_particles",
+          "Particles"
+        ]
+      ],
+      "ui": "ui_particles_v2"
+    },
+    {
+      "slug": "dof",
+      "id": "PO_DOF",
+      "name": "DOF",
+      "tier": "patreon",
+      "stage_en": "Right after the Render TOP",
+      "stage_es": "Justo después del Render TOP",
+      "tag_en": "Real depth of field with cinematic bokeh.",
+      "tag_es": "Profundidad de campo real con bokeh de cine.",
+      "desc_en": "Reads the depth of your Render TOP and blurs what is out of focus, with shaped bokeh like a real lens. Focus with a slider, by clicking on the image, or let it follow an object.",
+      "desc_es": "Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente real. Enfoca con un slider, haciendo clic en la imagen o siguiendo un objeto.",
+      "icons": [
+        "focus",
+        "bokeh",
+        "styles",
+        "depth"
+      ],
+      "icons_en": [
+        "3 focus modes",
+        "Shaped bokeh",
+        "6 styles",
+        "Auto depth"
+      ],
+      "icons_es": [
+        "3 modos de foco",
+        "Bokeh con forma",
+        "6 estilos",
+        "Profundidad automática"
+      ],
+      "caps_en": [
+        "Focus modes: slider, click on the image, or follow an object",
+        "Styles: Soft, Cinema, Macro, Dream, Bokeh and Custom",
+        "Bokeh with blades (0 = round), rotation, threshold and intensity",
+        "Separate front and back blur, sharp zone and focus smoothing",
+        "Finds your Render TOP automatically · Fast, Medium and High quality"
+      ],
+      "caps_es": [
+        "Modos de foco: slider, clic en la imagen o seguir un objeto",
+        "Estilos: Suave, Cine, Macro, Sueño, Bokeh y Personalizado",
+        "Bokeh con aspas (0 = redondo), rotación, umbral e intensidad",
+        "Desenfoque delantero y trasero por separado, zona nítida y suavizado del foco",
+        "Encuentra tu Render TOP solo · Calidad Rápida, Media y Alta"
+      ],
+      "styles": [
+        "Soft",
+        "Cinema",
+        "Macro",
+        "Dream",
+        "Bokeh",
+        "Custom"
+      ],
+      "controls": [
+        [
+          "Simple",
+          "Active, Focus mode, Focus, Blur, Sharp zone, Style, Show focus zone"
+        ],
+        [
+          "Advanced",
+          "Object to follow, Click point, Focus fine-tune, Focus smoothing, Max blur, Front / Back blur, Quality, Blades, Blade rotation, Bokeh threshold, Bokeh intensity, Render TOP"
+        ]
+      ],
+      "before": "v_particles",
+      "after": "v_dof",
+      "gallery": [
+        [
+          "v_dof",
+          "Depth of field"
+        ]
+      ],
+      "ui": "ui_dof"
+    },
+    {
+      "slug": "lens-fx",
+      "id": "PO_LensFX",
+      "name": "Lens FX",
+      "tier": "free",
+      "stage_en": "Right after DOF",
+      "stage_es": "Justo después de DOF",
+      "tag_en": "Bloom, flares, vignette and grain.",
+      "tag_es": "Bloom, destellos, viñeta y grano.",
+      "desc_en": "The final touch of a real camera: light that glows, lens flares with ghosts and anamorphic streaks, a soft vignette and animated film grain.",
+      "desc_es": "El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave y grano de película animado.",
+      "icons": [
+        "bloom",
+        "flare",
+        "vignette",
+        "grain"
+      ],
+      "icons_en": [
+        "Bloom",
+        "Flares",
+        "Vignette",
+        "Film grain"
+      ],
+      "icons_es": [
+        "Bloom",
+        "Destellos",
+        "Viñeta",
+        "Grano"
+      ],
+      "caps_en": [
+        "Bloom with threshold, radius, fill, tint, Add / Screen blend and light quality",
+        "Flares: Subtle, Anamorphic, Vintage, Sci-fi, Dream and Custom",
+        "Ghosts, halo, RGB dispersion and anamorphic streaks",
+        "Vignette from frame to circle, with center and color",
+        "Animated grain with size, color, shadows and highlights"
+      ],
+      "caps_es": [
+        "Bloom con umbral, radio, relleno, tinte, mezcla Add / Screen y calidad liviana",
+        "Destellos: Sutil, Anamórfico, Vintage, Sci-fi, Sueño y Personalizado",
+        "Fantasmas, halo, dispersión RGB y rayas anamórficas",
+        "Viñeta de marco a círculo, con centro y color",
+        "Grano animado con tamaño, color, sombras y luces"
+      ],
+      "styles": [
+        "Subtle",
+        "Anamorphic",
+        "Vintage",
+        "Sci-fi",
+        "Dream",
+        "Custom"
+      ],
+      "controls": [
+        [
+          "Bloom",
+          "On, Intensity, Threshold, Radius, Softness, Tint, Blend, Quality"
+        ],
+        [
+          "Flares",
+          "On, Style, Intensity, Threshold, Softness, Ghosts, Ghost spacing, Lens color, RGB dispersion, Halo, Anamorphic streaks"
+        ],
+        [
+          "Vignette",
+          "On, Amount, Size, Softness, Roundness, Center, Color"
+        ],
+        [
+          "Grain",
+          "On, Amount, Size, Softness, Color, Shadows, Highlights, Animate, Speed, Seed"
+        ]
+      ],
+      "before": "v_particles",
+      "after": "v_lens_full",
+      "gallery": [
+        [
+          "v_lens_full",
+          "All effects"
+        ],
+        [
+          "v_lens_bloom",
+          "Bloom"
+        ],
+        [
+          "v_lens_flares",
+          "Flares"
+        ],
+        [
+          "v_lens_vignette",
+          "Vignette"
+        ],
+        [
+          "v_lens_grain",
+          "Grain"
+        ]
+      ],
+      "ui": "ui_lensfx"
+    },
+    {
+      "slug": "movie",
+      "id": "PO_Movie",
+      "name": "Movie",
+      "tier": "patreon",
+      "stage_en": "After Lens FX",
+      "stage_es": "Después de Lens FX",
+      "tag_en": "A film look in one node.",
+      "tag_es": "Un look de cine en un solo nodo.",
+      "desc_en": "Color grade, halation, lens distortion, chromatic aberration, gate weave and cinema frames. Pick a look and fine-tune it, or build your own.",
+      "desc_es": "Corrección de color, halación, distorsión de lente, aberración cromática, vaivén de película y formatos de cine. Elige un look y ajústalo, o crea el tuyo.",
+      "icons": [
+        "film",
+        "color",
+        "frame",
+        "styles"
+      ],
+      "icons_en": [
+        "Halation",
+        "Color grade",
+        "Cinema frames",
+        "7 looks"
+      ],
+      "icons_es": [
+        "Halación",
+        "Color",
+        "Formatos de cine",
+        "7 looks"
+      ],
+      "caps_en": [
+        "Looks: Neutral, Warm, Cold, Bleach, Faded, Noir and Custom",
+        "Exposure, contrast, saturation, temperature and fade",
+        "Halation with threshold, radius and warmth",
+        "Lens distortion, chromatic aberration and gate weave",
+        "Frames 1.85, 2.00 and 2.39"
+      ],
+      "caps_es": [
+        "Looks: Neutral, Cálido, Frío, Bleach, Desvanecido, Noir y Personalizado",
+        "Exposición, contraste, saturación, temperatura y fade",
+        "Halación con umbral, radio y calidez",
+        "Distorsión de lente, aberración cromática y vaivén de película",
+        "Formatos 1.85, 2.00 y 2.39"
+      ],
+      "styles": [
+        "Neutral",
+        "Warm",
+        "Cold",
+        "Bleach",
+        "Faded",
+        "Noir",
+        "Custom"
+      ],
+      "controls": [
+        [
+          "Movie",
+          "Active, Mix, Look, Exposure, Contrast, Saturation, Temperature, Fade, Halation, Threshold, Radius, Warmth, Distortion, Chromatic, Gate weave, Weave speed, Frame"
+        ]
+      ],
+      "before": "v_particles",
+      "after": "v_movie_warm",
+      "gallery": [
+        [
+          "v_movie_warm",
+          "Warm"
+        ],
+        [
+          "v_movie_cold",
+          "Cold"
+        ],
+        [
+          "v_movie_bleach",
+          "Bleach"
+        ],
+        [
+          "v_movie_faded",
+          "Faded"
+        ],
+        [
+          "v_movie_noir",
+          "Noir"
+        ]
+      ],
+      "ui": "ui_movie"
+    },
+    {
+      "slug": "glass",
+      "id": "PO_Glass",
+      "name": "Glass",
+      "tier": "patreon",
+      "stage_en": "Last step",
+      "stage_es": "Último paso",
+      "tag_en": "Look at your scene through glass.",
+      "tag_es": "Mira tu escena a través de un vidrio.",
+      "desc_en": "Prisms, fluted glass, facets and tunnels with real optics: RGB dispersion, light on the edges and small imperfections. Perfect for music videos and dreamy shots.",
+      "desc_es": "Prismas, vidrio acanalado, facetas y túneles con óptica real: dispersión RGB, luz en los bordes y pequeñas imperfecciones. Ideal para videoclips y planos de ensueño.",
+      "icons": [
+        "prism",
+        "styles",
+        "color",
+        "depth"
+      ],
+      "icons_en": [
+        "6 glass modes",
+        "6 styles",
+        "RGB dispersion",
+        "Depth aware"
+      ],
+      "icons_es": [
+        "6 tipos de vidrio",
+        "6 estilos",
+        "Dispersión RGB",
+        "Usa profundidad"
+      ],
+      "caps_en": [
+        "Modes: Prism, Split, Fluted, Facets, Diopter and Tunnel",
+        "Styles: Soft, Music video, Dream, Crystal, Chaos and Custom",
+        "Copies, spread, rotation, zoom, strip / cell size and center",
+        "Dispersion, copy blur and falloff, edge light and imperfection",
+        "Optional depth TOP so near and far objects bend differently"
+      ],
+      "caps_es": [
+        "Modos: Prisma, Split, Acanalado, Facetas, Dioptría y Túnel",
+        "Estilos: Suave, Videoclip, Sueño, Cristal, Caos y Personalizado",
+        "Copias, separación, rotación, zoom, tamaño de franja / celda y centro",
+        "Dispersión, blur y caída de las copias, luz de borde e imperfección",
+        "Depth TOP opcional para que lo cercano y lo lejano se doblen distinto"
+      ],
+      "styles": [
+        "Soft",
+        "Music video",
+        "Dream",
+        "Crystal",
+        "Chaos",
+        "Custom"
+      ],
+      "controls": [
+        [
+          "Glass",
+          "Active, Mode, Mix, Copies, Spread, Rotation, Zoom, Strip / cell size, Center, Style, Dispersion, Copy blur, Copy falloff, Edge light, Imperfection, Depth amount, Quality"
+        ],
+        [
+          "Advanced",
+          "Depth TOP"
+        ]
+      ],
+      "before": "v_particles",
+      "after": "v_glass_fluted",
+      "gallery": [
+        [
+          "v_glass_fluted",
+          "Fluted"
+        ],
+        [
+          "v_glass_split",
+          "Split"
+        ],
+        [
+          "v_glass_facets",
+          "Facets"
+        ],
+        [
+          "v_glass_diopter",
+          "Diopter"
+        ],
+        [
+          "v_glass_tunnel",
+          "Tunnel"
+        ]
+      ],
+      "ui": "ui_glass"
+    },
+    {
+      "slug": "palette",
+      "id": "PO_Palette",
+      "name": "Palette",
+      "tier": "free",
+      "stage_en": "Colors for your design",
+      "stage_es": "Colores para tu diseño",
+      "tag_en": "Extract a color palette from any image.",
+      "tag_es": "Extrae la paleta de colores de cualquier imagen.",
+      "desc_en": "Load a file, a URL or any TOP and get its main colors. Copy the HEX codes or export them for TouchDesigner, Adobe or the web.",
+      "desc_es": "Carga un archivo, una URL o cualquier TOP y obtén sus colores principales. Copia los códigos HEX o expórtalos para TouchDesigner, Adobe o la web.",
+      "icons": [
+        "palette",
+        "color",
+        "export",
+        "styles"
+      ],
+      "icons_en": [
+        "File / URL / TOP",
+        "Sorted colors",
+        "PNG · ASE · JSON",
+        "Copy HEX"
+      ],
+      "icons_es": [
+        "Archivo / URL / TOP",
+        "Colores ordenados",
+        "PNG · ASE · JSON",
+        "Copiar HEX"
+      ],
+      "caps_en": [
+        "Sources: file, URL or a TOP input",
+        "Choose how many colors and sort by presence, light or hue",
+        "Ignore black and white",
+        "Copy all HEX codes in one click",
+        "Export PNG, ASE (Adobe) and JSON"
+      ],
+      "caps_es": [
+        "Fuentes: archivo, URL o entrada TOP",
+        "Elige cuántos colores y ordénalos por presencia, luz o tono",
+        "Ignora el negro y el blanco",
+        "Copia todos los HEX con un clic",
+        "Exporta PNG, ASE (Adobe) y JSON"
+      ],
+      "styles": [
+        "Presence",
+        "Light",
+        "Hue"
+      ],
+      "controls": [
+        [
+          "Palette",
+          "Active, Source, File, URL, Choose file, Load, Colors, Order, Ignore black & white, Copy all HEX, Save PNG, Save ASE, Save JSON, Export folder"
+        ]
+      ],
+      "before": "",
+      "after": "ui_palette",
+      "gallery": [
+        [
+          "ui_palette",
+          "Panel"
+        ]
+      ],
+      "ui": "ui_palette"
+    },
+    {
+      "slug": "shots",
+      "id": "PO_Shots",
+      "name": "Shots",
+      "tier": "patreon",
+      "stage_en": "Moves the camera and the effects",
+      "stage_es": "Mueve la cámara y los efectos",
+      "tag_en": "Camera shots, cues and scenes.",
+      "tag_es": "Planos de cámara, cues y escenas.",
+      "desc_en": "Save camera shots together with your effects, jump between them with smooth curves, and play them on a timeline. Scenes keep everything for your next show.",
+      "desc_es": "Guarda planos de cámara junto con tus efectos, salta entre ellos con curvas suaves y reprodúcelos en una línea de tiempo. Las escenas guardan todo para tu próximo show.",
+      "icons": [
+        "camera",
+        "timeline",
+        "scenes",
+        "motion"
+      ],
+      "icons_en": [
+        "Camera shots",
+        "Timeline cues",
+        "Scenes",
+        "Any parameter"
+      ],
+      "icons_es": [
+        "Planos de cámara",
+        "Cues en timeline",
+        "Escenas",
+        "Cualquier parámetro"
+      ],
+      "caps_en": [
+        "Save a shot: camera + DOF, Lens FX and Particles settings",
+        "Transitions with Cut, Linear, Smooth, Ease in and Ease out curves",
+        "Timeline with cues, play / pause and preview",
+        "Scenes: save, load, rename and update",
+        "Add any operator and parameter to your shots"
+      ],
+      "caps_es": [
+        "Guarda un plano: cámara + ajustes de DOF, Lens FX y Particles",
+        "Transiciones con curvas Corte, Lineal, Suave, Ease in y Ease out",
+        "Línea de tiempo con cues, play / pausa y preview",
+        "Escenas: guardar, cargar, renombrar y actualizar",
+        "Agrega cualquier operador y parámetro a tus planos"
+      ],
+      "styles": [
+        "Cut",
+        "Linear",
+        "Smooth",
+        "Ease in",
+        "Ease out"
+      ],
+      "controls": [
+        [
+          "Simple",
+          "Shot, Shot name, Save shot, Go to shot, Transition, Effects follow the camera, Include DOF / Lens FX / Particles, New shot, Edit camera"
+        ],
+        [
+          "Timeline",
+          "Play on timeline, Cue curve, Add / Delete cue, Cue transition, Play / pause, Go to start, Preview"
+        ],
+        [
+          "Scenes",
+          "Save as new, Load, Delete, Rename, Update"
+        ],
+        [
+          "Extra",
+          "Operators and parameters"
+        ]
+      ],
+      "before": "",
+      "after": "ui_shots",
+      "gallery": [
+        [
+          "v_particles",
+          "Shot 01"
+        ],
+        [
+          "v_movie_warm",
+          "Shot 02"
+        ],
+        [
+          "v_full",
+          "Shot 03"
+        ]
+      ],
+      "ui": "ui_shots"
+    },
+    {
+      "slug": "po-bar",
+      "id": "PO_Bar",
+      "name": "PO Bar",
+      "tier": "free",
+      "stage_en": "In TouchDesigner's top bar",
+      "stage_es": "En la barra superior de TouchDesigner",
+      "tag_en": "All your PO tools one click away.",
+      "tag_es": "Todas tus herramientas PO a un clic.",
+      "desc_en": "Comes with PO_Tools.tox. Icons in TouchDesigner's top bar open each tool, turn it on and off, add it to the network you are looking at, and open the installer.",
+      "desc_es": "Viene con PO_Tools.tox. Iconos en la barra superior de TouchDesigner que abren cada herramienta, la activan y desactivan, la agregan a la red que estás mirando y abren el instalador.",
+      "icons": [
+        "bar",
+        "export",
+        "styles",
+        "motion"
+      ],
+      "icons_en": [
+        "Top bar",
+        "Installer",
+        "Add to network",
+        "On / off"
+      ],
+      "icons_es": [
+        "Barra superior",
+        "Instalador",
+        "Agregar a la red",
+        "Activar / desactivar"
+      ],
+      "caps_en": [
+        "Click an icon to open the tool's panel",
+        "Right-click to turn it on or off (green = on)",
+        "+ adds a tool from your library to the network you are looking at",
+        "Download icon opens the installer: install, update and remove tools",
+        "Hub: all tools in one window"
+      ],
+      "caps_es": [
+        "Clic en un icono: abre el panel de la herramienta",
+        "Clic derecho: la activa o desactiva (verde = activa)",
+        "+ agrega una herramienta de tu librería a la red que estás mirando",
+        "Icono de descarga: abre el instalador para instalar, actualizar y quitar",
+        "Hub: todas las herramientas en una ventana"
+      ],
+      "styles": [],
+      "controls": [
+        [
+          "PO Tools",
+          "Open installer, Open Hub, Show PO Bar in top bar, About"
+        ]
+      ],
+      "before": "",
+      "after": "ui_installer_win",
+      "gallery": [
+        [
+          "ui_installer_win",
+          "Installer"
+        ],
+        [
+          "ui_bar",
+          "Top bar"
+        ]
+      ],
+      "ui": "ui_installer_win"
+    }
+  ],
+  "pipeline": [
+    {
+      "img": "l_render",
+      "slug": null,
+      "label": "RENDER TOP",
+      "sub_en": "Your scene, as it comes out of TouchDesigner",
+      "sub_es": "Tu escena, tal como sale de TouchDesigner"
+    },
+    {
+      "img": "l_particles",
+      "slug": "particles",
+      "label": "PARTICLES",
+      "sub_en": "Drawn inside the render",
+      "sub_es": "Se dibujan dentro del render"
+    },
+    {
+      "img": "l_dof",
+      "slug": "dof",
+      "label": "DOF",
+      "sub_en": "Depth of field and bokeh",
+      "sub_es": "Profundidad de campo y bokeh"
+    },
+    {
+      "img": "l_lens",
+      "slug": "lens-fx",
+      "label": "LENS FX",
+      "sub_en": "Bloom, flares, vignette, grain",
+      "sub_es": "Bloom, destellos, viñeta, grano"
+    },
+    {
+      "img": "l_movie",
+      "slug": "movie",
+      "label": "MOVIE",
+      "sub_en": "Color, halation, frame",
+      "sub_es": "Color, halación, formato"
+    },
+    {
+      "img": "l_glass",
+      "slug": "glass",
+      "label": "GLASS",
+      "sub_en": "Glass in front of the camera → out",
+      "sub_es": "Vidrio delante de la cámara → salida"
+    }
+  ]
 }

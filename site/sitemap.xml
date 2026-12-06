@@ -22,11 +22,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/dof/"/>
   </url>
   <url>
-    <loc>https://tools.paoolea.com/tools/glass/</loc>
+    <loc>https://tools.paoolea.com/tools/lens-fx/</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/glass/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/glass/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/glass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/lens-fx/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/tools/movie/</loc>
@@ -36,18 +36,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/movie/"/>
   </url>
   <url>
-    <loc>https://tools.paoolea.com/tools/lens-fx/</loc>
+    <loc>https://tools.paoolea.com/tools/glass/</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/lens-fx/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/lens-fx/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/lens-fx/"/>
-  </url>
-  <url>
-    <loc>https://tools.paoolea.com/tools/shots/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/shots/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/shots/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/shots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/glass/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/tools/palette/</loc>
@@ -55,6 +48,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/palette/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/palette/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/palette/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/tools/shots/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/shots/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/shots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/shots/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/tools/po-bar/</loc>
@@ -92,11 +92,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/dof/"/>
   </url>
   <url>
-    <loc>https://tools.paoolea.com/es/tools/glass/</loc>
+    <loc>https://tools.paoolea.com/es/tools/lens-fx/</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/glass/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/glass/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/glass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/lens-fx/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/es/tools/movie/</loc>
@@ -106,18 +106,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/movie/"/>
   </url>
   <url>
-    <loc>https://tools.paoolea.com/es/tools/lens-fx/</loc>
+    <loc>https://tools.paoolea.com/es/tools/glass/</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/lens-fx/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/lens-fx/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/lens-fx/"/>
-  </url>
-  <url>
-    <loc>https://tools.paoolea.com/es/tools/shots/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/shots/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/shots/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/shots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/glass/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/es/tools/palette/</loc>
@@ -125,6 +118,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/palette/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/palette/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/palette/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/tools/shots/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/shots/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/shots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/shots/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/es/tools/po-bar/</loc>
