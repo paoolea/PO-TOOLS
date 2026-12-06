@@ -40,12 +40,12 @@
     {
       "id": "PO_Shots",
       "name": "Shots",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "tier": "patreon",
       "file": "PO_Shots.tox",
       "description_en": "Camera shots: cues, playback and curves",
       "description_es": "Planos de cámara: cues, reproducción y curvas",
-      "sha256": "845f2f082ff7f769dd81633ef9245610866b820bead885a09f7d08166ba03401",
+      "sha256": "ecd083a660c373d0ed51d09f258c3784f7b2ee54aebecb34132f039245aa26bc",
       "td_build": "2025.33230"
     },
     {
