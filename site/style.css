@@ -1,0 +1,24 @@
+/* PO Tools web: estilo oscuro con el verde de marca */
+:root { --bg: #0b0b0b; --card: #141414; --line: #2a2a2a; --txt: #e8e8e6; --dim: #9a9a98; --acc: #b3e0a3; --lil: #9e85b8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--txt); font: 15px/1.6 Consolas, 'SF Mono', Menlo, monospace; }
+main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+a { color: var(--acc); }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.logo { font-size: 22px; } .logo b { color: var(--acc); } .logo span { color: var(--dim); font-size: 13px; }
+.lang button { background: none; border: 1px solid var(--line); color: var(--dim); font: inherit; padding: 4px 10px; cursor: pointer; }
+.lang button.on { color: var(--bg); background: var(--acc); border-color: var(--acc); }
+body.es .en, body:not(.es) .es { display: none; }
+.hero { padding: 56px 0 40px; } .hero h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; } .hero p { color: var(--dim); max-width: 640px; }
+.btn { display: inline-block; background: var(--acc); color: #0b0b0b; text-decoration: none; padding: 14px 22px; font-weight: bold; margin: 16px 12px 0 0; }
+.btn.ghost { background: none; color: var(--txt); border: 1px solid var(--line); }
+h2 { font-size: 15px; color: var(--acc); letter-spacing: .08em; margin: 48px 0 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.card { background: var(--card); border: 1px solid var(--line); padding: 16px; } .card h3 { margin: 0; font-size: 17px; }
+.card p { color: #c8c8c6; margin: 8px 0 4px; font-size: 14px; } .card small { color: var(--dim); }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tag { font-size: 11px; font-weight: normal; letter-spacing: .06em; white-space: nowrap; } .free { color: var(--acc); } .pat { color: var(--lil); }
+.dim { color: var(--dim); }
+ol, ul { padding-left: 22px; margin: 0; } li { margin: 6px 0; } code { background: #1c1c1c; padding: 1px 6px; }
+.box { background: var(--card); border: 1px solid var(--line); padding: 18px 22px; } .box .first { margin-top: 0; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; display: flex; gap: 16px; flex-wrap: wrap; }
