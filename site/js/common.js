@@ -24,7 +24,10 @@ PO.esc = function (s) {
 // ---------- datos ----------
 PO.loadData = function () {
   var tools = fetch('/data/tools.json').then(function (r) { return r.json(); });
-  var man = fetch(PO.MANIFEST, { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; });
+  var man = Promise.race([
+    fetch(PO.MANIFEST, { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; }),
+    new Promise(function (r) { setTimeout(function () { r(null); }, 1200); })
+  ]);
   return Promise.all([tools, man]).then(function (res) {
     var d = res[0], m = res[1], ver = {};
     if (m && m.tools) m.tools.forEach(function (t) { ver[t.id] = t.version; });
@@ -150,8 +153,45 @@ PO.footer = function () {
   gsap.from(w.children, { yPercent: 100, opacity: 0, stagger: .05, duration: 1.2, ease: 'power4.out', scrollTrigger: { trigger: w, start: 'top 95%', once: true } });
 };
 
+// ---------- velo: tapa la carga y hace la transición entre páginas ----------
+PO.fonts = function () {
+  var fr = document.fonts ? document.fonts.ready : Promise.resolve();
+  return Promise.race([fr, new Promise(function (r) { setTimeout(r, 1500); })]);
+};
+PO.unveil = function () {
+  var v = document.querySelector('.veil');
+  if (!v || v.dataset.gone) return;
+  v.dataset.gone = 1;
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+  if (window.gsap && !PO.reduce) gsap.to(v, { opacity: 0, duration: .55, ease: 'power2.out', onComplete: function () { v.style.display = 'none'; } });
+  else v.style.display = 'none';
+};
+PO.goHash = function () {
+  if (!location.hash) return;
+  var t = document.querySelector(location.hash); if (!t) return;
+  if (PO.lenis) PO.lenis.scrollTo(t, { offset: -64, immediate: true }); else t.scrollIntoView();
+};
+PO.leave = function (href) {
+  var v = document.querySelector('.veil');
+  if (!v || !window.gsap || PO.reduce) { location.href = href; return; }
+  v.style.display = ''; v.dataset.gone = '';
+  gsap.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .3, ease: 'power2.in', onComplete: function () { location.href = href; } });
+};
+
 // ---------- inicio ----------
 PO.init = function () {
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.scrollTo(0, 0);
+  setTimeout(PO.unveil, 3000);   // por si algo falla, el velo nunca queda puesto
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { var v = document.querySelector('.veil'); if (v) { v.style.display = 'none'; v.style.opacity = 0; } } });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0 || a.target) return;
+    var u = new URL(a.href, location.href);
+    if (u.origin !== location.origin || /\.(tox|zip|jpg|webp)$/i.test(u.pathname)) return;
+    if (u.pathname === location.pathname) return;      // misma página (anclas): lo maneja Lenis
+    e.preventDefault(); PO.leave(u.href);
+  });
   var l = 'en';
   try { l = localStorage.getItem('po-lang') || ((navigator.language || '').slice(0, 2) === 'es' ? 'es' : 'en'); } catch (e) {}
   document.querySelectorAll('[data-lang]').forEach(function (b) { b.addEventListener('click', function () { PO.setLang(b.dataset.lang); }); });
@@ -165,8 +205,11 @@ PO.init = function () {
       lenis.on('scroll', ScrollTrigger.update);
       gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
       gsap.ticker.lagSmoothing(0);
-      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-        a.addEventListener('click', function (e) { var t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -64 }); } });
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href*="#"]'); if (!a) return;
+        var u = new URL(a.href, location.href);
+        if (u.pathname !== location.pathname || !u.hash) return;
+        var t = document.querySelector(u.hash); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -64 }); }
       });
     }
   }

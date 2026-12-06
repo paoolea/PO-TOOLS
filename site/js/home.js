@@ -218,16 +218,22 @@
     PO.magnetic();
   }
 
-  heroIntro();
-  PO.reveals(document);
   document.getElementById('heroBA').innerHTML = PO.baHTML('/img/src_clean.webp', '/img/chain4.webp', 'Render TOP', 'PO Tools');
   PO.beforeAfter(document.querySelector('#heroBA .ba'));
 
-  PO.loadData().then(function (d) {
-    DATA = d;
-    pipeline(d);
-    renderTools(true);
-    document.addEventListener('po:lang', function () { renderTools(false); });
+  // todo se arma debajo del velo; recién cuando la página tiene su alto final, se muestra
+  var start = function (d) {
+    if (d) {
+      DATA = d;
+      pipeline(d);
+      renderTools(true);
+      document.addEventListener('po:lang', function () { renderTools(false); });
+    }
+    heroIntro();
+    PO.reveals(document);
     if (window.ScrollTrigger) ScrollTrigger.refresh();
-  });
+    PO.goHash();
+    PO.unveil();
+  };
+  Promise.all([PO.loadData(), PO.fonts()]).then(function (r) { start(r[0]); }, function () { start(null); });
 })();

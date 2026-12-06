@@ -112,7 +112,10 @@
     IDX = Math.max(0, d.tools.findIndex(function (t) { return t.slug === slug; }));
     T = d.tools[IDX];
     cur = T.before ? 1 : 0;
-    render();
-    document.addEventListener('po:lang', function () { render(); });
-  });
+    PO.fonts().then(function () {
+      render();
+      document.addEventListener('po:lang', function () { render(); });
+      PO.unveil();
+    });
+  }, function () { PO.unveil(); });
 })();
