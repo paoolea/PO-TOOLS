@@ -1,11 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="@LANG">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PO Tools · TouchDesigner tools by Pao Olea</title>
-<meta name="description" content="A TouchDesigner tool by Pao Olea. Styles, controls and before / after.">
-<meta property="og:image" content="https://tools.paoolea.com/img/og.jpg">
+<!--@HEAD-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
@@ -25,26 +23,26 @@
     <a href="/#tools"><span class="en">Tools</span><span class="es">Herramientas</span></a>
     <a href="/#install"><span class="en">Install</span><span class="es">Instalar</span></a>
     <a href="/#patreon">Patreon</a>
-    <a href="/docs">Docs</a>
+    <a href="/docs/">Docs</a>
   </div>
   <div class="right">
-    <div class="lang"><button data-lang="en">EN</button><button data-lang="es">ES</button></div>
+    <!--@LANGSWITCH-->
     <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="en">Download</span><span class="es">Descargar</span></a>
   </div>
 </div></nav>
 
-<main class="tp"><div class="wrap" id="tool"><p class="mono dim" style="padding:120px 0">Loading…</p></div></main>
+<main class="docs"><div class="wrap" id="docs"><!--@MAIN--></div></main>
 
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div class="c"><span class="mono dim">PO Tools</span><a href="/#tools"><span class="en">Tools</span><span class="es">Herramientas</span></a><a href="/#install"><span class="en">Install</span><span class="es">Instalar</span></a><a href="/docs">Docs</a><a href="/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/#tools"><span class="en">Tools</span><span class="es">Herramientas</span></a><a href="/#install"><span class="en">Install</span><span class="es">Instalar</span></a><a href="/docs/">Docs</a><a href="/#faq">FAQ</a></div>
       <div class="c"><span class="mono dim"><span class="en">Support</span><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW">PayPal</a></div>
       <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS">GitHub</a></div>
       <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="en">License</span><span class="es">Licencia</span></a></div>
     </div>
     <div class="wordmark" aria-hidden="true">PO TOOLS</div>
-    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+    <div class="foot-b mono dim"><span>© <span id="year">@YEAR</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
   </div>
 </footer>
 
@@ -52,6 +50,7 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="/js/common.js"></script>
-<script src="/js/tool.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/docs.js"></script>
 </body>
 </html>

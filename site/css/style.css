@@ -86,8 +86,9 @@ body.es .en, body:not(.es) .es { display: none !important; }
 .nav .links a:hover { color: var(--txt); }
 .nav .right { display: flex; align-items: center; gap: 10px; }
 .lang { display: flex; border: 1px solid var(--line); border-radius: 99px; overflow: hidden; }
-.lang button { font: 500 11px var(--mono); padding: 6px 10px; color: var(--dim); }
-.lang button.on { background: var(--txt); color: var(--bg); }
+.lang button, .lang a { font: 500 11px var(--mono); padding: 6px 10px; color: var(--dim); transition: color .2s; }
+.lang a:hover { color: var(--txt); }
+.lang button.on, .lang a.on { background: var(--txt); color: var(--bg); }
 @media (max-width: 860px) { .nav .links { display: none; } }
 
 /* ---------- buttons ---------- */

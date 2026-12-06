@@ -5,16 +5,17 @@ PO.MANIFEST = 'https://raw.githubusercontent.com/paoolea/PO-TOOLS/main/manifest.
 PO.DOWNLOAD = 'https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox';
 PO.PATREON = 'https://www.patreon.com/pao_olea';
 
-// ---------- idioma ----------
-PO.lang = 'en';
+// ---------- idioma: viene de la dirección (/ en inglés, /es/ en español) ----------
+PO.lang = document.documentElement.lang === 'es' ? 'es' : 'en';
+// enlace interno en el idioma de la página: PO.href('/tools/dof/') → /es/tools/dof/
+PO.href = function (p) { return PO.lang === 'es' ? '/es' + p : p; };
+// cambiar de idioma = ir a la misma página en el otro idioma (y recordarlo)
 PO.setLang = function (l) {
-  PO.lang = l === 'es' ? 'es' : 'en';
-  document.body.classList.toggle('es', PO.lang === 'es');
-  document.documentElement.lang = PO.lang;
-  document.querySelectorAll('[data-lang]').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === PO.lang); });
-  try { localStorage.setItem('po-lang', PO.lang); } catch (e) {}
-  document.dispatchEvent(new CustomEvent('po:lang'));
-  if (window.ScrollTrigger) ScrollTrigger.refresh();
+  l = l === 'es' ? 'es' : 'en';
+  try { localStorage.setItem('po-lang', l); } catch (e) {}
+  if (l === PO.lang) return;
+  var alt = document.querySelector('link[rel=alternate][hreflang="' + l + '"]');
+  location.href = (alt ? new URL(alt.href).pathname : (l === 'es' ? '/es/' : '/')) + location.hash;
 };
 PO.t = function (o, k) { return (o && (o[k + '_' + PO.lang] || o[k + '_en'])) || ''; };
 PO.esc = function (s) {
@@ -236,10 +237,15 @@ PO.init = function () {
     if (window.POVT && POVT.on) return;                 // la banda la hace el navegador (View Transitions)
     e.preventDefault(); PO.leave(u.href);
   });
-  var l = 'en';
-  try { l = localStorage.getItem('po-lang') || ((navigator.language || '').slice(0, 2) === 'es' ? 'es' : 'en'); } catch (e) {}
-  document.querySelectorAll('[data-lang]').forEach(function (b) { b.addEventListener('click', function () { PO.setLang(b.dataset.lang); }); });
-  PO.setLang(l);
+  document.body.classList.toggle('es', PO.lang === 'es');
+  document.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.classList.toggle('on', b.dataset.lang === PO.lang);
+    b.addEventListener('click', function (e) {
+      try { localStorage.setItem('po-lang', b.dataset.lang); } catch (x) {}
+      if (b.tagName !== 'A') { e.preventDefault(); PO.setLang(b.dataset.lang); }
+      else if (location.hash) { e.preventDefault(); location.href = b.getAttribute('href') + location.hash; }
+    });
+  });
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
 
   if (window.gsap) {

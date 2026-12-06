@@ -1,2 +1,3 @@
-/tools/:slug  /tool  200
-/tools/:slug/  /tool  200
+/tool        /        301
+/tool.html   /        301
+/docs.html   /docs/   301

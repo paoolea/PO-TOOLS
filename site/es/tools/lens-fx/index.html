@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- Generado por web/build_site.mjs desde web/templates/. Los cambios se hacen allí y después: node web/build_site.mjs -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO Lens FX para TouchDesigner · Bloom, destellos, viñeta y grano</title>
+<meta name="description" content="Bloom, destellos, viñeta y grano. El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pao Olea">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.paoolea.com/es/tools/lens-fx/">
+<link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/lens-fx/">
+<link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/lens-fx/">
+<link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/lens-fx/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PO Tools">
+<meta property="og:locale" content="es_LA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://tools.paoolea.com/es/tools/lens-fx/">
+<meta property="og:title" content="PO Lens FX para TouchDesigner · Bloom, destellos, viñeta y grano">
+<meta property="og:description" content="Bloom, destellos, viñeta y grano. El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave…">
+<meta property="og:image" content="https://tools.paoolea.com/img/og/lens-fx.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PO Lens FX · Bloom, destellos, viñeta y grano">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PO Lens FX para TouchDesigner · Bloom, destellos, viñeta y grano">
+<meta name="twitter:description" content="Bloom, destellos, viñeta y grano. El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave…">
+<meta name="twitter:image" content="https://tools.paoolea.com/img/og/lens-fx.jpg">
+<script>try{var l=localStorage.getItem('po-lang'),x=document.referrer.indexOf(location.origin)!==0;if(l==='en'&&x)location.replace('/tools/lens-fx/'+location.hash)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tools.paoolea.com/#pao","name":"Pao Olea","url":"https://www.paoolea.com","sameAs":["https://www.patreon.com/pao_olea","https://github.com/paoolea"]},{"@type":"SoftwareApplication","@id":"https://tools.paoolea.com/es/tools/lens-fx/#app","name":"PO Lens FX","url":"https://tools.paoolea.com/es/tools/lens-fx/","description":"Bloom, destellos, viñeta y grano. El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave…","inLanguage":"es","applicationCategory":"MultimediaApplication","applicationSubCategory":"TouchDesigner component","operatingSystem":"Windows","softwareRequirements":"TouchDesigner 2025.33230 o más nuevo","image":["https://tools.paoolea.com/img/og/lens-fx.jpg","https://tools.paoolea.com/img/v_lens_full.webp"],"author":{"@id":"https://tools.paoolea.com/#pao"},"isPartOf":{"@id":"https://tools.paoolea.com/#website"},"isAccessibleForFree":true,"featureList":"Bloom con umbral, radio, relleno, tinte, mezcla Add / Screen y calidad liviana · Destellos: Sutil, Anamórfico, Vintage, Sci-fi, Sueño y Personalizado · Fantasmas, halo, dispersión RGB y rayas anamórficas · Viñeta de marco a círculo, con centro y color · Grano animado con tamaño, color, sombras y luces","softwareVersion":"0.1.1","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://tools.paoolea.com/es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://tools.paoolea.com/es/#tools"},{"@type":"ListItem","position":3,"name":"PO Lens FX","item":"https://tools.paoolea.com/es/tools/lens-fx/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/vt.js"></script>
+</head>
+<body class="es">
+<div class="veil" aria-hidden="true"><span class="vmark">PO</span></div>
+<noscript><style>.veil{display:none}</style></noscript>
+<div class="vt-load" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav solid"><div class="wrap">
+  <a class="logo" href="/es/"><span class="mark">PO</span>PO Tools</a>
+  <div class="links">
+    <a href="/es/#pipeline"><span class="es">Flujo</span></a>
+    <a href="/es/#tools"><span class="es">Herramientas</span></a>
+    <a href="/es/#install"><span class="es">Instalar</span></a>
+    <a href="/es/#patreon">Patreon</a>
+    <a href="/es/docs/">Docs</a>
+  </div>
+  <div class="right">
+    <div class="lang"><a href="/tools/lens-fx/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/tools/lens-fx/" hreflang="es" lang="es" data-lang="es">ES</a></div>
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="es">Descargar</span></a>
+  </div>
+</div></nav>
+
+<main class="tp"><div class="wrap" id="tool"><div class="tp-top mono dim"><a href="/es/#tools">← Todas las herramientas</a><span>Herramienta 05 / 08</span><span>v0.1.1</span></div><div class="tp-grid"><div class="tp-info"><div class="row"><span class="mono dim">Justo después de DOF</span><span class="tag free">Free</span></div><div class="bignum" id="bignum" aria-hidden="true">05</div><h1>Lens FX</h1><p class="lead">Bloom, destellos, viñeta y grano. El toque final de una cámara real: luz que brilla, destellos de lente con fantasmas y rayas anamórficas, una viñeta suave y grano de película animado.</p><div class="acc-list"><div class="acc-item open"><button aria-expanded="true"><span>Qué hace</span><i class="pm"></i></button><div class="acc-body" style="height:auto"><div><ul><li>Bloom con umbral, radio, relleno, tinte, mezcla Add / Screen y calidad liviana</li><li>Destellos: Sutil, Anamórfico, Vintage, Sci-fi, Sueño y Personalizado</li><li>Fantasmas, halo, dispersión RGB y rayas anamórficas</li><li>Viñeta de marco a círculo, con centro y color</li><li>Grano animado con tamaño, color, sombras y luces</li></ul></div></div></div><div class="acc-item"><button aria-expanded="false"><span>Estilos</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div><div class="chips"><span class="chip">Subtle</span><span class="chip">Anamorphic</span><span class="chip">Vintage</span><span class="chip">Sci-fi</span><span class="chip">Dream</span><span class="chip">Custom</span></div></div></div></div><div class="acc-item"><button aria-expanded="false"><span>Controles</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div><div class="ctrl"><b>Bloom</b><span>On, Intensity, Threshold, Radius, Softness, Tint, Blend, Quality</span></div><div class="ctrl"><b>Flares</b><span>On, Style, Intensity, Threshold, Softness, Ghosts, Ghost spacing, Lens color, RGB dispersion, Halo, Anamorphic streaks</span></div><div class="ctrl"><b>Vignette</b><span>On, Amount, Size, Softness, Roundness, Center, Color</span></div><div class="ctrl"><b>Grain</b><span>On, Amount, Size, Softness, Color, Shadows, Highlights, Animate, Speed, Seed</span></div></div></div></div><div class="acc-item"><button aria-expanded="false"><span>Requisitos</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div>TouchDesigner 2025.33230 o más nuevo · probado en Windows.</div></div></div><div class="acc-item"><button aria-expanded="false"><span>Licencia</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div>Úsala en trabajos personales y comerciales y vende lo que hagas. No compartas ni revendas la herramienta. <a class="acc" href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md">Licencia completa</a></div></div></div></div><div class="tp-cta"><a class="btn solid" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">Descargar gratis</a><a class="btn line" href="/es/#install">Cómo instalar</a></div><p class="tp-note">Gratis con PO_Tools.tox. Se instala desde el instalador.</p><a class="tp-doc" href="/es/docs/#lens-fx"><span class="mono">Documentación</span><span>Cómo funciona, cómo se usa y cada parámetro →</span></a></div><div class="viewer"><div class="ba" data-ba><img src="/img/v_particles.webp" alt="Antes" draggable="false"><img class="after" src="/img/v_lens_full.webp" alt="All effects" draggable="false"><div class="bar"></div><div class="knob">&lt;&gt;</div><span class="lab l">Antes</span><span class="lab r">All effects</span></div><div class="strip"><button class="thumb" data-i="0"><img src="/img/v_particles-s.webp" alt="Lens FX · Antes" loading="lazy"><span><i>00</i>Antes</span></button><button class="thumb" data-i="1"><img src="/img/v_lens_full-s.webp" alt="Lens FX · All effects" loading="lazy"><span><i>01</i>All effects</span></button><button class="thumb" data-i="2"><img src="/img/v_lens_bloom-s.webp" alt="Lens FX · Bloom" loading="lazy"><span><i>02</i>Bloom</span></button><button class="thumb" data-i="3"><img src="/img/v_lens_flares-s.webp" alt="Lens FX · Flares" loading="lazy"><span><i>03</i>Flares</span></button><button class="thumb" data-i="4"><img src="/img/v_lens_vignette-s.webp" alt="Lens FX · Vignette" loading="lazy"><span><i>04</i>Vignette</span></button><button class="thumb" data-i="5"><img src="/img/v_lens_grain-s.webp" alt="Lens FX · Grain" loading="lazy"><span><i>05</i>Grain</span></button></div><div class="mono dim" style="margin-top:12px">Arrastra la línea para comparar · haz clic en un estilo</div></div></div><section class="uiwrap"><div class="shead" style="margin-bottom:28px"><div class="idx mono dim">( Panel )</div><h2 class="rv">Un panel nativo dentro de TouchDesigner.</h2><p class="rv">Arrastra para cambiar un valor, haz clic en el número para escribirlo y clic derecho para volver al inicial.</p></div><div class="frame clip"><div class="bar"><i></i><i></i><i></i></div><img src="/img/ui_lensfx.webp" alt="Lens FX panel en TouchDesigner" loading="lazy"></div></section><section class="uiwrap"><div class="mono dim">( Dónde va )</div><div class="mini-pipe"><a href="/es/tools/particles/" class="">PARTICLES<small>Se dibujan dentro del render</small></a><a href="/es/tools/dof/" class="">DOF<small>Profundidad de campo y bokeh</small></a><a href="/es/tools/lens-fx/" class="on">LENS FX<small>Bloom, destellos, viñeta, grano</small></a><a href="/es/tools/movie/" class="">MOVIE<small>Color, halación, formato</small></a><a href="/es/tools/glass/" class="">GLASS<small>Vidrio delante de la cámara → salida</small></a><a href="/es/tools/shots/" class="">SHOTS<small>Mueve la cámara y los efectos</small></a><a href="/es/tools/palette/" class="">PALETTE<small>Colores para tu diseño</small></a></div></section><a class="nexttool" href="/es/tools/shots/" data-cursor="Next" data-cursor-es="Sigue"><div class="mono dim">Siguiente herramienta · 06</div><div class="n"><span>Shots</span><svg viewBox="0 0 90 40" aria-hidden="true"><path d="M0 20h86M66 2l20 18-20 18"/></svg></div></a></div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/es/#tools"><span class="es">Herramientas</span></a><a href="/es/#install"><span class="es">Instalar</span></a><a href="/es/docs/">Docs</a><a href="/es/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS">GitHub</a></div>
+      <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="es">Licencia</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">PO TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/tool.js"></script>
+</body>
+</html>

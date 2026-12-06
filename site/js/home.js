@@ -89,12 +89,12 @@
     var P = d.pipeline, L = [], T = [], N = P.length, MID = (N - 1) / 2;
     P.forEach(function (p, i) {
       var a = document.createElement('a');
-      a.className = 'layer'; a.href = (p.slug ? '/tools/' + p.slug : '#tools'); a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
+      a.className = 'layer'; a.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : '#tools'); a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
       a.innerHTML = '<div class="fl"><div class="face"><img src="' + PO.img(p.img, true) + '" alt="' + PO.esc(p.label) + '" loading="lazy"></div></div>';
       a.style.zIndex = 10 + i;
       stack.appendChild(a); L.push(a);
       var lb = document.createElement('a');
-      lb.className = 'plabel'; lb.href = (p.slug ? '/tools/' + p.slug : '#tools');
+      lb.className = 'plabel'; lb.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : '#tools');
       lb.innerHTML = '<span class="tick"></span><span class="n">0' + (i + 1) + '</span><span class="t">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></span><span class="brk"></span>';
       labs.appendChild(lb); T.push(lb);
       var hover = function (on) { a.classList.toggle('on', on); lb.classList.toggle('on', on); };
@@ -181,35 +181,10 @@
   }
 
   // ---------- lista de herramientas ----------
-  function toolRow(t) {
-    var isUI = !t.before;
-    var media = isUI
-      ? '<img class="a" src="' + PO.img(t.after) + '" alt="' + PO.esc(t.name) + ' panel" loading="lazy">'
-      : '<img class="a" src="' + PO.img(t.after, true) + '" alt="' + PO.esc(t.name) + '" loading="lazy"><img class="b" src="' + PO.img(t.before, true) + '" alt="" loading="lazy">' +
-        '<span class="lab"><span class="al">' + PO.esc(t.name) + '</span><span class="bl">' + (PO.lang === 'es' ? 'Antes' : 'Before') + '</span></span>';
-    var icons = t.icons.map(function (k, i) { return '<div class="ico">' + PO.icon(k) + '<span>' + PO.esc((t['icons_' + PO.lang] || t.icons_en)[i]) + '</span></div>'; }).join('');
-    var cta = t.tier === 'free'
-      ? '<a class="btn solid sm" href="' + PO.DOWNLOAD + '">' + (PO.lang === 'es' ? 'Descargar gratis' : 'Download free') + '</a>'
-      : '<a class="btn pat sm" href="' + PO.PATREON + '">' + (PO.lang === 'es' ? 'En Patreon' : 'Get on Patreon') + '</a>';
-    return '<article class="trow' + (isUI ? ' ui' : '') + '">' +
-      '<div class="info">' +
-        '<div class="num"><b>' + t.num + '</b><span class="vline"></span></div>' +
-        '<h3>' + PO.esc(t.name) + ' <span class="tag ' + t.tier + '">' + (t.tier === 'free' ? 'Free' : 'Patreon') + '</span></h3>' +
-        '<p>' + PO.esc(PO.t(t, 'tag')) + ' ' + PO.esc(PO.t(t, 'desc')) + '</p>' +
-        '<div class="stagel mono dim">↳ ' + PO.esc(PO.t(t, 'stage')) + (t.version ? ' · v' + PO.esc(t.version) : '') + '</div>' +
-        '<div class="icons">' + icons + '</div>' +
-        '<div class="more"><a class="btn line sm" href="/tools/' + t.slug + '">' + (PO.lang === 'es' ? 'Ver herramienta' : 'See the tool') + ' →</a>' + cta + '</div>' +
-      '</div>' +
-      '<a class="media clip" href="/tools/' + t.slug + '" data-cursor="View" data-cursor-es="Ver">' + media + '</a>' +
-    '</article>';
-  }
   function renderTools(anim) {
     var box = document.getElementById('toolList');
-    box.innerHTML = DATA.tools.map(toolRow).join('');
-    var ul = document.getElementById('tierList');
-    ul.innerHTML = DATA.tools.map(function (t) {
-      return '<li><a href="/tools/' + t.slug + '">' + PO.esc(t.name) + '</a><span class="' + (t.tier === 'free' ? 'acc' : '') + '" style="' + (t.tier === 'free' ? '' : 'color:var(--lil)') + '">' + (t.tier === 'free' ? 'Free' : 'Adventurer+') + '</span></li>';
-    }).join('');
+    box.innerHTML = PO.R.toolRows(DATA);
+    document.getElementById('tierList').innerHTML = PO.R.tierList(DATA);
     if (anim && window.gsap && !PO.reduce) {
       box.querySelectorAll('.trow').forEach(function (row) {
         if (PO.arrived() && PO.inView(row)) return;
@@ -233,7 +208,6 @@
       DATA = d;
       pipeline(d);
       renderTools(true);
-      document.addEventListener('po:lang', function () { renderTools(false); });
     }
     heroIntro();
     PO.reveals(document);

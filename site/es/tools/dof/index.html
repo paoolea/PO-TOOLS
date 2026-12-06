@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- Generado por web/build_site.mjs desde web/templates/. Los cambios se hacen allí y después: node web/build_site.mjs -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO DOF para TouchDesigner · Profundidad de campo real con bokeh de cine</title>
+<meta name="description" content="Profundidad de campo real con bokeh de cine. Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pao Olea">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.paoolea.com/es/tools/dof/">
+<link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/dof/">
+<link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/dof/">
+<link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/dof/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PO Tools">
+<meta property="og:locale" content="es_LA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://tools.paoolea.com/es/tools/dof/">
+<meta property="og:title" content="PO DOF para TouchDesigner · Profundidad de campo real con bokeh de cine">
+<meta property="og:description" content="Profundidad de campo real con bokeh de cine. Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente…">
+<meta property="og:image" content="https://tools.paoolea.com/img/og/dof.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PO DOF · Profundidad de campo real con bokeh de cine">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PO DOF para TouchDesigner · Profundidad de campo real con bokeh de cine">
+<meta name="twitter:description" content="Profundidad de campo real con bokeh de cine. Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente…">
+<meta name="twitter:image" content="https://tools.paoolea.com/img/og/dof.jpg">
+<script>try{var l=localStorage.getItem('po-lang'),x=document.referrer.indexOf(location.origin)!==0;if(l==='en'&&x)location.replace('/tools/dof/'+location.hash)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tools.paoolea.com/#pao","name":"Pao Olea","url":"https://www.paoolea.com","sameAs":["https://www.patreon.com/pao_olea","https://github.com/paoolea"]},{"@type":"SoftwareApplication","@id":"https://tools.paoolea.com/es/tools/dof/#app","name":"PO DOF","url":"https://tools.paoolea.com/es/tools/dof/","description":"Profundidad de campo real con bokeh de cine. Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente…","inLanguage":"es","applicationCategory":"MultimediaApplication","applicationSubCategory":"TouchDesigner component","operatingSystem":"Windows","softwareRequirements":"TouchDesigner 2025.33230 o más nuevo","image":["https://tools.paoolea.com/img/og/dof.jpg","https://tools.paoolea.com/img/v_dof.webp"],"author":{"@id":"https://tools.paoolea.com/#pao"},"isPartOf":{"@id":"https://tools.paoolea.com/#website"},"isAccessibleForFree":false,"featureList":"Modos de foco: slider, clic en la imagen o seguir un objeto · Estilos: Suave, Cine, Macro, Sueño, Bokeh y Personalizado · Bokeh con aspas (0 = redondo), rotación, umbral e intensidad · Desenfoque delantero y trasero por separado, zona nítida y suavizado del foco · Encuentra tu Render TOP solo · Calidad Rápida, Media y Alta","softwareVersion":"0.3.1"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://tools.paoolea.com/es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://tools.paoolea.com/es/#tools"},{"@type":"ListItem","position":3,"name":"PO DOF","item":"https://tools.paoolea.com/es/tools/dof/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/vt.js"></script>
+</head>
+<body class="es">
+<div class="veil" aria-hidden="true"><span class="vmark">PO</span></div>
+<noscript><style>.veil{display:none}</style></noscript>
+<div class="vt-load" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav solid"><div class="wrap">
+  <a class="logo" href="/es/"><span class="mark">PO</span>PO Tools</a>
+  <div class="links">
+    <a href="/es/#pipeline"><span class="es">Flujo</span></a>
+    <a href="/es/#tools"><span class="es">Herramientas</span></a>
+    <a href="/es/#install"><span class="es">Instalar</span></a>
+    <a href="/es/#patreon">Patreon</a>
+    <a href="/es/docs/">Docs</a>
+  </div>
+  <div class="right">
+    <div class="lang"><a href="/tools/dof/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/tools/dof/" hreflang="es" lang="es" data-lang="es">ES</a></div>
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="es">Descargar</span></a>
+  </div>
+</div></nav>
+
+<main class="tp"><div class="wrap" id="tool"><div class="tp-top mono dim"><a href="/es/#tools">← Todas las herramientas</a><span>Herramienta 02 / 08</span><span>v0.3.1</span></div><div class="tp-grid"><div class="tp-info"><div class="row"><span class="mono dim">Justo después del Render TOP</span><span class="tag patreon">Patreon · Adventurer+</span></div><div class="bignum" id="bignum" aria-hidden="true">02</div><h1>DOF</h1><p class="lead">Profundidad de campo real con bokeh de cine. Lee la profundidad de tu Render TOP y desenfoca lo que está fuera de foco, con bokeh con forma como un lente real. Enfoca con un slider, haciendo clic en la imagen o siguiendo un objeto.</p><div class="acc-list"><div class="acc-item open"><button aria-expanded="true"><span>Qué hace</span><i class="pm"></i></button><div class="acc-body" style="height:auto"><div><ul><li>Modos de foco: slider, clic en la imagen o seguir un objeto</li><li>Estilos: Suave, Cine, Macro, Sueño, Bokeh y Personalizado</li><li>Bokeh con aspas (0 = redondo), rotación, umbral e intensidad</li><li>Desenfoque delantero y trasero por separado, zona nítida y suavizado del foco</li><li>Encuentra tu Render TOP solo · Calidad Rápida, Media y Alta</li></ul></div></div></div><div class="acc-item"><button aria-expanded="false"><span>Estilos</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div><div class="chips"><span class="chip">Soft</span><span class="chip">Cinema</span><span class="chip">Macro</span><span class="chip">Dream</span><span class="chip">Bokeh</span><span class="chip">Custom</span></div></div></div></div><div class="acc-item"><button aria-expanded="false"><span>Controles</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div><div class="ctrl"><b>Simple</b><span>Active, Focus mode, Focus, Blur, Sharp zone, Style, Show focus zone</span></div><div class="ctrl"><b>Advanced</b><span>Object to follow, Click point, Focus fine-tune, Focus smoothing, Max blur, Front / Back blur, Quality, Blades, Blade rotation, Bokeh threshold, Bokeh intensity, Render TOP</span></div></div></div></div><div class="acc-item"><button aria-expanded="false"><span>Requisitos</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div>TouchDesigner 2025.33230 o más nuevo · probado en Windows.</div></div></div><div class="acc-item"><button aria-expanded="false"><span>Licencia</span><i class="pm"></i></button><div class="acc-body" style="height:0"><div>Úsala en trabajos personales y comerciales y vende lo que hagas. No compartas ni revendas la herramienta. <a class="acc" href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md">Licencia completa</a></div></div></div></div><div class="tp-cta"><a class="btn solid" href="https://www.patreon.com/pao_olea">Obtener en Patreon</a><a class="btn line" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">Empieza con las gratis</a></div><p class="tp-note">Para mecenas desde el nivel Adventurer. Entra desde el instalador y se descarga igual que las gratis.</p><a class="tp-doc" href="/es/docs/#dof"><span class="mono">Documentación</span><span>Cómo funciona, cómo se usa y cada parámetro →</span></a></div><div class="viewer"><div class="ba" data-ba><img src="/img/v_particles.webp" alt="Antes" draggable="false"><img class="after" src="/img/v_dof.webp" alt="Depth of field" draggable="false"><div class="bar"></div><div class="knob">&lt;&gt;</div><span class="lab l">Antes</span><span class="lab r">Depth of field</span></div><div class="strip"><button class="thumb" data-i="0"><img src="/img/v_particles-s.webp" alt="DOF · Antes" loading="lazy"><span><i>00</i>Antes</span></button><button class="thumb" data-i="1"><img src="/img/v_dof-s.webp" alt="DOF · Depth of field" loading="lazy"><span><i>01</i>Depth of field</span></button></div><div class="mono dim" style="margin-top:12px">Arrastra la línea para comparar · haz clic en un estilo</div></div></div><section class="uiwrap"><div class="shead" style="margin-bottom:28px"><div class="idx mono dim">( Panel )</div><h2 class="rv">Un panel nativo dentro de TouchDesigner.</h2><p class="rv">Arrastra para cambiar un valor, haz clic en el número para escribirlo y clic derecho para volver al inicial.</p></div><div class="frame clip"><div class="bar"><i></i><i></i><i></i></div><img src="/img/ui_dof.webp" alt="DOF panel en TouchDesigner" loading="lazy"></div></section><section class="uiwrap"><div class="mono dim">( Dónde va )</div><div class="mini-pipe"><a href="/es/tools/particles/" class="">PARTICLES<small>Se dibujan dentro del render</small></a><a href="/es/tools/dof/" class="on">DOF<small>Profundidad de campo y bokeh</small></a><a href="/es/tools/lens-fx/" class="">LENS FX<small>Bloom, destellos, viñeta, grano</small></a><a href="/es/tools/movie/" class="">MOVIE<small>Color, halación, formato</small></a><a href="/es/tools/glass/" class="">GLASS<small>Vidrio delante de la cámara → salida</small></a><a href="/es/tools/shots/" class="">SHOTS<small>Mueve la cámara y los efectos</small></a><a href="/es/tools/palette/" class="">PALETTE<small>Colores para tu diseño</small></a></div></section><a class="nexttool" href="/es/tools/glass/" data-cursor="Next" data-cursor-es="Sigue"><div class="mono dim">Siguiente herramienta · 03</div><div class="n"><span>Glass</span><svg viewBox="0 0 90 40" aria-hidden="true"><path d="M0 20h86M66 2l20 18-20 18"/></svg></div></a></div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/es/#tools"><span class="es">Herramientas</span></a><a href="/es/#install"><span class="es">Instalar</span></a><a href="/es/docs/">Docs</a><a href="/es/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS">GitHub</a></div>
+      <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="es">Licencia</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">PO TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/tool.js"></script>
+</body>
+</html>
