@@ -76,7 +76,7 @@ body.es .en, body:not(.es) .es { display: none !important; }
 @media (hover: hover) and (pointer: fine) { .cursor { display: block; } }
 
 /* ---------- nav ---------- */
-.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 91;   /* sobre el grano: el logo y el menu se ven nitidos */ transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
 .nav.solid { background: rgba(10, 10, 10, .78); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-color: var(--line); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--navh); padding-top: 10px; gap: 16px; }
 .logo { display: flex; align-items: center; gap: 10px; font: 500 15px var(--disp); letter-spacing: -.01em; }
