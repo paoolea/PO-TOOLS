@@ -179,8 +179,8 @@ PO.goHash = function () {
   if (!location.hash) return;
   var t = document.querySelector(location.hash); if (!t) return;
   var go = function () {
-    if (PO.lenis) { PO.lenis.resize(); PO.lenis.scrollTo(t, { offset: -64, immediate: true, force: true }); }
-    else window.scrollTo(0, t.getBoundingClientRect().top + window.scrollY - 64);
+    if (PO.lenis) { PO.lenis.resize(); PO.lenis.scrollTo(t, { offset: -84, immediate: true, force: true }); }
+    else window.scrollTo(0, t.getBoundingClientRect().top + window.scrollY - 84);
   };
   go(); requestAnimationFrame(go);   // otra vez en el siguiente cuadro, cuando el alto ya está calculado
 };
@@ -259,7 +259,7 @@ PO.init = function () {
         var a = e.target.closest('a[href*="#"]'); if (!a) return;
         var u = new URL(a.href, location.href);
         if (u.pathname !== location.pathname || !u.hash) return;
-        var t = document.querySelector(u.hash); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -64 }); }
+        var t = document.querySelector(u.hash); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -84 }); }
       });
     }
   }
