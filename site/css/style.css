@@ -106,13 +106,6 @@ section { position: relative; }
 .shead p { grid-column: span 3; color: var(--dim); font-size: 15px; }
 @media (max-width: 900px) { .shead .idx, .shead h2, .shead p { grid-column: 1 / -1; } .sec { padding: 84px 0; } }
 
-/* ---------- marquee ---------- */
-.marquee { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 22px 0; }
-.marquee .track { display: flex; width: max-content; }
-.marquee span { font: 300 clamp(34px, 5vw, 76px)/1 var(--disp); letter-spacing: -.04em; padding-right: .6em; white-space: nowrap; }
-.marquee span:nth-child(odd) { color: transparent; -webkit-text-stroke: 1px var(--dim); }
-.marquee span em { font-style: normal; color: var(--acc); -webkit-text-stroke: 0; font-size: .5em; vertical-align: middle; padding-right: .6em; }
-
 /* ---------- pipeline (isometric stack) ---------- */
 .pipe { padding: 0; }
 .pipe .stage { position: relative; height: 100vh; min-height: 680px; overflow: hidden; }

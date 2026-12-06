@@ -1,4 +1,4 @@
-// PO Tools web · inicio: héroe, polvo animado, marquee, diagrama isométrico, lista de herramientas
+// PO Tools web · inicio: héroe, polvo animado, diagrama isométrico, lista de herramientas
 (function () {
   PO.init();
   var DATA = null;
@@ -58,8 +58,12 @@
         gsap.from(h.querySelectorAll('.line'), { yPercent: 100, opacity: 0, duration: 1.1, stagger: .1, ease: 'power4.out' });
       }
     };
-    gsap.set('h1[data-split]', { autoAlpha: 0 });
-    (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { gsap.set('h1[data-split]', { autoAlpha: 1 }); split(); });
+    // se oculta solo hasta que carguen las letras (visibility, no opacity, para no chocar con el scroll)
+    var h1s = document.querySelectorAll('h1[data-split]');
+    h1s.forEach(function (h) { h.style.visibility = 'hidden'; });
+    var showTitle = function () { h1s.forEach(function (h) { h.style.visibility = ''; }); split(); };
+    var fr = document.fonts ? document.fonts.ready : Promise.resolve();
+    Promise.race([fr, new Promise(function (r) { setTimeout(r, 1500); })]).then(showTitle, showTitle);
     document.addEventListener('po:lang', split);
     gsap.from('.hero .kicker', { opacity: 0, y: 14, duration: .8, delay: .05 });
     document.querySelectorAll('.hero .rv').forEach(function (el) {
@@ -71,23 +75,7 @@
       gsap.to(o, { v: n, duration: 1.6, delay: .8, ease: 'power2.out', onUpdate: function () { b.textContent = ('0' + Math.round(o.v)).slice(-2); } });
     });
     // el título se aleja un poco al hacer scroll
-    gsap.to('.hero h1', { yPercent: -18, opacity: .25, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-  }
-
-  // ---------- marquee que acelera con el scroll ----------
-  function marquee(tools) {
-    var tr = document.getElementById('marquee'); if (!tr) return;
-    var words = tools.map(function (t) { return t.name; }).concat(['TouchDesigner']);
-    var one = words.map(function (w) { return '<span>' + PO.esc(w) + '</span><span><em>●</em></span>'; }).join('');
-    tr.innerHTML = one + one;
-    if (!window.gsap || PO.reduce) return;
-    var tw = gsap.to(tr, { xPercent: -50, ease: 'none', duration: 40, repeat: -1 });
-    var dir = 1;
-    ScrollTrigger.create({ onUpdate: function (s) {
-      var v = s.getVelocity(); dir = v < 0 ? -1 : 1;
-      gsap.to(tw, { timeScale: dir * (1 + Math.min(6, Math.abs(v) / 300)), duration: .2, overwrite: true });
-      gsap.to(tw, { timeScale: dir, duration: 1.2, delay: .25, ease: 'power2.out' });
-    } });
+    gsap.fromTo('.hero .htitle', { yPercent: 0, opacity: 1 }, { yPercent: -18, opacity: .25, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   }
 
   // ---------- diagrama isométrico ----------
@@ -237,7 +225,6 @@
 
   PO.loadData().then(function (d) {
     DATA = d;
-    marquee(d.tools);
     pipeline(d);
     renderTools(true);
     document.addEventListener('po:lang', function () { renderTools(false); });
