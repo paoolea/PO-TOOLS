@@ -1,0 +1,9 @@
+# Que el navegador siempre revise si hay una versión nueva (usa ETag, así que no vuelve a bajar lo que no cambió)
+/img/*
+  Cache-Control: public, max-age=0, must-revalidate
+/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+/data/*
+  Cache-Control: public, max-age=0, must-revalidate
