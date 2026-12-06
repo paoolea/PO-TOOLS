@@ -29,9 +29,9 @@ Las herramientas de Patreon no están en este repositorio: vienen en el pack PO 
 1. Download **`PO_Tools.tox`** from this repository.
 2. Drag it into the **root** of your TouchDesigner project (`/`).
 3. The **PO Bar** appears in TouchDesigner's top bar (next to *New Layout*).
-4. Open the installer: select `/PO_Tools/PO_Installer` and press **Open installer**.
-5. Tick the tools you want and press **Install selected**. They are downloaded, checked (sha256) and saved in your user palette folder (`Derivative/Palette/PO_Tools`), so they are available in all your projects.
-6. In any network, press **+** on the PO Bar and click a tool to add it there.
+4. The **installer** opens by itself the first time (later: click the download icon on the PO Bar). It connects to this repository and lists the tools.
+5. Go to the network where you want the tools, tick them and press **Install selected**. They are downloaded, checked (sha256), saved in your user palette folder (`Derivative/Palette/PO_Tools`) and added to that network.
+6. Later, in any other network, press **+** on the PO Bar and click a tool to add it there.
 
 **Patreon pack:** in the installer press **Install from file** and choose the `PO_Tools_Patreon_vX.zip` you downloaded from Patreon.
 
@@ -42,6 +42,7 @@ Las herramientas de Patreon no están en este repositorio: vienen en el pack PO 
 - Right-click: turn the tool on / off (green = on).
 - Hover: short description of the tool.
 - **+**: add a tool from your library to the network you are looking at.
+- **Download icon**: open the installer (install / update tools).
 - **Hub**: open all the tools in one window.
 
 ## Instalación (Español)
@@ -49,9 +50,9 @@ Las herramientas de Patreon no están en este repositorio: vienen en el pack PO 
 1. Descarga **`PO_Tools.tox`** desde este repositorio.
 2. Arrástralo a la **raíz** de tu proyecto de TouchDesigner (`/`).
 3. La **PO Bar** aparece en la barra superior de TouchDesigner (junto a *New Layout*).
-4. Abre el instalador: selecciona `/PO_Tools/PO_Installer` y presiona **Open installer**.
-5. Marca las herramientas que quieres y presiona **Install selected**. Se descargan, se verifican (sha256) y se guardan en tu carpeta de paleta de usuario (`Derivative/Palette/PO_Tools`), así quedan disponibles en todos tus proyectos.
-6. En cualquier red, presiona **+** en la PO Bar y haz clic en una herramienta para agregarla ahí.
+4. El **instalador** se abre solo la primera vez (después: clic en el icono de descarga de la PO Bar). Se conecta a este repositorio y muestra las herramientas.
+5. Ve a la red donde quieres las herramientas, márcalas y presiona **Install selected**. Se descargan, se verifican (sha256), se guardan en tu carpeta de paleta de usuario (`Derivative/Palette/PO_Tools`) y se agregan a esa red.
+6. Después, en cualquier otra red, presiona **+** en la PO Bar y haz clic en una herramienta para agregarla ahí.
 
 **Pack de Patreon:** en el instalador presiona **Install from file** y elige el `PO_Tools_Patreon_vX.zip` que bajaste de Patreon.
 
@@ -62,6 +63,7 @@ Las herramientas de Patreon no están en este repositorio: vienen en el pack PO 
 - Clic derecho: activa / desactiva la herramienta (verde = activa).
 - Pasar el mouse: descripción corta de la herramienta.
 - **+**: agrega una herramienta de tu librería a la red que estás mirando.
+- **Icono de descarga**: abre el instalador (instalar / actualizar).
 - **Hub**: abre todas las herramientas en una sola ventana.
 
 ---

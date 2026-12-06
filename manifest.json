@@ -12,7 +12,7 @@
       "file": "PO_DOF.tox",
       "description_en": "Depth of field with bokeh",
       "description_es": "Profundidad de campo con bokeh",
-      "sha256": "5fdf58a2af52356d50ca361cf5b089b2bb280c20d4554a2fe3b82da4d2fb7b6f",
+      "sha256": "b48c7c62f6688649543f219816ec1179651c6ca6c5d46326e5384cfa189d4808",
       "td_build": "2025.33230"
     },
     {
@@ -23,7 +23,7 @@
       "file": "PO_Glass.tox",
       "description_en": "Glass refraction: shape, optics and depth",
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "2586dafa2df95619f0187ddbd489fd2ec4abd6529a1a5ad8cebd7e3afbb2700c",
+      "sha256": "31211d94799b0c411e382096399e7b5959e7925b0f33f175cf80f1bf53e0963f",
       "td_build": "2025.33230"
     },
     {
@@ -34,7 +34,7 @@
       "file": "PO_Movie.tox",
       "description_en": "Film look: grade, halation, lens and frame",
       "description_es": "Look de cine: color, halación, lente y formato",
-      "sha256": "1cb8fca26dd39ae53503b45664dba58a65f59431441630283922e64e1ed2ff7f",
+      "sha256": "1b2b740653e7a15d14e24b31330c6c869da01f2ea8a44f146a0cf87c8cd80e05",
       "td_build": "2025.33230"
     },
     {
@@ -45,7 +45,7 @@
       "file": "PO_Shots.tox",
       "description_en": "Camera shots: cues, playback and curves",
       "description_es": "Planos de cámara: cues, reproducción y curvas",
-      "sha256": "baf5a5cb9509d6183f109a5d593f0d0537be821a7efaf759c736e80741a61d3b",
+      "sha256": "2a76ffe7f8e30ccd8b75dbdac11c9b10e93def17548239b876a33299c23f5356",
       "td_build": "2025.33230"
     },
     {
@@ -56,7 +56,7 @@
       "file": "PO_LensFX.tox",
       "description_en": "Bloom, flares, vignette and grain",
       "description_es": "Bloom, destellos, viñeta y grano",
-      "sha256": "d2c05936961b183aab526c1e30724179452190640b05e890ee8d4dab6d1ac4bf",
+      "sha256": "59753327c8b8e4c3ea5e2aee60f1df0891af8c8b01fcf43efd552d211f01d568",
       "td_build": "2025.33230",
       "url": "tools/PO_LensFX.tox"
     },
@@ -68,7 +68,7 @@
       "file": "PO_Palette.tox",
       "description_en": "Extract a color palette from an image",
       "description_es": "Extrae la paleta de colores de una imagen",
-      "sha256": "32e5bf0c17b91c260775db45edfe202041587bb52fff6f4320f482818b7269d6",
+      "sha256": "d81bf477dc2ff8e6f498e44f4948c329a8591ec63a5d7fc6304e4f073b6b998a",
       "td_build": "2025.33230",
       "url": "tools/PO_Palette.tox"
     },
@@ -80,7 +80,7 @@
       "file": "PO_Particles_POP.tox",
       "description_en": "POP particles for your creature",
       "description_es": "Partículas POP para tu criatura",
-      "sha256": "6484af8036536b080b5995e71d26a67ea3a1d19b2e1b563123ff4bf3c6ad7374",
+      "sha256": "e8b77b4af8b155ea70d6db2716cc6272d80808217f80e5e6d6078e7f0bb5bbd9",
       "td_build": "2025.33230",
       "url": "tools/PO_Particles_POP.tox"
     }
