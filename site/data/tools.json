@@ -553,10 +553,6 @@
     [
      "ui_palette",
      "Panel"
-    ],
-    [
-     "v_palette",
-     "Palette"
     ]
    ],
    "ui": "ui_palette"
