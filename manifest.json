@@ -2,7 +2,7 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-06",
-  "release": "v0.1.1",
+  "release": "v0.1.2",
   "tools": [
     {
       "id": "PO_DOF",
