@@ -146,8 +146,8 @@
    "id": "PO_Glass",
    "name": "Glass",
    "tier": "patreon",
-   "stage_en": "After DOF",
-   "stage_es": "Después de DOF",
+   "stage_en": "Last step",
+   "stage_es": "Último paso",
    "tag_en": "Look at your scene through glass.",
    "tag_es": "Mira tu escena a través de un vidrio.",
    "desc_en": "Prisms, fluted glass, facets and tunnels with real optics: RGB dispersion, light on the edges and small imperfections. Perfect for music videos and dreamy shots.",
@@ -233,8 +233,8 @@
    "id": "PO_Movie",
    "name": "Movie",
    "tier": "patreon",
-   "stage_en": "Color and film",
-   "stage_es": "Color y película",
+   "stage_en": "After Lens FX",
+   "stage_es": "Después de Lens FX",
    "tag_en": "A film look in one node.",
    "tag_es": "Un look de cine en un solo nodo.",
    "desc_en": "Color grade, halation, lens distortion, chromatic aberration, gate weave and cinema frames. Pick a look and fine-tune it, or build your own.",
@@ -317,8 +317,8 @@
    "id": "PO_LensFX",
    "name": "Lens FX",
    "tier": "free",
-   "stage_en": "Last step",
-   "stage_es": "Último paso",
+   "stage_en": "Right after DOF",
+   "stage_es": "Justo después de DOF",
    "tag_en": "Bloom, flares, vignette and grain.",
    "tag_es": "Bloom, destellos, viñeta y grano.",
    "desc_en": "The final touch of a real camera: light that glows, lens flares with ghosts and anamorphic streaks, a soft vignette and animated film grain.",
@@ -628,39 +628,46 @@
  ],
  "pipeline": [
   {
-   "img": "v_particles",
-   "slug": "particles",
+   "img": "l_render",
+   "slug": null,
    "label": "RENDER TOP",
-   "sub_en": "Your scene · Particles live here",
-   "sub_es": "Tu escena · Particles vive aquí"
+   "sub_en": "Your scene, as it comes out of TouchDesigner",
+   "sub_es": "Tu escena, tal como sale de TouchDesigner"
   },
   {
-   "img": "v_dof",
+   "img": "l_particles",
+   "slug": "particles",
+   "label": "PARTICLES",
+   "sub_en": "Drawn inside the render",
+   "sub_es": "Se dibujan dentro del render"
+  },
+  {
+   "img": "l_dof",
    "slug": "dof",
    "label": "DOF",
    "sub_en": "Depth of field and bokeh",
    "sub_es": "Profundidad de campo y bokeh"
   },
   {
-   "img": "v_glass_diopter",
-   "slug": "glass",
-   "label": "GLASS",
-   "sub_en": "Refraction and prisms",
-   "sub_es": "Refracción y prismas"
+   "img": "l_lens",
+   "slug": "lens-fx",
+   "label": "LENS FX",
+   "sub_en": "Bloom, flares, vignette, grain",
+   "sub_es": "Bloom, destellos, viñeta, grano"
   },
   {
-   "img": "v_movie_warm",
+   "img": "l_movie",
    "slug": "movie",
    "label": "MOVIE",
    "sub_en": "Color, halation, frame",
    "sub_es": "Color, halación, formato"
   },
   {
-   "img": "v_full",
-   "slug": "lens-fx",
-   "label": "LENS FX",
-   "sub_en": "Bloom, flares, grain → out",
-   "sub_es": "Bloom, destellos, grano → salida"
+   "img": "l_glass",
+   "slug": "glass",
+   "label": "GLASS",
+   "sub_en": "Glass in front of the camera → out",
+   "sub_es": "Vidrio delante de la cámara → salida"
   }
  ]
 }

@@ -29,7 +29,7 @@
       ? '<div class="ba" style="cursor:default"><img id="mainImg" src="' + PO.img(t.gallery[0][0]) + '" alt="' + PO.esc(t.name) + '" style="object-fit:contain"></div>'
       : PO.baHTML(PO.img(t.before), PO.img(t.gallery[0][0]), L('Before', 'Antes'), t.gallery[0][1]);
     var showUI = t.gallery.every(function (g) { return g[0] !== t.ui; });
-    var mini = DATA.pipeline.map(function (p) {
+    var mini = DATA.pipeline.filter(function (p) { return p.slug; }).map(function (p) {
       return '<a href="/tools/' + p.slug + '" class="' + (p.slug === t.slug ? 'on' : '') + '">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></a>';
     }).join('') + ['shots', 'palette'].map(function (s) {
       var x = DATA.tools.filter(function (k) { return k.slug === s; })[0];

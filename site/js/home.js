@@ -86,15 +86,15 @@
   // ---------- diagrama isométrico ----------
   function pipeline(d) {
     var stage = document.getElementById('stage'), stack = document.getElementById('stack'), labs = document.getElementById('plabels'), svg = document.getElementById('arcs');
-    var P = d.pipeline, L = [], T = [];
+    var P = d.pipeline, L = [], T = [], N = P.length, MID = (N - 1) / 2;
     P.forEach(function (p, i) {
       var a = document.createElement('a');
-      a.className = 'layer'; a.href = '/tools/' + p.slug; a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
+      a.className = 'layer'; a.href = (p.slug ? '/tools/' + p.slug : '#tools'); a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
       a.innerHTML = '<div class="fl"><div class="face"><img src="' + PO.img(p.img, true) + '" alt="' + PO.esc(p.label) + '" loading="lazy"></div></div>';
       a.style.zIndex = 10 + i;
       stack.appendChild(a); L.push(a);
       var lb = document.createElement('a');
-      lb.className = 'plabel'; lb.href = '/tools/' + p.slug;
+      lb.className = 'plabel'; lb.href = (p.slug ? '/tools/' + p.slug : '#tools');
       lb.innerHTML = '<span class="tick"></span><span class="n">0' + (i + 1) + '</span><span class="t">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></span><span class="brk"></span>';
       labs.appendChild(lb); T.push(lb);
       var hover = function (on) { a.classList.toggle('on', on); lb.classList.toggle('on', on); };
@@ -114,26 +114,26 @@
       var face = 212 * st.s;                       // alto del rombo proyectado
       var head = stage.querySelector('.head h2'), hb = head ? head.getBoundingClientRect().bottom - stage.getBoundingClientRect().top : 120;
       var topLim = hb + 16, botLim = H - 56;       // el stack queda entre el título y el borde de abajo
-      st.G = Math.max(34, Math.min(118, (botLim - topLim - face) / 4));
-      st.cx = W * (mob ? .42 : .55); st.cy = topLim + face / 2 + 2 * st.G;
+      st.G = Math.max(30, Math.min(110, (botLim - topLim - face) / (N - 1)));
+      st.cx = W * (mob ? .42 : .55); st.cy = topLim + face / 2 + MID * st.G;
       stack.style.setProperty('--s', st.s);
       stack.style.left = st.cx + 'px'; stack.style.top = st.cy + 'px';
       place(); placeStatic();
     }
-    function yOf(i) { return (2 - i) * st.gap; }
+    function yOf(i) { return (MID - i) * st.gap; }
     function place() {
       L.forEach(function (a, i) { a.style.transform = 'translateY(' + yOf(i) + 'px)'; });
     }
     function placeStatic() {
       var half = 212 * st.s, W = stage.clientWidth;
       T.forEach(function (lb, i) {
-        var y = st.cy + (2 - i) * st.G;
+        var y = st.cy + (MID - i) * st.G;
         lb.style.top = y + 'px';
         var left = lb.offsetLeft, tick = Math.max(0, left - (st.cx + half * .62) - 14);
         lb.querySelector('.tick').style.width = tick + 'px';
       });
       // flechas curvas a la izquierda (estilo Palantir): de la capa de arriba a la de abajo
-      var top = st.cy - 2 * st.G, bot = st.cy + 2 * st.G, xl = st.cx - half * 1.0;
+      var top = st.cy - MID * st.G, bot = st.cy + MID * st.G, xl = st.cx - half * 1.0;
       var reach = Math.min(st.cx - 40, half * 1.9), reach2 = reach * .62;
       var x0 = st.cx - half * .25, y0 = top - 105 * st.s;
       arcA.setAttribute('d', 'M' + x0 + ' ' + y0 + ' C ' + (st.cx - reach * 1.2) + ' ' + (y0 - 60) + ', ' + (st.cx - reach * 1.25) + ' ' + (bot + 40) + ', ' + (xl - 6) + ' ' + (bot + 6));
@@ -166,7 +166,7 @@
       scrollTrigger: { trigger: stage, start: 'top top', end: '+=220%', pin: true, scrub: .8, anticipatePin: 1,
         onUpdate: function (s) {
           // la capa activa sube de abajo hacia arriba
-          var k = Math.floor(gsap.utils.clamp(0, 4.99, (s.progress - .35) / .45 * 5));
+          var k = Math.floor(gsap.utils.clamp(0, N - .01, (s.progress - .35) / .45 * N));
           L.forEach(function (a, i) { a.classList.toggle('dim', s.progress > .35 && s.progress < .82 && i > k); });
           T.forEach(function (lb, i) { lb.classList.toggle('on', s.progress > .35 && s.progress < .82 && i === k); });
         } }

@@ -64,14 +64,14 @@
     "flow": [
      "Render TOP",
      "DOF",
-     "Glass",
-     "Movie",
      "Lens FX",
+     "Movie",
+     "Glass",
      "out"
     ],
     "p": {
-     "en": "Particles are drawn inside the Render TOP. DOF goes first because it needs a clean render with its depth. Glass bends the focused image. Movie grades the color and adds halation. Lens FX goes last, like light hitting the lens, with the grain on top. Shots sits outside the chain: it moves the camera and the tools.",
-     "es": "Particles se dibuja dentro del Render TOP. DOF va primero porque necesita el render limpio con su profundidad. Glass dobla la imagen ya enfocada. Movie corrige el color y agrega halación. Lens FX va al final, como la luz que llega al lente, con el grano encima. Shots va fuera de la cadena: mueve la cámara y las herramientas."
+     "en": "Particles are drawn inside the Render TOP. DOF goes first because it needs the clean render with its depth. Lens FX adds the light of the lens: bloom, flares, vignette and grain. Movie grades the color of all that and adds halation. Glass goes last, like a glass filter in front of the camera that bends the finished image. Shots sits outside the chain: it moves the camera and the tools.",
+     "es": "Particles se dibuja dentro del Render TOP. DOF va primero porque necesita el render limpio con su profundidad. Lens FX agrega la luz del lente: bloom, destellos, viñeta y grano. Movie corrige el color de todo eso y agrega halación. Glass va al final, como un filtro de vidrio delante de la cámara que dobla la imagen terminada. Shots va fuera de la cadena: mueve la cámara y las herramientas."
     }
    },
    {
@@ -488,8 +488,8 @@
    ],
    "setup": [
     {
-     "en": "Put PO_Glass after DOF (or after your render if you don't use DOF).",
-     "es": "Pon PO_Glass después de DOF (o después de tu render si no usas DOF)."
+     "en": "Put PO_Glass at the end of the chain, after Movie.",
+     "es": "Pon PO_Glass al final de la cadena, después de Movie."
     },
     {
      "en": "Choose a Mode and a Style, then adjust Copies, Spread and Mix.",
@@ -660,8 +660,8 @@
    ],
    "setup": [
     {
-     "en": "Put PO_Movie after DOF and Glass, before Lens FX.",
-     "es": "Pon PO_Movie después de DOF y Glass, antes de Lens FX."
+     "en": "Put PO_Movie after Lens FX and before Glass.",
+     "es": "Pon PO_Movie después de Lens FX y antes de Glass."
     },
     {
      "en": "Pick a Look, then fine-tune exposure, color and halation.",
@@ -802,8 +802,8 @@
    ],
    "setup": [
     {
-     "en": "Put PO_LensFX at the end of the chain, after Movie.",
-     "es": "Pon PO_LensFX al final de la cadena, después de Movie."
+     "en": "Put PO_LensFX right after DOF.",
+     "es": "Pon PO_LensFX justo después de DOF."
     },
     {
      "en": "Turn each effect on in its own tab (Bloom, Flares, Vignette, Grain).",
@@ -972,10 +972,6 @@
     {
      "en": "If the ghosts look dirty on a big bright subject, lower Ghosts: intensity or raise Threshold.",
      "es": "Si los fantasmas se ven sucios en un sujeto grande y brillante, baja Ghosts: intensity o sube Threshold."
-    },
-    {
-     "en": "Grain goes last on purpose, so it sits on top of everything like real film.",
-     "es": "El grano va al final a propósito, para quedar encima de todo como en una película real."
     },
     {
      "en": "Quality ⅛ for bloom is very light and still looks good for wide glows.",
