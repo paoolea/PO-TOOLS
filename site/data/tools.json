@@ -543,6 +543,10 @@
       "after": "ui_shots",
       "gallery": [
         [
+          "ui_shots",
+          "Panel"
+        ],
+        [
           "v_particles",
           "Shot 01"
         ],
