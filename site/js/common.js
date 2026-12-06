@@ -226,6 +226,22 @@ PO.mobileMenu = function () {
   window.addEventListener('resize', function () { if (open && window.innerWidth > 860) set(false); });
 };
 
+// ---------- video de YouTube: se cambia la portada por el reproductor al hacer clic ----------
+PO.youtube = function () {
+  document.querySelectorAll('.yt[data-yt]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.querySelector('iframe')) return;
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0&modestbranding=1&hl=' + PO.lang;
+      f.title = 'PO Tools video';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.allowFullscreen = true;
+      b.appendChild(f);
+      b.removeAttribute('data-cursor');
+    });
+  });
+};
+
 // ---------- inicio ----------
 PO.init = function () {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -273,5 +289,6 @@ PO.init = function () {
   PO.mobileMenu();
   PO.cursor();
   PO.accordion(document);
+  PO.youtube();
   PO.footer();
 };
