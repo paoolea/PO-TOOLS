@@ -374,3 +374,25 @@ footer { padding: 90px 0 30px; border-top: 1px solid var(--line); overflow: hidd
 
 /* el diagrama va sin flechas */
 .pipe svg.arcs { display: none; }
+
+/* ---------- menú en celular ---------- */
+.menu-btn { display: none; width: 40px; height: 36px; border: 1px solid var(--line2); border-radius: 6px; position: relative; flex: none; }
+.menu-btn i { position: absolute; left: 11px; right: 11px; height: 1.5px; background: var(--txt); transition: transform .35s, top .35s; }
+.menu-btn i:first-child { top: 13px; } .menu-btn i:last-child { top: 21px; }
+.menu-open .menu-btn i:first-child { top: 17px; transform: rotate(45deg); }
+.menu-open .menu-btn i:last-child { top: 17px; transform: rotate(-45deg); }
+.mnav { position: fixed; inset: 0; z-index: 49; background: var(--bg); padding-top: 84px; overflow-y: auto;
+  opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
+.menu-open .mnav { opacity: 1; visibility: visible; }
+.menu-open .nav { background: transparent; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.mnav .mlabel { margin-bottom: 14px; }
+.mlinks { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.mlinks a { display: flex; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); font: 400 clamp(30px, 9vw, 44px)/1 var(--disp); letter-spacing: -.03em; }
+.mlinks a i { font-style: normal; font-size: 11px; color: var(--dim2); width: 22px; }
+.mlinks a:active, .mlinks a:hover { color: var(--acc); }
+.mfoot { display: flex; flex-direction: column; gap: 10px; margin: 28px 0 40px; }
+.mfoot .btn { width: 100%; }
+@media (max-width: 860px) {
+  .menu-btn { display: block; }
+  .nav .right > .btn.solid { display: none; }
+}

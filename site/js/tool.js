@@ -49,7 +49,7 @@
             acc(L('What it does', 'Qué hace'), '<ul>' + caps + '</ul>', true) +
             (chips ? acc(t.slug === 'shots' ? L('Transition curves', 'Curvas de transición') : (t.slug === 'palette' ? L('Color order', 'Orden de colores') : L('Styles', 'Estilos')), '<div class="chips">' + chips + '</div>') : '') +
             acc(L('Controls', 'Controles'), ctrls) +
-            acc(L('Requirements', 'Requisitos'), L('TouchDesigner 2025.33230 or newer · tested on Windows · panel in English and Spanish.', 'TouchDesigner 2025.33230 o más nuevo · probado en Windows · panel en inglés y español.')) +
+            acc(L('Requirements', 'Requisitos'), L('TouchDesigner 2025.33230 or newer · tested on Windows.', 'TouchDesigner 2025.33230 o más nuevo · probado en Windows.')) +
             acc(L('License', 'Licencia'), L('Use it in personal and commercial work and sell what you make. Do not share or resell the tool.', 'Úsala en trabajos personales y comerciales y vende lo que hagas. No compartas ni revendas la herramienta.') + ' <a class="acc" href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md">' + L('Full license', 'Licencia completa') + '</a>') +
           '</div>' +
           '<div class="tp-cta">' + cta + '</div>' +
@@ -60,7 +60,7 @@
           (isUI ? '' : '<div class="mono dim" style="margin-top:12px">' + L('Drag the line to compare · click a style below', 'Arrastra la línea para comparar · haz clic en un estilo') + '</div>') +
         '</div>' +
       '</div>' +
-      (showUI ? '<section class="uiwrap"><div class="shead" style="margin-bottom:28px"><div class="idx mono dim">( ' + L('Panel', 'Panel') + ' )</div><h2 class="rv">' + L('A native panel inside TouchDesigner.', 'Un panel nativo dentro de TouchDesigner.') + '</h2><p class="rv">' + L('Drag to change a value, right-click to reset it. Switch the panel to Spanish anytime.', 'Arrastra para cambiar un valor, clic derecho para volver al inicial. Cambia el panel a español cuando quieras.') + '</p></div>' +
+      (showUI ? '<section class="uiwrap"><div class="shead" style="margin-bottom:28px"><div class="idx mono dim">( ' + L('Panel', 'Panel') + ' )</div><h2 class="rv">' + L('A native panel inside TouchDesigner.', 'Un panel nativo dentro de TouchDesigner.') + '</h2><p class="rv">' + L('Drag to change a value, click the number to type it, right-click to reset it.', 'Arrastra para cambiar un valor, haz clic en el número para escribirlo y clic derecho para volver al inicial.') + '</p></div>' +
         '<div class="frame clip"><div class="bar"><i></i><i></i><i></i></div><img src="' + PO.img(t.ui) + '" alt="' + PO.esc(t.name) + ' panel" loading="lazy"></div></section>' : '') +
       '<section class="uiwrap"><div class="mono dim">( ' + L('Where it goes', 'Dónde va') + ' )</div><div class="mini-pipe">' + mini + '</div></section>' +
       '<a class="nexttool" href="/tools/' + nx.slug + '" data-cursor="Next" data-cursor-es="Sigue"><div class="mono dim">' + L('Next tool', 'Siguiente herramienta') + ' · ' + nx.num + '</div><div class="n"><span>' + PO.esc(nx.name) + '</span><svg viewBox="0 0 90 40"><path d="M0 20h86M66 2l20 18-20 18"/></svg></div></a>';

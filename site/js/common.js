@@ -190,6 +190,37 @@ PO.leave = function (href) {
   gsap.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .14, ease: 'power1.in', onComplete: function () { location.href = href; } });
 };
 
+// ---------- menú en celular: botón + pantalla con los mismos enlaces del menú ----------
+PO.mobileMenu = function () {
+  var nav = document.querySelector('.nav'), links = nav && nav.querySelector('.links');
+  if (!links || nav.querySelector('.menu-btn')) return;
+  var btn = document.createElement('button');
+  btn.className = 'menu-btn'; btn.setAttribute('aria-label', 'Menu'); btn.setAttribute('aria-expanded', 'false');
+  btn.innerHTML = '<i></i><i></i>';
+  nav.querySelector('.right').appendChild(btn);
+  var m = document.createElement('div');
+  m.className = 'mnav'; m.setAttribute('aria-hidden', 'true');
+  m.innerHTML = '<div class="wrap"><div class="mono dim mlabel"><span class="en">Menu</span><span class="es">Menú</span></div><nav class="mlinks">' +
+    Array.prototype.map.call(links.querySelectorAll('a'), function (a, i) {
+      return '<a href="' + a.getAttribute('href') + '"><i class="mono">0' + (i + 1) + '</i>' + a.innerHTML + '</a>';
+    }).join('') +
+    '</nav><div class="mfoot"><a class="btn solid" href="' + PO.DOWNLOAD + '"><span class="en">Download PO Tools</span><span class="es">Descargar PO Tools</span></a>' +
+    '<a class="btn pat" href="' + PO.PATREON + '">Patreon</a></div></div>';
+  document.body.appendChild(m);
+  var open = false;
+  var set = function (o) {
+    open = o;
+    document.body.classList.toggle('menu-open', o);
+    btn.setAttribute('aria-expanded', o); m.setAttribute('aria-hidden', !o);
+    if (PO.lenis) { if (o) PO.lenis.stop(); else PO.lenis.start(); }
+    if (o && window.gsap && !PO.reduce) gsap.fromTo(m.querySelectorAll('.mlinks a, .mfoot'), { y: 30, opacity: 0 }, { y: 0, opacity: 1, stagger: .05, duration: .6, ease: 'power3.out' });
+  };
+  btn.addEventListener('click', function () { set(!open); });
+  m.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) set(false); });
+  window.addEventListener('resize', function () { if (open && window.innerWidth > 860) set(false); });
+};
+
 // ---------- inicio ----------
 PO.init = function () {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -229,6 +260,7 @@ PO.init = function () {
   var nav = document.querySelector('.nav');
   var onScroll = function () { if (nav) nav.classList.toggle('solid', window.scrollY > 30); };
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  PO.mobileMenu();
   PO.cursor();
   PO.accordion(document);
   PO.footer();
