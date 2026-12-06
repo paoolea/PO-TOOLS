@@ -126,7 +126,7 @@ body.es .en, body:not(.es) .es { display: none !important; }
 }
 
 /* ---------- before / after ---------- */
-.ba { position: relative; overflow: hidden; background: #000; border: 1px solid var(--line); border-radius: 8px; aspect-ratio: 16 / 10; user-select: none; touch-action: pan-y; }
+.ba { position: relative; overflow: hidden; background: #000; border: 1px solid var(--line); border-radius: 8px; aspect-ratio: 16 / 9; user-select: none; touch-action: pan-y; }
 .ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .ba .after { clip-path: inset(0 0 0 var(--x, 50%)); }
 .ba .bar { position: absolute; top: 0; bottom: 0; left: var(--x, 50%); width: 1px; background: var(--txt); }
@@ -199,7 +199,7 @@ section { position: relative; }
 .ico { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font: 400 11px/1.3 var(--mono); color: var(--dim); }
 .ico svg { width: 26px; height: 26px; stroke: var(--txt); fill: none; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
 .trow .more { margin-top: 28px; display: flex; gap: 10px; flex-wrap: wrap; }
-.trow .media { position: relative; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 10; background: #000; }
+.trow .media { position: relative; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; background: #000; }
 .trow .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .6s ease, transform 1.2s cubic-bezier(.2, .7, .2, 1); }
 .trow .media .b { opacity: 0; }
 .trow .media:hover .b { opacity: 1; }
@@ -283,7 +283,7 @@ footer { padding: 90px 0 30px; border-top: 1px solid var(--line); overflow: hidd
 .viewer { position: relative; }
 .viewer .ba { border-radius: 10px; }
 .strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(130px, 30%), 1fr)); gap: 10px; margin-top: 10px; }
-.thumb { position: relative; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; aspect-ratio: 16 / 11; background: #000; text-align: left; transition: border-color .25s; }
+.thumb { position: relative; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; aspect-ratio: 16 / 9; background: #000; text-align: left; transition: border-color .25s; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; opacity: .7; transition: opacity .25s, transform .6s; }
 .thumb span { position: absolute; left: 8px; top: 7px; font: 500 10px var(--mono); text-transform: uppercase; }
 .thumb span i { font-style: normal; color: var(--dim); margin-right: 6px; }

@@ -60,24 +60,12 @@
      "Volume (camera), Min. distance, Brownian, Seed, Render TOP, Preview"
     ]
    ],
-   "before": "src_clean",
-   "after": "part_nieve",
+   "before": "v_normal",
+   "after": "v_particles",
    "gallery": [
     [
-     "part_nieve",
-     "Snow"
-    ],
-    [
-     "part_plancton",
-     "Plankton"
-    ],
-    [
-     "part_micro",
-     "Microscope"
-    ],
-    [
-     "part_polvoluz",
-     "Light dust"
+     "v_particles",
+     "Particles"
     ]
    ],
    "ui": "ui_particles"
@@ -143,20 +131,12 @@
      "Object to follow, Click point, Focus fine-tune, Focus smoothing, Max blur, Front / Back blur, Quality, Blades, Blade rotation, Bokeh threshold, Bokeh intensity, Render TOP"
     ]
    ],
-   "before": "src_nieve",
-   "after": "dof_bokeh",
+   "before": "v_particles",
+   "after": "v_dof",
    "gallery": [
     [
-     "dof_bokeh",
-     "Bokeh"
-    ],
-    [
-     "dof_cine",
-     "Cinema"
-    ],
-    [
-     "dof_macro",
-     "Macro"
+     "v_dof",
+     "Depth of field"
     ]
    ],
    "ui": "ui_dof"
@@ -222,23 +202,27 @@
      "Depth TOP"
     ]
    ],
-   "before": "src_clean",
-   "after": "glass_fluted",
+   "before": "v_particles",
+   "after": "v_glass_fluted",
    "gallery": [
     [
-     "glass_fluted",
+     "v_glass_fluted",
      "Fluted"
     ],
     [
-     "glass_prism",
-     "Prism"
+     "v_glass_split",
+     "Split"
     ],
     [
-     "glass_facets",
+     "v_glass_facets",
      "Facets"
     ],
     [
-     "glass_tunnel",
+     "v_glass_diopter",
+     "Diopter"
+    ],
+    [
+     "v_glass_tunnel",
      "Tunnel"
     ]
    ],
@@ -302,20 +286,28 @@
      "Active, Mix, Look, Exposure, Contrast, Saturation, Temperature, Fade, Halation, Threshold, Radius, Warmth, Distortion, Chromatic, Gate weave, Weave speed, Frame"
     ]
    ],
-   "before": "src_clean",
-   "after": "movie_calido",
+   "before": "v_particles",
+   "after": "v_movie_warm",
    "gallery": [
     [
-     "movie_calido",
-     "Warm · 2.39"
+     "v_movie_warm",
+     "Warm"
     ],
     [
-     "movie_noir",
-     "Noir · 2.00"
+     "v_movie_cold",
+     "Cold"
     ],
     [
-     "movie_bleach",
-     "Bleach · 1.85"
+     "v_movie_bleach",
+     "Bleach"
+    ],
+    [
+     "v_movie_faded",
+     "Faded"
+    ],
+    [
+     "v_movie_noir",
+     "Noir"
     ]
    ],
    "ui": "ui_movie"
@@ -389,28 +381,28 @@
      "On, Amount, Size, Softness, Color, Shadows, Highlights, Animate, Speed, Seed"
     ]
    ],
-   "before": "src_clean",
-   "after": "lens_anamorfico",
+   "before": "v_particles",
+   "after": "v_lens_full",
    "gallery": [
     [
-     "lens_anamorfico",
-     "Anamorphic"
+     "v_lens_full",
+     "All effects"
     ],
     [
-     "lens_subtle",
-     "Subtle"
+     "v_lens_bloom",
+     "Bloom"
     ],
     [
-     "lens_vintage",
-     "Vintage"
+     "v_lens_flares",
+     "Flares"
     ],
     [
-     "lens_scifi",
-     "Sci-fi"
+     "v_lens_vignette",
+     "Vignette"
     ],
     [
-     "lens_sueno",
-     "Dream"
+     "v_lens_grain",
+     "Grain"
     ]
    ],
    "ui": "ui_lensfx"
@@ -487,15 +479,15 @@
    "after": "ui_shots",
    "gallery": [
     [
-     "chain0",
+     "v_particles",
      "Shot 01"
     ],
     [
-     "chain3",
+     "v_movie_warm",
      "Shot 02"
     ],
     [
-     "chain4",
+     "v_full",
      "Shot 03"
     ]
    ],
@@ -563,7 +555,7 @@
      "Panel"
     ],
     [
-     "palette",
+     "v_palette",
      "Palette"
     ]
    ],
@@ -636,35 +628,35 @@
  ],
  "pipeline": [
   {
-   "img": "chain0",
+   "img": "v_particles",
    "slug": "particles",
    "label": "RENDER TOP",
    "sub_en": "Your scene · Particles live here",
    "sub_es": "Tu escena · Particles vive aquí"
   },
   {
-   "img": "chain1",
+   "img": "v_dof",
    "slug": "dof",
    "label": "DOF",
    "sub_en": "Depth of field and bokeh",
    "sub_es": "Profundidad de campo y bokeh"
   },
   {
-   "img": "chain2",
+   "img": "v_glass_diopter",
    "slug": "glass",
    "label": "GLASS",
    "sub_en": "Refraction and prisms",
    "sub_es": "Refracción y prismas"
   },
   {
-   "img": "chain3",
+   "img": "v_movie_warm",
    "slug": "movie",
    "label": "MOVIE",
    "sub_en": "Color, halation, frame",
    "sub_es": "Color, halación, formato"
   },
   {
-   "img": "chain4",
+   "img": "v_full",
    "slug": "lens-fx",
    "label": "LENS FX",
    "sub_en": "Bloom, flares, grain → out",
