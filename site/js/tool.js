@@ -54,6 +54,7 @@
           '</div>' +
           '<div class="tp-cta">' + cta + '</div>' +
           '<p class="tp-note">' + note + '</p>' +
+          '<a class="tp-doc" href="/docs#' + t.slug + '"><span class="mono">' + L('Docs', 'Documentación') + '</span><span>' + L('How it works, setup and every parameter', 'Cómo funciona, cómo se usa y cada parámetro') + ' →</span></a>' +
         '</div>' +
         '<div class="viewer">' + main + '<div class="strip">' + thumbs + '</div>' +
           (isUI ? '' : '<div class="mono dim" style="margin-top:12px">' + L('Drag the line to compare · click a style below', 'Arrastra la línea para comparar · haz clic en un estilo') + '</div>') +

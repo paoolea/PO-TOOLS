@@ -177,7 +177,11 @@ PO.unveil = function () {
 PO.goHash = function () {
   if (!location.hash) return;
   var t = document.querySelector(location.hash); if (!t) return;
-  if (PO.lenis) PO.lenis.scrollTo(t, { offset: -64, immediate: true }); else t.scrollIntoView();
+  var go = function () {
+    if (PO.lenis) { PO.lenis.resize(); PO.lenis.scrollTo(t, { offset: -64, immediate: true, force: true }); }
+    else window.scrollTo(0, t.getBoundingClientRect().top + window.scrollY - 64);
+  };
+  go(); requestAnimationFrame(go);   // otra vez en el siguiente cuadro, cuando el alto ya está calculado
 };
 PO.leave = function (href) {
   var v = document.querySelector('.veil');
