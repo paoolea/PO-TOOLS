@@ -608,10 +608,10 @@
     ]
    ],
    "before": "",
-   "after": "ui_installer",
+   "after": "ui_installer_win",
    "gallery": [
     [
-     "ui_installer",
+     "ui_installer_win",
      "Installer"
     ],
     [
@@ -619,7 +619,7 @@
      "Top bar"
     ]
    ],
-   "ui": "ui_installer"
+   "ui": "ui_installer_win"
   }
  ],
  "pipeline": [
