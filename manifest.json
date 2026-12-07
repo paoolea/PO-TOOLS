@@ -2,16 +2,17 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-06",
-  "release": "v0.1.4",
+  "release": "v0.1.5",
   "base": {
     "id": "PO_Tools",
     "name": "PO Tools",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "file": "PO_Tools.tox",
     "url": "PO_Tools.tox",
-    "sha256": "57d5534ee5f04cb33699f1016f142d32e0846c7ae6fcf39308be8e2c04566b1a",
+    "sha256": "ed1055b22d28e0d65df7a1560d61c96dd95582679c1dcc6f3015fef1a21f0862",
     "description_en": "Base: PO Bar, Hub and installer",
-    "description_es": "Base: PO Bar, Hub e instalador"
+    "description_es": "Base: PO Bar, Hub e instalador",
+    "stage": "release"
   },
   "tools": [
     {
@@ -24,7 +25,8 @@
       "description_es": "Partículas POP para tu criatura",
       "sha256": "8bb9d6260a1af85c8af17c1535927669f47c6e895c2e6a25463c54e8ca0ed8c9",
       "td_build": "2025.33230",
-      "url": "tools/PO_Particles_POP.tox"
+      "url": "tools/PO_Particles_POP.tox",
+      "stage": "release"
     },
     {
       "id": "PO_DOF",
@@ -35,7 +37,8 @@
       "description_en": "Depth of field with bokeh",
       "description_es": "Profundidad de campo con bokeh",
       "sha256": "995107dbf250d0467cd0227a169fa7cb18911d8d442df0cb62280946793f93cf",
-      "td_build": "2025.33230"
+      "td_build": "2025.33230",
+      "stage": "release"
     },
     {
       "id": "PO_LensFX",
@@ -47,7 +50,8 @@
       "description_es": "Bloom, destellos, viñeta y grano",
       "sha256": "56c0a8340c891952006ac610cacc8831a7f487e97f1fb805610bb8742ec0d794",
       "td_build": "2025.33230",
-      "url": "tools/PO_LensFX.tox"
+      "url": "tools/PO_LensFX.tox",
+      "stage": "release"
     },
     {
       "id": "PO_Movie",
@@ -58,7 +62,8 @@
       "description_en": "Film look: grade, halation, lens and frame",
       "description_es": "Look de cine: color, halación, lente y formato",
       "sha256": "91c8ed56bd0af14f1fcbc260dc195eef9e4b68ede3281e61565c48efe53d2845",
-      "td_build": "2025.33230"
+      "td_build": "2025.33230",
+      "stage": "release"
     },
     {
       "id": "PO_Glass",
@@ -69,7 +74,8 @@
       "description_en": "Glass refraction: shape, optics and depth",
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
       "sha256": "470101cac17332aae607dd0b5872cb150e59896689693592a61636e3abdf6a48",
-      "td_build": "2025.33230"
+      "td_build": "2025.33230",
+      "stage": "release"
     },
     {
       "id": "PO_Palette",
@@ -81,7 +87,8 @@
       "description_es": "Extrae la paleta de colores de una imagen",
       "sha256": "0669da72b7add16f39fe8d5b2b51b73eb4af5be6a3d843ecadf4f7a27eb6c50e",
       "td_build": "2025.33230",
-      "url": "tools/PO_Palette.tox"
+      "url": "tools/PO_Palette.tox",
+      "stage": "release"
     },
     {
       "id": "PO_Shots",
@@ -92,7 +99,8 @@
       "description_en": "Camera shots: cues, playback and curves",
       "description_es": "Planos de cámara: cues, reproducción y curvas",
       "sha256": "b911789eb6b3ff8870d62e85f97ac2fcda476126cb461205d6072d66e38020f2",
-      "td_build": "2025.33230"
+      "td_build": "2025.33230",
+      "stage": "release"
     }
   ]
 }
