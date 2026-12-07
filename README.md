@@ -1,32 +1,59 @@
+<p align="center">
+  <a href="https://tools.paoolea.com"><img src="site/img/og/home.jpg" alt="PO Tools for TouchDesigner" width="100%"></a>
+</p>
+
 # PO Tools
 
-**Native TouchDesigner tools by Pao Olea** — post-processing and creative workflow tools, lightweight and GPU-friendly, with bilingual UI (EN / ES).
+**Native TouchDesigner tools by Pao Olea**: depth of field, glass, film look, lens light, GPU particles, camera shots and palettes. Install and update them from inside TouchDesigner.
 
-**Herramientas nativas para TouchDesigner de Pao Olea**: post-procesamiento y flujo creativo, livianas y pensadas para GPU, con interfaz bilingüe (EN / ES).
+**Herramientas nativas para TouchDesigner de Pao Olea**: profundidad de campo, vidrio, look de cine, luz de lente, partículas GPU, planos de cámara y paletas. Se instalan y actualizan desde dentro de TouchDesigner.
 
 <p align="center">
   <a href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-PO__Tools.tox-B3E0A3?style=for-the-badge&labelColor=0E0E0E" alt="Download PO_Tools.tox" height="44"></a>
+</p>
+
+<p align="center">
+  <a href="https://tools.paoolea.com"><img src="https://img.shields.io/badge/Website-tools.paoolea.com-ededeb?style=flat-square&labelColor=0E0E0E" alt="Website"></a>
+  <a href="https://tools.paoolea.com/docs/"><img src="https://img.shields.io/badge/Docs-every%20parameter-ededeb?style=flat-square&labelColor=0E0E0E" alt="Docs"></a>
+  <a href="https://youtu.be/zdnM6S1CjiA"><img src="https://img.shields.io/badge/YouTube-watch%20the%20video-ededeb?style=flat-square&labelColor=0E0E0E" alt="YouTube"></a>
+  <a href="https://www.patreon.com/pao_olea"><img src="https://img.shields.io/badge/Patreon-full%20kit-B39AD0?style=flat-square&labelColor=0E0E0E" alt="Patreon"></a>
 </p>
 
 <p align="center"><b><a href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox">Download PO_Tools.tox</a></b> · drag it into the root (<code>/</code>) of your TouchDesigner project<br>arrástralo a la raíz (<code>/</code>) de tu proyecto de TouchDesigner</p>
 
 ---
 
+## Video
+
+<p align="center">
+  <a href="https://youtu.be/zdnM6S1CjiA"><img src=".github/readme/video.jpg" alt="Watch the PO Tools video on YouTube" width="85%"></a><br>
+  <a href="https://youtu.be/zdnM6S1CjiA"><b>▶ Watch on YouTube · Ver en YouTube</b></a>
+</p>
+
+Every tool in action, from installing PO Tools to a finished look.
+Cada herramienta en acción, desde instalar PO Tools hasta un look terminado.
+
+---
+
 ## Tools · Herramientas
 
-| Tool | What it does | Qué hace | Access |
-|---|---|---|---|
-| **PO Bar** | Icons in TouchDesigner's top bar: open, turn on/off and add PO tools | Iconos en la barra superior de TD: abrir, activar/desactivar y agregar herramientas PO | Free |
-| **Lens FX** | Bloom, flares, vignette and grain | Bloom, destellos, viñeta y grano | Free |
-| **Particles** | POP particles for your creatures | Partículas POP para tus criaturas | Free |
-| **Palette** | Extract a color palette from an image (HEX, PNG, ASE, JSON) | Extrae la paleta de colores de una imagen (HEX, PNG, ASE, JSON) | Free |
-| **DOF** | Depth of field with bokeh | Profundidad de campo con bokeh | Patreon |
-| **Glass** | Glass refraction: shape, optics and depth | Refracción tipo vidrio: forma, óptica y profundidad | Patreon |
-| **Movie** | Film look: grade, halation, lens and frame | Look de cine: color, halación, lente y formato | Patreon |
-| **Shots** | Camera shots: cues, playback and curves | Planos de cámara: cues, reproducción y curvas | Patreon |
+Connect them in this order after your Render TOP: **Render TOP → DOF → Lens FX → Movie → Glass**. Particles lives inside your scene; Shots and Palette work on top of everything.
+Conéctalas en este orden después de tu Render TOP: **Render TOP → DOF → Lens FX → Movie → Glass**. Particles va dentro de tu escena; Shots y Palette trabajan sobre todo.
 
-Patreon tools are not in this repository: Patreon members install them from the installer with **Sign in with Patreon**.
-Las herramientas de Patreon no están en este repositorio: los mecenas las instalan desde el instalador con **Sign in with Patreon**.
+| # | Tool | What it does | Qué hace | Access |
+|---|---|---|---|---|
+| 01 | **[Particles](https://tools.paoolea.com/tools/particles/)** | Floating GPU particles that live inside your scene | Partículas GPU que flotan dentro de tu escena | Free |
+| 02 | **[DOF](https://tools.paoolea.com/tools/dof/)** | Real depth of field with cinematic bokeh | Profundidad de campo real con bokeh de cine | Patreon |
+| 03 | **[Lens FX](https://tools.paoolea.com/tools/lens-fx/)** | Bloom, flares, vignette and grain | Bloom, destellos, viñeta y grano | Free |
+| 04 | **[Movie](https://tools.paoolea.com/tools/movie/)** | A film look in one node: grade, halation, lens and frame | Look de cine en un solo nodo: color, halación, lente y formato | Patreon |
+| 05 | **[Glass](https://tools.paoolea.com/tools/glass/)** | Look at your scene through glass | Mira tu escena a través de un vidrio | Patreon |
+| 06 | **[Palette](https://tools.paoolea.com/tools/palette/)** | Extract a color palette from any image (HEX, PNG, ASE, JSON) | Extrae la paleta de cualquier imagen (HEX, PNG, ASE, JSON) | Free |
+| 07 | **[Shots](https://tools.paoolea.com/tools/shots/)** | Camera shots, cues, timeline and scenes | Planos de cámara, cues, línea de tiempo y escenas | Patreon |
+| 08 | **[PO Bar](https://tools.paoolea.com/tools/po-bar/)** | All your PO tools one click away, in TouchDesigner's top bar | Todas tus herramientas PO a un clic, en la barra superior de TD | Free |
+| · | **Hub** | Every tool in one window (comes inside PO Tools) | Todas las herramientas en una ventana (viene en PO Tools) | Free |
+
+Patreon tools are for members from the **Adventurer** tier up and are not in this repository: install them from the installer with **Sign in with Patreon**.
+Las herramientas de Patreon son para mecenas desde el nivel **Adventurer** y no están en este repositorio: se instalan desde el instalador con **Sign in with Patreon**.
 
 ---
 
@@ -38,6 +65,7 @@ Las herramientas de Patreon no están en este repositorio: los mecenas las insta
 4. The **installer** opens by itself the first time. Later, open it with the **download icon** on the PO Bar, or with **Open installer** on the `/PO_Tools` parameters.
 5. Tick the tools you want and press **Install selected**. They are downloaded, checked (sha256) and saved in your user palette folder (`Derivative/Palette/PO_Tools`), so they are ready in all your projects. Nothing is added to your network yet.
 6. In any network, press **+** on the PO Bar and click a tool to add it there.
+7. Tools arrive **turned off and with clean values**: open the tool's panel and turn on **Active**.
 
 **Patreon tools:** in the installer press **Sign in with Patreon** (bottom right). Sign in in your browser, go back to TouchDesigner and the Patreon tools can be installed like the free ones. Access lasts 14 days, then sign in again with one click.
 If you have a Patreon pack (`.zip`), you can also use **Install from file**.
@@ -62,6 +90,7 @@ If you have a Patreon pack (`.zip`), you can also use **Install from file**.
 4. El **instalador** se abre solo la primera vez. Después lo abres con el **icono de descarga** de la PO Bar, o con **Open installer** en los parámetros de `/PO_Tools`.
 5. Marca las herramientas que quieres y presiona **Install selected**. Se descargan, se verifican (sha256) y se guardan en tu carpeta de paleta de usuario (`Derivative/Palette/PO_Tools`), así quedan listas en todos tus proyectos. Todavía no se agregan a tu red.
 6. En cualquier red, presiona **+** en la PO Bar y haz clic en una herramienta para agregarla ahí.
+7. Las herramientas llegan **apagadas y con valores limpios**: abre el panel de la herramienta y enciende **Active**.
 
 **Herramientas de Patreon:** en el instalador presiona **Sign in with Patreon** (abajo a la derecha). Entra en tu navegador, vuelve a TouchDesigner y las herramientas de Patreon se instalan igual que las gratis. El acceso dura 14 días; después vuelves a entrar con un clic.
 Si tienes un pack de Patreon (`.zip`), también puedes usar **Install from file**.
@@ -80,6 +109,10 @@ Si tienes un pack de Patreon (`.zip`), también puedes usar **Install from file*
 
 ---
 
+## Documentation · Documentación
+
+How each tool works inside, how to connect it and what every parameter does: **[tools.paoolea.com/docs](https://tools.paoolea.com/docs/)** · [en español](https://tools.paoolea.com/es/docs/)
+
 ## Requirements · Requisitos
 
 - TouchDesigner **2025.33230** or newer · o más nueva
@@ -91,6 +124,8 @@ Si tienes un pack de Patreon (`.zip`), también puedes usar **Install from file*
 PO_Tools.tox      base: PO Bar + Hub + Installer
 manifest.json     list of tools, versions and sha256 (read by the installer)
 tools/            free tools (.tox)
+site/             website tools.paoolea.com (generated pages, css, js, images)
+web/              website templates and build script (node web/build_site.mjs)
 LICENSE.md        license / licencia
 ```
 
@@ -104,8 +139,8 @@ Implementation by Pao Olea · Implementación de Pao Olea.
 
 ## License · Licencia
 
-Free tools can be used in personal and commercial projects, but they cannot be redistributed. See [LICENSE.md](LICENSE.md).
+Use the tools in personal and commercial work and sell what you make. You can't share or resell the tools themselves. See [LICENSE.md](LICENSE.md).
 
-Las herramientas gratuitas se pueden usar en proyectos personales y comerciales, pero no se pueden redistribuir. Ver [LICENSE.md](LICENSE.md).
+Úsalas en trabajos personales y comerciales y vende lo que hagas. No puedes compartir ni revender las herramientas. Ver [LICENSE.md](LICENSE.md).
 
-© 2026 Pao Olea · [paoolea.com](https://paoolea.com)
+© 2026 Pao Olea · [paoolea.com](https://paoolea.com) · [Patreon](https://www.patreon.com/pao_olea)
