@@ -333,52 +333,45 @@
       "stage_es": "Último paso",
       "tag_en": "Look at your scene through glass.",
       "tag_es": "Mira tu escena a través de un vidrio.",
-      "desc_en": "Prisms, fluted glass, facets and tunnels with real optics: RGB dispersion, light on the edges and small imperfections. Perfect for music videos and dreamy shots.",
-      "desc_es": "Prismas, vidrio acanalado, facetas y túneles con óptica real: dispersión RGB, luz en los bordes y pequeñas imperfecciones. Ideal para videoclips y planos de ensueño.",
+      "desc_en": "Prisms, fluted glass, diamond, blocks, rings and a glass tube with real optics: RGB dispersion, frost, highlights, light on the edges and small imperfections. Click the preview to place the glass. Perfect for music videos and dreamy shots.",
+      "desc_es": "Prismas, vidrio acanalado, diamante, bloques, anillos y un tubo de vidrio con óptica real: dispersión RGB, esmerilado, brillos, luz en los bordes y pequeñas imperfecciones. Haz clic en la vista previa para ubicar el vidrio. Ideal para videoclips y planos de ensueño.",
       "icons": [
         "prism",
-        "styles",
+        "focus",
         "color",
         "depth"
       ],
       "icons_en": [
-        "6 glass modes",
-        "6 styles",
+        "9 glass modes",
+        "Click to place",
         "RGB dispersion",
         "Depth aware"
       ],
       "icons_es": [
-        "6 tipos de vidrio",
-        "6 estilos",
+        "9 tipos de vidrio",
+        "Clic para ubicar",
         "Dispersión RGB",
         "Usa profundidad"
       ],
       "caps_en": [
-        "Modes: Prism, Split, Fluted, Facets, Diopter and Tunnel",
-        "Styles: Soft, Music video, Dream, Crystal, Chaos and Custom",
-        "Copies, spread, rotation, zoom, strip / cell size and center",
-        "Dispersion, copy blur and falloff, edge light and imperfection",
+        "Modes: Prism (radial, linear, grid), Split, Fluted, Facets, Diopter, Diamond, Blocks, Rings and Tube",
+        "Click the preview to set the center · controls that don't affect the mode are dimmed",
+        "Cut: keep half of the image clean, with position, angle and softness",
+        "Dispersion, copy blur, frost, highlights, falloff, edge light and imperfection",
         "Optional depth TOP so near and far objects bend differently"
       ],
       "caps_es": [
-        "Modos: Prisma, Split, Acanalado, Facetas, Dioptría y Túnel",
-        "Estilos: Suave, Videoclip, Sueño, Cristal, Caos y Personalizado",
-        "Copias, separación, rotación, zoom, tamaño de franja / celda y centro",
-        "Dispersión, blur y caída de las copias, luz de borde e imperfección",
+        "Modos: Prisma (radial, lineal, grilla), Split, Acanalado, Facetas, Dioptría, Diamante, Bloques, Anillos y Tubo",
+        "Clic en la vista previa para el centro · los controles que no afectan al modo se ven atenuados",
+        "Corte: deja la mitad de la imagen limpia, con posición, ángulo y suavidad",
+        "Dispersión, blur de copias, esmerilado, brillos, caída, luz de borde e imperfección",
         "Depth TOP opcional para que lo cercano y lo lejano se doblen distinto"
       ],
-      "styles": [
-        "Soft",
-        "Music video",
-        "Dream",
-        "Crystal",
-        "Chaos",
-        "Custom"
-      ],
+      "styles": [],
       "controls": [
         [
           "Glass",
-          "Active, Mode, Mix, Copies, Spread, Rotation, Zoom, Strip / cell size, Center, Style, Dispersion, Copy blur, Copy falloff, Edge light, Imperfection, Depth amount, Quality"
+          "Active, Mode, Mix, Prism shape, Copies, Spread, Rotation, Zoom, Strip / cell size, Tube: hole size, Center X / Y, Cut, Cut position, Cut angle, Cut softness, Dispersion, Copy blur, Frost, Highlights, Copy falloff, Edge light, Imperfection, Depth amount, Quality"
         ],
         [
           "Advanced",
@@ -403,10 +396,6 @@
         [
           "v_glass_diopter",
           "Diopter"
-        ],
-        [
-          "v_glass_tunnel",
-          "Tunnel"
         ]
       ],
       "ui": "ui_glass"

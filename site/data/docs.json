@@ -831,7 +831,9 @@
         "Input",
         "Glass shape",
         "Copies + dispersion",
+        "Frost + highlights",
         "Edge light",
+        "Cut",
         "Mix",
         "out"
       ],
@@ -841,8 +843,8 @@
           "es": "Pon PO_Glass al final de la cadena, después de Movie."
         },
         {
-          "en": "Choose a Mode and a Style, then adjust Copies, Spread and Mix.",
-          "es": "Elige un Mode y un Style, y después ajusta Copies, Spread y Mix."
+          "en": "Choose a Mode, click the preview to place the glass, then adjust Copies, Spread and Mix. Controls that don't affect the mode are dimmed.",
+          "es": "Elige un Mode, haz clic en la vista previa para ubicar el vidrio y después ajusta Copies, Spread y Mix. Los controles que no afectan al modo se ven atenuados."
         },
         {
           "en": "Optional: in Advanced, set a Depth TOP and raise Depth amount so the bend changes with distance.",
@@ -860,8 +862,13 @@
             },
             {
               "name": "Mode",
-              "en": "Prism, Split, Fluted, Facets, Diopter or Tunnel: the shape of the glass.",
-              "es": "Prism, Split, Fluted, Facets, Diopter o Tunnel: la forma del vidrio."
+              "en": "Prism, Split, Fluted, Facets, Diopter, Diamond, Blocks, Rings or Tube: the shape of the glass.",
+              "es": "Prism, Split, Fluted, Facets, Diopter, Diamond, Blocks, Rings o Tube: la forma del vidrio."
+            },
+            {
+              "name": "Prism shape",
+              "en": "Radial, Linear or Grid: how the faces of the prism are arranged.",
+              "es": "Radial, Linear o Grid: cómo se ordenan las caras del prisma."
             },
             {
               "name": "Copies · Spread",
@@ -875,18 +882,23 @@
             },
             {
               "name": "Strip / cell size",
-              "en": "Width of the strips (Fluted) or size of the cells (Facets).",
-              "es": "Ancho de las franjas (Fluted) o tamaño de las celdas (Facets)."
+              "en": "Width of the strips (Fluted), size of the cells (Facets, Diamond, Blocks) or of the rings.",
+              "es": "Ancho de las franjas (Fluted), tamaño de las celdas (Facets, Diamond, Blocks) o de los anillos."
+            },
+            {
+              "name": "Tube: hole size",
+              "en": "Size of the clear center in Tube mode.",
+              "es": "Tamaño del centro nítido en el modo Tube."
             },
             {
               "name": "Center X · Center Y",
-              "en": "Center of the effect.",
-              "es": "Centro del efecto."
+              "en": "Center of the effect. You can also click the preview to set it.",
+              "es": "Centro del efecto. También puedes hacer clic en la vista previa."
             },
             {
-              "name": "Style",
-              "en": "Soft, Music video, Dream, Crystal, Chaos or Custom.",
-              "es": "Soft, Music video, Dream, Crystal, Chaos o Custom."
+              "name": "Cut · position · angle · softness",
+              "en": "Keeps part of the image clean and the rest behind glass. Works in every mode.",
+              "es": "Deja una parte de la imagen limpia y el resto detrás del vidrio. Sirve en todos los modos."
             },
             {
               "name": "Dispersion",
@@ -897,6 +909,11 @@
               "name": "Copy blur · Copy falloff",
               "en": "Blur on the copies, and how much weaker each copy gets.",
               "es": "Desenfoque de las copias, y cuánto se debilita cada una."
+            },
+            {
+              "name": "Frost · Highlights",
+              "en": "Frosted glass blur, and small sparkles on the glass.",
+              "es": "Desenfoque de vidrio esmerilado, y pequeños brillos sobre el vidrio."
             },
             {
               "name": "Edge light",
@@ -939,8 +956,8 @@
       "styles": [
         {
           "name": "Prism",
-          "en": "Copies of the image around the center, like a prism filter.",
-          "es": "Copias de la imagen alrededor del centro, como un filtro de prisma."
+          "en": "Each face of the glass shows the image shifted, with soft rainbow edges. Shapes: radial, linear or grid.",
+          "es": "Cada cara del vidrio muestra la imagen corrida, con bordes suaves de arcoíris. Formas: radial, lineal o grilla."
         },
         {
           "name": "Split",
@@ -963,9 +980,24 @@
           "es": "Un lente split-diopter: una parte del cuadro se ve a través de otro lente."
         },
         {
-          "name": "Tunnel",
-          "en": "Copies that go deep toward the center.",
-          "es": "Copias que se hunden hacia el centro."
+          "name": "Diamond",
+          "en": "Embossed glass made of small pyramids with highlights (rotate 45 for diamonds).",
+          "es": "Vidrio en relieve de pequeñas pirámides con brillos (rota 45 para rombos)."
+        },
+        {
+          "name": "Blocks",
+          "en": "Each block is a small lens. Add Frost for a frosted block look.",
+          "es": "Cada bloque es un pequeño lente. Súmale Frost para bloques esmerilados."
+        },
+        {
+          "name": "Rings",
+          "en": "Concentric rings, each with the image shifted.",
+          "es": "Anillos concéntricos, cada uno con la imagen corrida."
+        },
+        {
+          "name": "Tube",
+          "en": "Looking through a thick glass tube: sharp center, a wall that turns the image with rainbow edges, blurred outside.",
+          "es": "Mirar por un tubo de vidrio grueso: centro nítido, una pared que gira la imagen con arcoíris, afuera desenfocado."
         }
       ],
       "tips": [

@@ -68,12 +68,12 @@
     {
       "id": "PO_Glass",
       "name": "Glass",
-      "version": "0.2.2",
+      "version": "0.3.1",
       "tier": "patreon",
       "file": "PO_Glass.tox",
       "description_en": "Glass refraction: shape, optics and depth",
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "470101cac17332aae607dd0b5872cb150e59896689693592a61636e3abdf6a48",
+      "sha256": "314bbaced6d4a71a35218e0dc18833dde28c92389bd66bbdfb68ecea186b2115",
       "td_build": "2025.33230",
       "stage": "alpha"
     },
