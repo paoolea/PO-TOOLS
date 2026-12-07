@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://tools.paoolea.com"><img src="https://img.shields.io/badge/Website-tools.paoolea.com-ededeb?style=flat-square&labelColor=0E0E0E" alt="Website"></a>
   <a href="https://tools.paoolea.com/docs/"><img src="https://img.shields.io/badge/Docs-every%20parameter-ededeb?style=flat-square&labelColor=0E0E0E" alt="Docs"></a>
-  <a href="https://youtu.be/zdnM6S1CjiA"><img src="https://img.shields.io/badge/YouTube-watch%20the%20video-ededeb?style=flat-square&labelColor=0E0E0E" alt="YouTube"></a>
+  <a href="https://youtu.be/P3KD2_67hng"><img src="https://img.shields.io/badge/YouTube-watch%20the%20video-ededeb?style=flat-square&labelColor=0E0E0E" alt="YouTube"></a>
   <a href="https://www.patreon.com/pao_olea"><img src="https://img.shields.io/badge/Patreon-full%20kit-B39AD0?style=flat-square&labelColor=0E0E0E" alt="Patreon"></a>
 </p>
 
@@ -26,8 +26,8 @@
 ## Video
 
 <p align="center">
-  <a href="https://youtu.be/zdnM6S1CjiA"><img src=".github/readme/video.jpg" alt="Watch the PO Tools video on YouTube" width="85%"></a><br>
-  <a href="https://youtu.be/zdnM6S1CjiA"><b>▶ Watch on YouTube · Ver en YouTube</b></a>
+  <a href="https://youtu.be/P3KD2_67hng"><img src=".github/readme/video.jpg" alt="Watch the PO Tools video on YouTube" width="85%"></a><br>
+  <a href="https://youtu.be/P3KD2_67hng"><b>▶ Watch on YouTube · Ver en YouTube</b></a>
 </p>
 
 Every tool in action, from installing PO Tools to a finished look.
