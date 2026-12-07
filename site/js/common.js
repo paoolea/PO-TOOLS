@@ -228,16 +228,28 @@ PO.mobileMenu = function () {
 
 // ---------- video de YouTube: se cambia la portada por el reproductor al hacer clic ----------
 PO.youtube = function () {
-  document.querySelectorAll('.yt[data-yt]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      if (b.querySelector('iframe')) return;
-      var f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0&modestbranding=1&hl=' + PO.lang;
+  var play = function (b, start) {
+    var f = b.querySelector('iframe');
+    var src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0&modestbranding=1&hl=' + PO.lang + (start ? '&start=' + start : '');
+    if (!f) {
+      f = document.createElement('iframe');
       f.title = 'PO Tools video';
       f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       f.allowFullscreen = true;
       b.appendChild(f);
       b.removeAttribute('data-cursor');
+    }
+    f.src = src;
+  };
+  document.querySelectorAll('.yt[data-yt]').forEach(function (b) {
+    b.addEventListener('click', function () { if (!b.querySelector('iframe')) play(b, 0); });
+  });
+  // capítulos: reproducen el video de la página desde ese minuto
+  document.querySelectorAll('.vid-ch a[data-t]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var b = document.querySelector('.yt[data-yt]'); if (!b) return;
+      e.preventDefault(); play(b, +a.dataset.t);
+      if (PO.lenis) PO.lenis.scrollTo(b, { offset: -100 }); else b.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
   });
 };

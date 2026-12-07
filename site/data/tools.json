@@ -68,7 +68,8 @@
           "Particles"
         ]
       ],
-      "ui": "ui_particles_v2"
+      "ui": "ui_particles_v2",
+      "video": 354
     },
     {
       "slug": "dof",
@@ -139,7 +140,8 @@
           "Depth of field"
         ]
       ],
-      "ui": "ui_dof"
+      "ui": "ui_dof",
+      "video": 573
     },
     {
       "slug": "lens-fx",
@@ -234,7 +236,8 @@
           "Grain"
         ]
       ],
-      "ui": "ui_lensfx"
+      "ui": "ui_lensfx",
+      "video": 807
     },
     {
       "slug": "movie",
@@ -318,7 +321,8 @@
           "Noir"
         ]
       ],
-      "ui": "ui_movie"
+      "ui": "ui_movie",
+      "video": 1197
     },
     {
       "slug": "glass",
@@ -469,7 +473,8 @@
           "Panel"
         ]
       ],
-      "ui": "ui_palette"
+      "ui": "ui_palette",
+      "video": 1344
     },
     {
       "slug": "shots",
@@ -559,7 +564,8 @@
           "Shot 03"
         ]
       ],
-      "ui": "ui_shots"
+      "ui": "ui_shots",
+      "video": 1424
     },
     {
       "slug": "po-bar",
@@ -623,7 +629,8 @@
           "Top bar"
         ]
       ],
-      "ui": "ui_installer_win"
+      "ui": "ui_installer_win",
+      "video": 2130
     }
   ],
   "pipeline": [
@@ -669,5 +676,10 @@
       "sub_en": "Glass in front of the camera → out",
       "sub_es": "Vidrio delante de la cámara → salida"
     }
-  ]
+  ],
+  "video": {
+    "id": "zdnM6S1CjiA",
+    "install": 271,
+    "hub": 1606
+  }
 }

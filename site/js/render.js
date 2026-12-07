@@ -84,6 +84,7 @@
           '</div>' +
           '<div class="tp-cta">' + cta + '</div>' +
           '<p class="tp-note">' + note + '</p>' +
+          (t.video && D.video ? '<a class="tp-doc tp-vid" href="https://youtu.be/' + D.video.id + '?t=' + t.video + '" target="_blank" rel="noopener"><span class="mono">' + L('Video', 'Video') + '</span><span>' + L('Watch it in the video', 'Mírala en el video') + ' · ' + Math.floor(t.video / 60) + ':' + ('0' + t.video % 60).slice(-2) + ' ↗</span></a>' : '') +
           (t.slug === 'po-bar' ? '' : '<a class="tp-doc" href="' + PO.href('/docs/#' + t.slug) + '"><span class="mono">' + L('Docs', 'Documentación') + '</span><span>' + L('How it works, setup and every parameter', 'Cómo funciona, cómo se usa y cada parámetro') + ' →</span></a>') +
         '</div>' +
         '<div class="viewer">' + main + ((isUI ? 0 : 1) + t.gallery.length > 1 ? '<div class="strip">' + thumbs + '</div>' : '') +

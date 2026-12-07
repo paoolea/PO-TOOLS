@@ -5,6 +5,18 @@
   "release": "v0.1.2",
   "tools": [
     {
+      "id": "PO_Particles_POP",
+      "name": "Particles",
+      "version": "0.1.2",
+      "tier": "free",
+      "file": "PO_Particles_POP.tox",
+      "description_en": "POP particles for your creature",
+      "description_es": "Partículas POP para tu criatura",
+      "sha256": "8bb9d6260a1af85c8af17c1535927669f47c6e895c2e6a25463c54e8ca0ed8c9",
+      "td_build": "2025.33230",
+      "url": "tools/PO_Particles_POP.tox"
+    },
+    {
       "id": "PO_DOF",
       "name": "DOF",
       "version": "0.3.2",
@@ -13,39 +25,6 @@
       "description_en": "Depth of field with bokeh",
       "description_es": "Profundidad de campo con bokeh",
       "sha256": "995107dbf250d0467cd0227a169fa7cb18911d8d442df0cb62280946793f93cf",
-      "td_build": "2025.33230"
-    },
-    {
-      "id": "PO_Glass",
-      "name": "Glass",
-      "version": "0.2.2",
-      "tier": "patreon",
-      "file": "PO_Glass.tox",
-      "description_en": "Glass refraction: shape, optics and depth",
-      "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "470101cac17332aae607dd0b5872cb150e59896689693592a61636e3abdf6a48",
-      "td_build": "2025.33230"
-    },
-    {
-      "id": "PO_Movie",
-      "name": "Movie",
-      "version": "0.2.2",
-      "tier": "patreon",
-      "file": "PO_Movie.tox",
-      "description_en": "Film look: grade, halation, lens and frame",
-      "description_es": "Look de cine: color, halación, lente y formato",
-      "sha256": "91c8ed56bd0af14f1fcbc260dc195eef9e4b68ede3281e61565c48efe53d2845",
-      "td_build": "2025.33230"
-    },
-    {
-      "id": "PO_Shots",
-      "name": "Shots",
-      "version": "0.1.3",
-      "tier": "patreon",
-      "file": "PO_Shots.tox",
-      "description_en": "Camera shots: cues, playback and curves",
-      "description_es": "Planos de cámara: cues, reproducción y curvas",
-      "sha256": "b911789eb6b3ff8870d62e85f97ac2fcda476126cb461205d6072d66e38020f2",
       "td_build": "2025.33230"
     },
     {
@@ -61,6 +40,28 @@
       "url": "tools/PO_LensFX.tox"
     },
     {
+      "id": "PO_Movie",
+      "name": "Movie",
+      "version": "0.2.2",
+      "tier": "patreon",
+      "file": "PO_Movie.tox",
+      "description_en": "Film look: grade, halation, lens and frame",
+      "description_es": "Look de cine: color, halación, lente y formato",
+      "sha256": "91c8ed56bd0af14f1fcbc260dc195eef9e4b68ede3281e61565c48efe53d2845",
+      "td_build": "2025.33230"
+    },
+    {
+      "id": "PO_Glass",
+      "name": "Glass",
+      "version": "0.2.2",
+      "tier": "patreon",
+      "file": "PO_Glass.tox",
+      "description_en": "Glass refraction: shape, optics and depth",
+      "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
+      "sha256": "470101cac17332aae607dd0b5872cb150e59896689693592a61636e3abdf6a48",
+      "td_build": "2025.33230"
+    },
+    {
       "id": "PO_Palette",
       "name": "Palette",
       "version": "0.1.2",
@@ -73,16 +74,15 @@
       "url": "tools/PO_Palette.tox"
     },
     {
-      "id": "PO_Particles_POP",
-      "name": "Particles",
-      "version": "0.1.2",
-      "tier": "free",
-      "file": "PO_Particles_POP.tox",
-      "description_en": "POP particles for your creature",
-      "description_es": "Partículas POP para tu criatura",
-      "sha256": "8bb9d6260a1af85c8af17c1535927669f47c6e895c2e6a25463c54e8ca0ed8c9",
-      "td_build": "2025.33230",
-      "url": "tools/PO_Particles_POP.tox"
+      "id": "PO_Shots",
+      "name": "Shots",
+      "version": "0.1.3",
+      "tier": "patreon",
+      "file": "PO_Shots.tox",
+      "description_en": "Camera shots: cues, playback and curves",
+      "description_es": "Planos de cámara: cues, reproducción y curvas",
+      "sha256": "b911789eb6b3ff8870d62e85f97ac2fcda476126cb461205d6072d66e38020f2",
+      "td_build": "2025.33230"
     }
   ]
 }
