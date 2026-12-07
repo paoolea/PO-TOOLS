@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="@LANG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--@HEAD-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/vt.js"></script>
+</head>
+<body>
+<div class="veil" aria-hidden="true"><img class="vmark" src="/img/logo-mark.svg" alt="" width="96" height="81"></div>
+<noscript><style>.veil{display:none}</style></noscript>
+<div class="vt-load" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav solid"><div class="wrap">
+  <a class="logo" href="/"><img class="mark" src="/img/logo-mark.svg" alt="" width="60" height="51">PO Tools</a>
+  <div class="links">
+    <a href="/#pipeline"><span class="en">Pipeline</span><span class="es">Flujo</span></a>
+    <a href="/tools/"><span class="en">Tools</span><span class="es">Herramientas</span></a>
+    <a href="/install/"><span class="en">Install</span><span class="es">Instalar</span></a>
+    <a href="/#patreon">Patreon</a>
+    <a href="/docs/">Docs</a>
+  </div>
+  <div class="right">
+    <!--@LANGSWITCH-->
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="en">Download</span><span class="es">Descargar</span></a>
+  </div>
+</div></nav>
+
+<main class="tp">
+<section class="sec" id="install" style="padding-top:20px">
+  <div class="wrap">
+    <div class="shead">
+      <div class="idx mono dim">( <span class="en">Install</span><span class="es">Instalar</span> )</div>
+      <h1 class="rv"><span class="en">Three steps. No folders to manage.</span><span class="es">Tres pasos. Sin carpetas que ordenar.</span></h1>
+      <p class="rv"><span class="en">TouchDesigner 2025.33230 or newer · tested on Windows.</span><span class="es">TouchDesigner 2025.33230 o más nuevo · probado en Windows.</span></p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h4><span class="en">Download</span><span class="es">Descarga</span></h4><p><span class="en">Get <code>PO_Tools.tox</code> and drag it into the root of your project.</span><span class="es">Baja <code>PO_Tools.tox</code> y arrástralo a la raíz de tu proyecto.</span></p></div>
+      <div class="step rv" data-d=".1"><div class="n">02</div><h4><span class="en">Pick your tools</span><span class="es">Elige tus herramientas</span></h4><p><span class="en">The installer opens. Tick the tools you want and press <b>Install selected</b>. Patreon members press <b>Sign in with Patreon</b> first.</span><span class="es">Se abre el instalador. Marca las herramientas y presiona <b>Install selected</b>. Si eres mecenas, presiona antes <b>Sign in with Patreon</b>.</span></p></div>
+      <div class="step rv" data-d=".2"><div class="n">03</div><h4><span class="en">Use them anywhere</span><span class="es">Úsalas donde quieras</span></h4><p><span class="en">Press <b>+</b> on the PO Bar in the top bar and click a tool to add it to the network you are looking at.</span><span class="es">Presiona <b>+</b> en la PO Bar de la barra superior y haz clic en una herramienta para agregarla a la red que estás mirando.</span></p></div>
+    </div>
+    <div class="shot win clip"><img src="/img/ui_installer_win.webp" alt="PO Tools installer window in TouchDesigner on Windows" loading="lazy" width="1600" height="1025"></div>
+    <div class="mono dim shot-cap"><span class="en">The installer: install, update and remove tools. When there is a new version it tells you.</span><span class="es">El instalador: instala, actualiza y quita herramientas. Cuando hay una versión nueva, te avisa.</span></div>
+    <a class="tp-doc tp-vid" href="https://youtu.be/P3KD2_67hng?t=271" target="_blank" rel="noopener" style="max-width:560px"><span class="mono">Video</span><span><span class="en">Watch the installation in the video</span><span class="es">Mira la instalación en el video</span> · 4:31 ↗</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/tools/"><span class="en">Tools</span><span class="es">Herramientas</span></a><a href="/install/"><span class="en">Install</span><span class="es">Instalar</span></a><a href="/docs/">Docs</a><a href="/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="en">Support</span><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS">GitHub</a></div>
+      <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md"><span class="en">License</span><span class="es">Licencia</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><b>PO</b> TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">@YEAR</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/page.js"></script>
+</body>
+</html>

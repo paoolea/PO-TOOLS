@@ -1,5 +1,8 @@
 // PO Tools web · inicio: héroe, polvo animado, diagrama isométrico, lista de herramientas
 (function () {
+  // la lista de herramientas y la instalación ahora son páginas aparte (links viejos /#tools y /#install)
+  var old = { '#tools': '/tools/', '#install': '/install/' }[location.hash];
+  if (old) { location.replace(PO.href(old)); return; }
   PO.init();
   var DATA = null;
 
@@ -91,12 +94,12 @@
     var NUM = {}; d.tools.forEach(function (t) { NUM[t.slug] = t.num; });
     P.forEach(function (p, i) {
       var a = document.createElement('a');
-      a.className = 'layer'; a.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : '#tools'); a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
+      a.className = 'layer'; a.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : PO.href('/tools/')); a.dataset.cursor = 'Open'; a.dataset.cursorEs = 'Abrir';
       a.innerHTML = '<div class="fl"><div class="face"><img src="' + PO.img(p.img, true) + '" alt="' + PO.esc(p.label) + '" loading="lazy"></div></div>';
       a.style.zIndex = 10 + i;
       stack.appendChild(a); L.push(a);
       var lb = document.createElement('a');
-      lb.className = 'plabel'; lb.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : '#tools');
+      lb.className = 'plabel'; lb.href = (p.slug ? PO.href('/tools/' + p.slug + '/') : PO.href('/tools/'));
       lb.innerHTML = '<span class="tick"></span><span class="n">' + (p.slug ? (NUM[p.slug] || '') : '00') + '</span><span class="t">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></span><span class="brk"></span>';
       labs.appendChild(lb); T.push(lb);
       var hover = function (on) { a.classList.toggle('on', on); lb.classList.toggle('on', on); };
@@ -184,9 +187,10 @@
 
   // ---------- lista de herramientas ----------
   function renderTools(anim) {
-    var box = document.getElementById('toolList');
-    box.innerHTML = PO.R.toolRows(DATA);
     document.getElementById('tierList').innerHTML = PO.R.tierList(DATA);
+    var box = document.getElementById('toolList');
+    if (!box) return;
+    box.innerHTML = PO.R.toolRows(DATA);
     if (anim && window.gsap && !PO.reduce) {
       box.querySelectorAll('.trow').forEach(function (row) {
         if (PO.arrived() && PO.inView(row)) return;

@@ -142,9 +142,9 @@ section { position: relative; }
 .sec { padding: 120px 0; }
 .shead { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; margin-bottom: 56px; align-items: end; }
 .shead .idx { grid-column: span 3; }
-.shead h2 { grid-column: span 6; font: 400 clamp(36px, 5.2vw, 84px)/.95 var(--disp); letter-spacing: -.045em; }
+.shead h2, .shead h1 { grid-column: span 6; font: 400 clamp(36px, 5.2vw, 84px)/.95 var(--disp); letter-spacing: -.045em; }
 .shead p { grid-column: span 3; color: var(--dim); font-size: 15px; }
-@media (max-width: 900px) { .shead .idx, .shead h2, .shead p { grid-column: 1 / -1; } .sec { padding: 84px 0; } }
+@media (max-width: 900px) { .shead .idx, .shead h2, .shead h1, .shead p { grid-column: 1 / -1; } .sec { padding: 84px 0; } }
 
 /* ---------- pipeline (isometric stack) ---------- */
 .pipe { padding: 0; }

@@ -303,4 +303,18 @@ PO.init = function () {
   PO.accordion(document);
   PO.youtube();
   PO.footer();
+  PO.extLinks();
+};
+
+// links a otros sitios (Patreon, GitHub, YouTube...) en otra pestaña; los de la web y las descargas, normal
+PO.extLinks = function () {
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.target) return;
+    var h = a.getAttribute('href');
+    if (!/^https?:\/\//i.test(h) || a.host === location.host || /\/raw\/|\.tox(\?|$)/i.test(h)) return;
+    e.preventDefault();
+    window.open(a.href, '_blank', 'noopener');
+  });
 };

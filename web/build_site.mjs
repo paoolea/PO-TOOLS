@@ -20,7 +20,11 @@ const LANGS = ['en', 'es'];
 
 const read = (p) => fs.readFileSync(p, 'utf8');
 const json = (p) => JSON.parse(read(p));
-const write = (rel, s) => { const f = path.join(SITE, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
+// links a otros sitios: se abren en otra pestaña (los de la propia web y las descargas no)
+const isExt = (h) => /^https?:\/\//i.test(h) && !/^https?:\/\/tools\.paoolea\.com/i.test(h) && !/\/raw\/|\.tox(\?|$)/i.test(h);
+const extLinks = (html) => html.replace(/<a\b([^>]*?)\shref="([^"]+)"([^>]*)>/gi, (m, a, h, b) =>
+  (!isExt(h) || /\starget=/i.test(a + b)) ? m : `<a${a} href="${h}"${b} target="_blank" rel="noopener">`);
+const write = (rel, s) => { const f = path.join(SITE, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, rel.endsWith('.html') ? extLinks(s) : s); };
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const url = (lang, p) => BASE + (lang === 'es' ? '/es' + p : p);
 const clip = (s, n = 158) => { s = s.replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; s = s.slice(0, n - 1); return s.slice(0, s.lastIndexOf(' ')).replace(/[,;:·.\s]+$/, '') + '…'; };
@@ -41,7 +45,8 @@ try { manifest = json(path.join(ROOT, 'manifest.json')); } catch (e) { console.w
 const DATA = PO.R.prep(json(path.join(SITE, 'data/tools.json')), manifest);
 const DOCS = json(path.join(SITE, 'data/docs.json'));
 const BYSLUG = Object.fromEntries(DATA.tools.map((t) => [t.slug, t]));
-const T = { index: read(path.join(TPL, 'index.html')), tool: read(path.join(TPL, 'tool.html')), docs: read(path.join(TPL, 'docs.html')) };
+const T = { index: read(path.join(TPL, 'index.html')), tool: read(path.join(TPL, 'tool.html')), docs: read(path.join(TPL, 'docs.html')),
+  tools: read(path.join(TPL, 'tools.html')), install: read(path.join(TPL, 'install.html')) };
 
 // ---------- textos ----------
 const TXT = {
@@ -51,6 +56,11 @@ const TXT = {
     homeAlt: 'A TouchDesigner render with PO Tools: particles, depth of field, lens light, film look and glass',
     toolTitle: (t) => `${pname(t)} for TouchDesigner · ${noDot(t.tag_en)}`,
     toolsCrumb: 'Tools', home: 'Home',
+    toolsTitle: 'Tools · PO Tools for TouchDesigner: DOF, Glass, Movie, Lens FX, Particles',
+    toolsDesc: 'All PO Tools for TouchDesigner in one list: depth of field, glass, film look, lens FX, GPU particles, camera shots, palettes and the PO Bar. Free and Patreon tools.',
+    installTitle: 'Install · PO Tools for TouchDesigner in three steps',
+    installDesc: 'How to install PO Tools in TouchDesigner: download PO_Tools.tox, pick your tools in the installer and add them from the PO Bar. Updates from inside TouchDesigner.',
+    installCrumb: 'Install',
     docsTitle: 'Docs · PO Tools for TouchDesigner: setup and every parameter',
     docsDesc: 'Technical documentation of PO Tools for TouchDesigner: how each tool works inside, how to connect it, every parameter, styles, tips and troubleshooting.',
     docsHead: 'PO Tools documentation',
@@ -64,6 +74,11 @@ const TXT = {
     homeAlt: 'Un render de TouchDesigner con PO Tools: partículas, profundidad de campo, luz de lente, look de cine y vidrio',
     toolTitle: (t) => `${pname(t)} para TouchDesigner · ${noDot(t.tag_es)}`,
     toolsCrumb: 'Herramientas', home: 'Inicio',
+    toolsTitle: 'Herramientas · PO Tools para TouchDesigner: DOF, Glass, Movie, Lens FX, Particles',
+    toolsDesc: 'Todas las PO Tools para TouchDesigner en una lista: profundidad de campo, vidrio, look de cine, luz de lente, partículas GPU, planos de cámara, paletas y la PO Bar. Gratis y de Patreon.',
+    installTitle: 'Instalar · PO Tools para TouchDesigner en tres pasos',
+    installDesc: 'Cómo instalar PO Tools en TouchDesigner: baja PO_Tools.tox, elige tus herramientas en el instalador y agrégalas desde la PO Bar. Se actualizan desde TouchDesigner.',
+    installCrumb: 'Instalar',
     docsTitle: 'Documentación · PO Tools para TouchDesigner: uso y parámetros',
     docsDesc: 'Documentación técnica de PO Tools para TouchDesigner: cómo funciona cada herramienta por dentro, cómo conectarla, cada parámetro, estilos, consejos y problemas comunes.',
     docsHead: 'Documentación de PO Tools',
@@ -193,7 +208,23 @@ for (const lang of LANGS) {
       { '@type': 'ItemList', name: 'PO Tools', itemListElement: DATA.tools.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: pname(t), url: url(lang, `/tools/${t.slug}/`) })) },
       { '@type': 'FAQPage', inLanguage: lang, mainEntity: faq(T.index, lang) }
     ]
-  }, { '<!--@TOOLROWS-->': PO.R.toolRows(DATA), '<!--@TIERS-->': PO.R.tierList(DATA) }));
+  }, { '<!--@MINIPIPE-->': PO.R.miniPipe(DATA, ''), '<!--@TIERS-->': PO.R.tierList(DATA) }));
+
+  // lista de herramientas
+  if (lang === 'en') pages.push('/tools/');
+  write(dir + 'tools/index.html', page(T.tools, {
+    lang, p: '/tools/', title: X.toolsTitle, desc: X.toolsDesc, img: OG('home'), imgAlt: X.homeAlt,
+    ld: [PAO,
+      { '@type': 'ItemList', name: 'PO Tools', itemListElement: DATA.tools.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: pname(t), url: url(lang, `/tools/${t.slug}/`) })) },
+      crumbs(lang, [[X.home, '/'], [X.toolsCrumb, '/tools/']])]
+  }, { '<!--@TOOLROWS-->': PO.R.toolRows(DATA) }));
+
+  // instalación
+  if (lang === 'en') pages.push('/install/');
+  write(dir + 'install/index.html', page(T.install, {
+    lang, p: '/install/', title: X.installTitle, desc: X.installDesc, img: OG('home'), imgAlt: X.homeAlt,
+    ld: [PAO, crumbs(lang, [[X.home, '/'], [X.installCrumb, '/install/']])]
+  }));
 
   // una página por herramienta
   DATA.tools.forEach((t, i) => {
@@ -211,7 +242,7 @@ for (const lang of LANGS) {
     if (t.tier === 'free') app.offers = { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url: PO.DOWNLOAD };
     write(dir + `tools/${t.slug}/index.html`, page(T.tool, {
       lang, p, title: X.toolTitle(t), desc, img: OG(t.slug), imgAlt: `${pname(t)} · ${noDot(PO.t(t, 'tag'))}`,
-      ld: [PAO, app, crumbs(lang, [[X.home, '/'], [X.toolsCrumb, '/#tools'], [pname(t), p]])]
+      ld: [PAO, app, crumbs(lang, [[X.home, '/'], [X.toolsCrumb, '/tools/'], [pname(t), p]])]
     }, { '<!--@MAIN-->': PO.R.tool(DATA, i) }));
   });
 

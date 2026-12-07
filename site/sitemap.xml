@@ -8,6 +8,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/"/>
   </url>
   <url>
+    <loc>https://tools.paoolea.com/tools/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/install/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/install/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/install/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/install/"/>
+  </url>
+  <url>
     <loc>https://tools.paoolea.com/tools/particles/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/particles/"/>
@@ -76,6 +90,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/tools/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/install/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/install/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/install/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/install/"/>
   </url>
   <url>
     <loc>https://tools.paoolea.com/es/tools/particles/</loc>

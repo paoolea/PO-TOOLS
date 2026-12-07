@@ -30,6 +30,15 @@
       '<a class="media clip" href="' + url + '" data-cursor="View" data-cursor-es="Ver" aria-label="' + PO.esc(t.name) + '">' + media + '</a>' +
     '</article>';
   };
+  // barra "Dónde va": todas las herramientas en orden; la actual (si hay) marcada
+  R.miniPipe = function (D, cur) {
+    return D.pipeline.filter(function (p) { return p.slug; }).map(function (p) {
+      return '<a href="' + PO.href('/tools/' + p.slug + '/') + '" class="' + (p.slug === cur ? 'on' : '') + '">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></a>';
+    }).join('') + ['shots', 'palette'].map(function (s) {
+      var x = D.tools.filter(function (k) { return k.slug === s; })[0];
+      return '<a href="' + PO.href('/tools/' + s + '/') + '" class="' + (s === cur ? 'on' : '') + '">' + PO.esc(x.name.toUpperCase()) + '<small>' + PO.esc(PO.t(x, 'stage')) + '</small></a>';
+    }).join('');
+  };
   R.toolRows = function (D) { return D.tools.map(R.toolRow).join(''); };
   R.tierList = function (D) {
     return D.tools.map(function (t) {
@@ -45,7 +54,7 @@
     var ctrls = t.controls.map(function (c) { return '<div class="ctrl"><b>' + PO.esc(c[0]) + '</b><span>' + PO.esc(c[1]) + '</span></div>'; }).join('');
     var free = t.tier === 'free';
     var cta = free
-      ? '<a class="btn solid" href="' + PO.DOWNLOAD + '">' + L('Download free', 'Descargar gratis') + '</a><a class="btn line" href="' + PO.href('/#install') + '">' + L('How to install', 'Cómo instalar') + '</a>'
+      ? '<a class="btn solid" href="' + PO.DOWNLOAD + '">' + L('Download free', 'Descargar gratis') + '</a><a class="btn line" href="' + PO.href('/install/') + '">' + L('How to install', 'Cómo instalar') + '</a>'
       : '<a class="btn solid" href="' + PO.PATREON + '">' + L('Get it on Patreon', 'Obtener en Patreon') + '</a><a class="btn line" href="' + PO.DOWNLOAD + '">' + L('Start with the free tools', 'Empieza con las gratis') + '</a>';
     var note = free
       ? L('Free with PO_Tools.tox. Install it from the installer.', 'Gratis con PO_Tools.tox. Se instala desde el instalador.')
@@ -60,15 +69,10 @@
       ? '<div class="ba" style="cursor:default"><img id="mainImg" src="' + PO.img(t.gallery[0][0]) + '" alt="' + PO.esc(t.name) + '" style="object-fit:contain"></div>'
       : PO.baHTML(PO.img(t.before), PO.img(t.gallery[0][0]), L('Before', 'Antes'), t.gallery[0][1]);
     var showUI = t.gallery.every(function (g) { return g[0] !== t.ui; });
-    var mini = D.pipeline.filter(function (p) { return p.slug; }).map(function (p) {
-      return '<a href="' + PO.href('/tools/' + p.slug + '/') + '" class="' + (p.slug === t.slug ? 'on' : '') + '">' + PO.esc(p.label) + '<small>' + PO.esc(PO.t(p, 'sub')) + '</small></a>';
-    }).join('') + ['shots', 'palette'].map(function (s) {
-      var x = D.tools.filter(function (k) { return k.slug === s; })[0];
-      return '<a href="' + PO.href('/tools/' + s + '/') + '" class="' + (s === t.slug ? 'on' : '') + '">' + PO.esc(x.name.toUpperCase()) + '<small>' + PO.esc(PO.t(x, 'stage')) + '</small></a>';
-    }).join('');
+    var mini = R.miniPipe(D, t.slug);
     var nx = D.tools[(idx + 1) % n];
 
-    return '<div class="tp-top mono dim"><a href="' + PO.href('/#tools') + '">← ' + L('All tools', 'Todas las herramientas') + '</a><span>' + L('Tool', 'Herramienta') + ' ' + t.num + ' / ' + ('0' + n).slice(-2) + '</span><span>' + (t.version ? 'v' + PO.esc(t.version) : '') + '</span></div>' +
+    return '<div class="tp-top mono dim"><a href="' + PO.href('/tools/') + '">← ' + L('All tools', 'Todas las herramientas') + '</a><span>' + L('Tool', 'Herramienta') + ' ' + t.num + ' / ' + ('0' + n).slice(-2) + '</span><span>' + (t.version ? 'v' + PO.esc(t.version) : '') + '</span></div>' +
       '<div class="tp-grid">' +
         '<div class="tp-info">' +
           '<div class="row"><span class="mono dim">' + PO.esc(PO.t(t, 'stage')) + '</span><span class="tag ' + t.tier + '">' + (free ? 'Free' : 'Patreon · Adventurer+') + '</span></div>' +
