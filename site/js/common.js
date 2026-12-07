@@ -304,6 +304,31 @@ PO.init = function () {
   PO.youtube();
   PO.footer();
   PO.extLinks();
+  PO.support();
+};
+
+// botón flotante "Support" (Patreon): aparece al bajar, se esconde cuando ya se ve la sección de Patreon o el footer
+PO.support = function () {
+  if (document.querySelector('.support-fab')) return;
+  var a = document.createElement('a');
+  a.className = 'support-fab';
+  a.href = PO.PATREON; a.target = '_blank'; a.rel = 'noopener';
+  a.setAttribute('aria-label', PO.lang === 'es' ? 'Apóyame en Patreon' : 'Support me on Patreon');
+  a.dataset.cursor = 'Patreon';
+  a.innerHTML = '<i aria-hidden="true">♥</i><span class="l">' + (PO.lang === 'es' ? 'Apóyame' : 'Support') + '</span><span class="p"> · Patreon</span>';
+  document.body.appendChild(a);
+  var covered = 0, scrolled = false;
+  var upd = function () { a.classList.toggle('show', scrolled && !covered); };
+  var onScroll = function () { var s = window.scrollY > window.innerHeight * .6; if (s !== scrolled) { scrolled = s; upd(); } };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.target._in = e.isIntersecting; });
+      covered = Array.prototype.some.call(targets, function (t) { return t._in; }) ? 1 : 0; upd();
+    });
+    var targets = document.querySelectorAll('#patreon, footer');
+    targets.forEach(function (t) { io.observe(t); });
+  }
 };
 
 // links a otros sitios (Patreon, GitHub, YouTube...) en otra pestaña; los de la web y las descargas, normal
