@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO Particles · documentación: cómo funciona y cada parámetro</title>
+<meta name="description" content="PO Particles para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Un campo de puntos hecho solo con POPs (sin shaders), así puedes abrirlo…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pao Olea">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.paoolea.com/es/docs/particles/">
+<link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/particles/">
+<link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/particles/">
+<link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/particles/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PO Tools">
+<meta property="og:locale" content="es_LA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://tools.paoolea.com/es/docs/particles/">
+<meta property="og:title" content="PO Particles · documentación: cómo funciona y cada parámetro">
+<meta property="og:description" content="PO Particles para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Un campo de puntos hecho solo con POPs (sin shaders), así puedes abrirlo…">
+<meta property="og:image" content="https://tools.paoolea.com/img/og/particles.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PO Particles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PO Particles · documentación: cómo funciona y cada parámetro">
+<meta name="twitter:description" content="PO Particles para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Un campo de puntos hecho solo con POPs (sin shaders), así puedes abrirlo…">
+<meta name="twitter:image" content="https://tools.paoolea.com/img/og/particles.jpg">
+<script>try{var l=localStorage.getItem('po-lang'),x=document.referrer.indexOf(location.origin)!==0;if(l==='en'&&x)location.replace('/docs/particles/'+location.hash)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tools.paoolea.com/#pao","name":"Pao Olea","url":"https://www.paoolea.com","sameAs":["https://www.patreon.com/pao_olea","https://github.com/paoolea"]},{"@type":"TechArticle","headline":"PO Particles · documentación: cómo funciona y cada parámetro","description":"PO Particles para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Un campo de puntos hecho solo con POPs (sin shaders), así puedes abrirlo…","inLanguage":"es","url":"https://tools.paoolea.com/es/docs/particles/","image":"https://tools.paoolea.com/img/og/particles.jpg","author":{"@id":"https://tools.paoolea.com/#pao"},"dateModified":"2026-12-07","about":{"@type":"SoftwareApplication","name":"PO Particles","url":"https://tools.paoolea.com/es/tools/particles/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://tools.paoolea.com/es/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://tools.paoolea.com/es/docs/"},{"@type":"ListItem","position":3,"name":"Particles","item":"https://tools.paoolea.com/es/docs/particles/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/vt.js"></script>
+</head>
+<body class="es">
+<div class="veil" aria-hidden="true"><img class="vmark" src="/img/logo-mark.svg" alt="" width="96" height="81"></div>
+<noscript><style>.veil{display:none}</style></noscript>
+<div class="vt-load" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav solid"><div class="wrap">
+  <a class="logo" href="/es/"><img class="mark" src="/img/logo-mark.svg" alt="" width="60" height="51">PO Tools</a>
+  <div class="links">
+    <a href="/es/"><span class="es">Inicio</span></a>
+    <a href="/es/tools/"><span class="es">Herramientas</span></a>
+    <a href="/es/install/"><span class="es">Instalar</span></a>
+    <a href="/es/#patreon">Patreon</a>
+    <a href="/es/docs/">Docs</a>
+    <a href="https://github.com/paoolea/PO-TOOLS" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="right">
+    <div class="lang"><a href="/docs/particles/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/docs/particles/" hreflang="es" lang="es" data-lang="es">ES</a></div>
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="es">Descargar</span></a>
+  </div>
+</div></nav>
+
+<main class="docs"><div class="wrap" id="docs"><header class="dhead"><div class="mono dim">( <a href="/es/docs/">Docs</a> / Particles )</div><h1>Particles</h1></header><div class="dgrid"><nav class="dside" aria-label="Contenido"><div class="mono dim">Contenido</div><a href="/es/docs/">Primeros pasos</a><a href="/es/docs/particles/" class="on"><i>01</i>Particles</a><a href="/es/docs/dof/"><i>02</i>DOF</a><a href="/es/docs/lens-fx/"><i>03</i>Lens FX</a><a href="/es/docs/movie/"><i>04</i>Movie</a><a href="/es/docs/glass/"><i>05</i>Glass</a><a href="/es/docs/palette/"><i>06</i>Palette</a><a href="/es/docs/shots/"><i>07</i>Shots</a><a href="/es/docs/#issues">Problemas comunes</a><a href="/es/docs/changelog/">Novedades</a></nav><div class="dmain"><section class="dsec" id="particles"><div class="dtop"><span class="dnum">01</span><div><h2>Particles <span class="tag free">Free</span></h2><div class="mono dim">PO_Particles_POP · v0.1.2 · <a href="/es/tools/particles/">Página de la herramienta →</a></div></div></div><h4 class="dsub mono">Cómo funciona</h4><p class="dp">Un campo de puntos hecho solo con POPs (sin shaders), así puedes abrirlo, aprender de él e insertar tus propios POPs en medio. El campo vive en una caja que sigue a tu cámara: los puntos que quedan atrás reaparecen adelante, así que nunca se acaba mientras la cámara se mueve. Se dibuja dentro de tu Render TOP, así DOF lo desenfoca según la distancia y Lens FX lo hace brillar.</p><div class="dflow"><span class="box">Point Generator</span><span class="arr">→</span><span class="box">Random size</span><span class="arr">→</span><span class="box">Rest position</span><span class="arr">→</span><span class="box">Current</span><span class="arr">→</span><span class="box">Float noise</span><span class="arr">→</span><span class="box">Brownian noise</span><span class="arr">→</span><span class="box">Wrap around camera</span><span class="arr">→</span><span class="box">Twinkle</span><span class="arr">→</span><span class="box">Size by distance</span><span class="arr">→</span><span class="box">geo_particles</span></div><h4 class="dsub mono">Cómo se usa</h4><ol class="dsteps"><li>Agrega PO_Particles_POP junto a tu escena.</li><li>En Advanced, pon en Render TOP el Render TOP de tu escena. La herramienta lee su cámara para centrar el campo y escalar los puntos según la distancia.</li><li>Revisa que ese Render TOP dibuje las partículas: su lista Geometry debe incluir PO_Particles_POP/geo_particles. Cuando funciona, la línea de estado dice “drawn in” y el nombre de tu render.</li><li>Elige un Style y después ajusta Amount y Size.</li></ol><h4 class="dsub mono">Parámetros</h4><div class="dpage"><span class="chip">Simple</span><div class="dtable"><div class="dr"><b>Active</b><span>Activa y desactiva las partículas.</span></div><div class="dr"><b>Style</b><span>Carga un grupo de valores: Snow, Plankton, Microscope, Light dust o Custom.</span></div><div class="dr"><b>Amount</b><span>Cuántos puntos tiene el campo. Es el principal costo de la herramienta.</span></div><div class="dr"><b>Size · Size variety</b><span>Tamaño base de los puntos y cuánto varían entre ellos.</span></div><div class="dr"><b>Brightness · Color</b><span>Brillo y color de los puntos. Con un render 16-bit float, un brillo sobre 1 los hace brillar con Lens FX.</span></div><div class="dr"><b>Current speed · Current direction</b><span>Una deriva lenta de todo el campo, como agua o viento, y su dirección (X, Y, Z).</span></div><div class="dr"><b>Float (turbulence)</b><span>Ruido lento alrededor de la posición de reposo de cada punto, así flotan en su lugar.</span></div><div class="dr"><b>Twinkle</b><span>Parpadeo de brillo punto por punto.</span></div><div class="dr"><b>Reset values</b><span>Vuelve a los valores iniciales.</span></div></div></div><div class="dpage"><span class="chip">Advanced</span><div class="dtable"><div class="dr"><b>Volume (camera)</b><span>Tamaño de la caja alrededor de la cámara donde viven los puntos. Más grande = más repartidos y menos densos.</span></div><div class="dr"><b>Min. distance</b><span>Oculta los puntos que quedan demasiado cerca de la cámara, para que no pase una mancha gigante por el lente.</span></div><div class="dr"><b>Brownian (microscope)</b><span>Temblor rápido, como partículas vistas en un microscopio.</span></div><div class="dr"><b>Seed</b><span>Cambia la distribución al azar del campo.</span></div><div class="dr"><b>Render TOP</b><span>El render del que la herramienta lee la cámara.</span></div><div class="dr"><b>Preview (TOP)</b><span>La imagen que muestra la vista previa del panel. Usa la salida final de tu cadena.</span></div></div></div><h4 class="dsub mono">Estilos</h4><div class="dtable"><div class="dr"><b>Snow</b><span>Motas blancas suaves que bajan.</span></div><div class="dr"><b>Plankton</b><span>Puntos orgánicos pequeños, con más variedad y titileo.</span></div><div class="dr"><b>Microscope</b><span>Temblor browniano, como una muestra en el microscopio.</span></div><div class="dr"><b>Light dust</b><span>Polvo fino flotando en un haz de luz.</span></div></div><div class="dcols"><div><h4 class="dsub mono">Consejos</h4><ul class="dlist"><li>Los puntos cerca de la cámara se vuelven bolas grandes de bokeh con DOF. Usa Min. distance si molestan.</li><li>Si el campo se ve muy denso o muy vacío, cambia Volume antes que Amount: cuesta menos.</li><li>Puedes insertar cualquier POP en la cadena interna, por ejemplo una fuerza o un campo tuyo.</li></ul></div><div><h4 class="dsub mono">Si algo se ve mal</h4><ul class="dlist warn"><li>No aparecen partículas: revisa Render TOP en Advanced y que la lista Geometry del Render TOP incluya geo_particles.</li><li>Partículas solo cerca del origen: no encuentra la cámara del Render TOP. Vuelve a elegir Render TOP.</li></ul></div></div><a class="tp-doc dreport" href="https://github.com/paoolea/PO-TOOLS/issues/new?template=bug_report.yml&title=%5BParticles%5D%20" target="_blank" rel="noopener"><span class="mono">GitHub</span><span>¿Algo no funciona? Reporta un problema ↗</span></a></section><div class="dprevnext"><a href="/es/docs/shots/"><span class="mono dim">← Anterior</span><b>Shots</b></a><a href="/es/docs/dof/"><span class="mono dim">Siguiente →</span><b>DOF</b></a></div></div></div></div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/es/tools/"><span class="es">Herramientas</span></a><a href="/es/install/"><span class="es">Instalar</span></a><a href="/es/docs/">Docs</a><a href="/es/docs/changelog/"><span class="es">Novedades</span></a><a href="/es/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea" target="_blank" rel="noopener">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW" target="_blank" rel="noopener">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com" target="_blank" rel="noopener">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md" target="_blank" rel="noopener"><span class="es">Licencia</span></a><a href="https://github.com/paoolea/PO-TOOLS/issues/new/choose" target="_blank" rel="noopener"><span class="es">Reportar un problema</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><b>PO</b> TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/docs.js"></script>
+</body>
+</html>

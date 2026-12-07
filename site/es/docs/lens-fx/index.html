@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO Lens FX · documentación: cómo funciona y cada parámetro</title>
+<meta name="description" content="PO Lens FX para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Cuatro efectos de lente en fila, cada uno en su página y con su interruptor…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pao Olea">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.paoolea.com/es/docs/lens-fx/">
+<link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/lens-fx/">
+<link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/lens-fx/">
+<link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/lens-fx/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PO Tools">
+<meta property="og:locale" content="es_LA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://tools.paoolea.com/es/docs/lens-fx/">
+<meta property="og:title" content="PO Lens FX · documentación: cómo funciona y cada parámetro">
+<meta property="og:description" content="PO Lens FX para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Cuatro efectos de lente en fila, cada uno en su página y con su interruptor…">
+<meta property="og:image" content="https://tools.paoolea.com/img/og/lens-fx.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PO Lens FX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PO Lens FX · documentación: cómo funciona y cada parámetro">
+<meta name="twitter:description" content="PO Lens FX para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Cuatro efectos de lente en fila, cada uno en su página y con su interruptor…">
+<meta name="twitter:image" content="https://tools.paoolea.com/img/og/lens-fx.jpg">
+<script>try{var l=localStorage.getItem('po-lang'),x=document.referrer.indexOf(location.origin)!==0;if(l==='en'&&x)location.replace('/docs/lens-fx/'+location.hash)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tools.paoolea.com/#pao","name":"Pao Olea","url":"https://www.paoolea.com","sameAs":["https://www.patreon.com/pao_olea","https://github.com/paoolea"]},{"@type":"TechArticle","headline":"PO Lens FX · documentación: cómo funciona y cada parámetro","description":"PO Lens FX para TouchDesigner: cómo funciona, cómo se usa y cada parámetro. Cuatro efectos de lente en fila, cada uno en su página y con su interruptor…","inLanguage":"es","url":"https://tools.paoolea.com/es/docs/lens-fx/","image":"https://tools.paoolea.com/img/og/lens-fx.jpg","author":{"@id":"https://tools.paoolea.com/#pao"},"dateModified":"2026-12-07","about":{"@type":"SoftwareApplication","name":"PO Lens FX","url":"https://tools.paoolea.com/es/tools/lens-fx/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://tools.paoolea.com/es/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://tools.paoolea.com/es/docs/"},{"@type":"ListItem","position":3,"name":"Lens FX","item":"https://tools.paoolea.com/es/docs/lens-fx/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/vt.js"></script>
+</head>
+<body class="es">
+<div class="veil" aria-hidden="true"><img class="vmark" src="/img/logo-mark.svg" alt="" width="96" height="81"></div>
+<noscript><style>.veil{display:none}</style></noscript>
+<div class="vt-load" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav solid"><div class="wrap">
+  <a class="logo" href="/es/"><img class="mark" src="/img/logo-mark.svg" alt="" width="60" height="51">PO Tools</a>
+  <div class="links">
+    <a href="/es/"><span class="es">Inicio</span></a>
+    <a href="/es/tools/"><span class="es">Herramientas</span></a>
+    <a href="/es/install/"><span class="es">Instalar</span></a>
+    <a href="/es/#patreon">Patreon</a>
+    <a href="/es/docs/">Docs</a>
+    <a href="https://github.com/paoolea/PO-TOOLS" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="right">
+    <div class="lang"><a href="/docs/lens-fx/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/docs/lens-fx/" hreflang="es" lang="es" data-lang="es">ES</a></div>
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="es">Descargar</span></a>
+  </div>
+</div></nav>
+
+<main class="docs"><div class="wrap" id="docs"><header class="dhead"><div class="mono dim">( <a href="/es/docs/">Docs</a> / Lens FX )</div><h1>Lens FX</h1></header><div class="dgrid"><nav class="dside" aria-label="Contenido"><div class="mono dim">Contenido</div><a href="/es/docs/">Primeros pasos</a><a href="/es/docs/particles/"><i>01</i>Particles</a><a href="/es/docs/dof/"><i>02</i>DOF</a><a href="/es/docs/lens-fx/" class="on"><i>03</i>Lens FX</a><a href="/es/docs/movie/"><i>04</i>Movie</a><a href="/es/docs/glass/"><i>05</i>Glass</a><a href="/es/docs/palette/"><i>06</i>Palette</a><a href="/es/docs/shots/"><i>07</i>Shots</a><a href="/es/docs/#issues">Problemas comunes</a><a href="/es/docs/changelog/">Novedades</a></nav><div class="dmain"><section class="dsec" id="lens-fx"><div class="dtop"><span class="dnum">03</span><div><h2>Lens FX <span class="tag free">Free</span></h2><div class="mono dim">PO_LensFX · v0.1.2 · <a href="/es/tools/lens-fx/">Página de la herramienta →</a></div></div></div><h4 class="dsub mono">Cómo funciona</h4><p class="dp">Cuatro efectos de lente en fila, cada uno en su página y con su interruptor: Bloom, Flares, Vignette y Grain. Bloom trabaja a ½, ¼ u ⅛ de resolución, con tinte y mezcla Add o Screen. Los destellos son de pantalla: las zonas brillantes de la imagen los generan solas, sin poner una luz a mano. Lo más brillante se aísla a un cuarto de resolución, se refleja alrededor del centro en fantasmas con color de recubrimiento de lente, dispersión RGB y un halo, y se estira en rayas anamórficas. Vignette y Grain son shaders de una pasada: el grano es procedural (sin Noise TOP), con una distribución tipo película y respuesta propia en sombras y luces.</p><div class="dflow"><span class="box">Input</span><span class="arr">→</span><span class="box">Bloom</span><span class="arr">→</span><span class="box">Flares</span><span class="arr">→</span><span class="box">Vignette</span><span class="arr">→</span><span class="box">Grain</span><span class="arr">→</span><span class="box">out</span></div><h4 class="dsub mono">Cómo se usa</h4><ol class="dsteps"><li>Pon PO_LensFX justo después de DOF.</li><li>Enciende cada efecto en su pestaña (Bloom, Flares, Vignette, Grain).</li><li>Usa un render 16-bit float: los destellos y el bloom parten del brillo, y las luces HDR dan el mejor resultado.</li></ol><h4 class="dsub mono">Parámetros</h4><div class="dpage"><span class="chip">Bloom</span><div class="dtable"><div class="dr"><b>Bloom on · Intensity</b><span>Enciende el bloom y define qué tan fuerte es.</span></div><div class="dr"><b>Threshold</b><span>Desde qué brillo la imagen brilla.</span></div><div class="dr"><b>Radius · Softness (fill)</b><span>Qué tan lejos se expande el brillo y cuánto rellena entre las luces.</span></div><div class="dr"><b>Tint</b><span>Color del brillo.</span></div><div class="dr"><b>Blend</b><span>Add (más fuerte) o Screen (más suave, nunca quema).</span></div><div class="dr"><b>Quality</b><span>½, ¼ u ⅛ de resolución: menor = más liviano y más amplio.</span></div></div></div><div class="dpage"><span class="chip">Flares</span><div class="dtable"><div class="dr"><b>Flares on · Style</b><span>Subtle, Anamorphic, Vintage, Sci-fi, Dream o Custom.</span></div><div class="dr"><b>Intensity</b><span>Fuerza general de los destellos.</span></div><div class="dr"><b>Threshold (from brightness)</b><span>Solo lo más brillante que esto crea destellos. Con renders HDR parte cerca de 1.</span></div><div class="dr"><b>Softness</b><span>Suavidad de ese umbral.</span></div><div class="dr"><b>Ghosts · Ghosts: intensity · Ghosts: spacing · Ghosts: lens color</b><span>Cuántos reflejos, qué tan fuertes, qué tan separados y el color del recubrimiento del lente (ámbar, verde azulado, violeta).</span></div><div class="dr"><b>RGB dispersion</b><span>Separa los colores de los fantasmas.</span></div><div class="dr"><b>Halo · Halo: size</b><span>Un anillo de luz alrededor del centro, y su tamaño.</span></div><div class="dr"><b>Anamorphic streaks · Streaks: length · Streaks: color</b><span>Líneas horizontales de luz, su largo y su color.</span></div></div></div><div class="dpage"><span class="chip">Vignette</span><div class="dtable"><div class="dr"><b>Vignette on · Amount · Size · Softness</b><span>Oscurece las esquinas: cuánto, qué tan grande es la zona clara y qué tan suave el borde.</span></div><div class="dr"><b>Roundness</b><span>0 = sigue el formato, 1 = un círculo.</span></div><div class="dr"><b>Center · Color</b><span>Dónde se centra y su color.</span></div></div></div><div class="dpage"><span class="chip">Grain</span><div class="dtable"><div class="dr"><b>Grain on · Amount · Size (px) · Softness</b><span>Grano de película: cuánto, el tamaño del grano y qué tan suave es.</span></div><div class="dr"><b>Color (0 = mono)</b><span>Grano monocromo o de color.</span></div><div class="dr"><b>Shadows · Highlights</b><span>Cuánto grano se ve en lo oscuro y en lo claro.</span></div><div class="dr"><b>Animate · Speed · Seed</b><span>Grano en movimiento, su velocidad, y otro patrón al azar.</span></div></div></div><h4 class="dsub mono">Estilos</h4><div class="dtable"><div class="dr"><b>Subtle</b><span>Destellos suaves, apenas visibles.</span></div><div class="dr"><b>Anamorphic</b><span>Rayas horizontales largas y azules, lente de cine.</span></div><div class="dr"><b>Vintage</b><span>Fantasmas cálidos, lente antiguo.</span></div><div class="dr"><b>Sci-fi</b><span>Fuertes, fríos y nítidos.</span></div><div class="dr"><b>Dream</b><span>Brillo rosado suave y halos.</span></div></div><div class="dcols"><div><h4 class="dsub mono">Consejos</h4><ul class="dlist"><li>Si los fantasmas se ven sucios en un sujeto grande y brillante, baja Ghosts: intensity o sube Threshold.</li><li>Calidad ⅛ en el bloom es muy liviana y se ve bien en brillos amplios.</li></ul></div><div><h4 class="dsub mono">Si algo se ve mal</h4><ul class="dlist warn"><li>No aparecen destellos: baja Threshold, o usa un render 16-bit float.</li><li>Demasiados destellos por todas partes: sube Threshold o baja Intensity.</li></ul></div></div><a class="tp-doc dreport" href="https://github.com/paoolea/PO-TOOLS/issues/new?template=bug_report.yml&title=%5BLens%20FX%5D%20" target="_blank" rel="noopener"><span class="mono">GitHub</span><span>¿Algo no funciona? Reporta un problema ↗</span></a></section><div class="dprevnext"><a href="/es/docs/dof/"><span class="mono dim">← Anterior</span><b>DOF</b></a><a href="/es/docs/movie/"><span class="mono dim">Siguiente →</span><b>Movie</b></a></div></div></div></div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/es/tools/"><span class="es">Herramientas</span></a><a href="/es/install/"><span class="es">Instalar</span></a><a href="/es/docs/">Docs</a><a href="/es/docs/changelog/"><span class="es">Novedades</span></a><a href="/es/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="es">Apoyo</span></span><a href="https://www.patreon.com/pao_olea" target="_blank" rel="noopener">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW" target="_blank" rel="noopener">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com" target="_blank" rel="noopener">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md" target="_blank" rel="noopener"><span class="es">Licencia</span></a><a href="https://github.com/paoolea/PO-TOOLS/issues/new/choose" target="_blank" rel="noopener"><span class="es">Reportar un problema</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><b>PO</b> TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/docs.js"></script>
+</body>
+</html>

@@ -113,10 +113,17 @@ Si tienes un pack de Patreon (`.zip`), también puedes usar **Install from file*
 
 How each tool works inside, how to connect it and what every parameter does: **[tools.paoolea.com/docs](https://tools.paoolea.com/docs/)** · [en español](https://tools.paoolea.com/es/docs/)
 
+One page per tool, plus **[What's new](https://tools.paoolea.com/docs/changelog/)** · [Novedades](https://tools.paoolea.com/es/docs/changelog/)
+
+## Report a problem · Reportar un problema
+
+Something not working? **[Open an issue](https://github.com/paoolea/PO-TOOLS/issues/new/choose)** with the tool, its version, your TouchDesigner version and a screenshot.
+¿Algo no funciona? **[Abre un issue](https://github.com/paoolea/PO-TOOLS/issues/new/choose)** con la herramienta, su versión, tu versión de TouchDesigner y una captura.
+
 ## Requirements · Requisitos
 
 - TouchDesigner **2025.33230** or newer · o más nueva
-- Tested on Windows · Probado en Windows
+- Windows and macOS (installer 0.1.7 or newer) · Windows y macOS (instalador 0.1.7 o más nuevo)
 
 ## Repository · Repositorio
 

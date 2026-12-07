@@ -1,0 +1,53 @@
+name: Report a problem · Reportar un problema
+description: Something in a PO Tool doesn't work or looks wrong · Algo de una PO Tool no funciona o se ve mal
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check the docs first: https://tools.paoolea.com/docs/
+        ¡Gracias por avisar! Revisa antes la documentación: https://tools.paoolea.com/es/docs/
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool · Herramienta
+      options: [PO Tools (PO Bar / Hub / installer), Particles, DOF, Lens FX, Movie, Glass, Palette, Shots]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool version · Versión de la herramienta
+      placeholder: "e.g. 0.3.1 (shown in the installer and in About)"
+  - type: input
+    id: td
+    attributes:
+      label: TouchDesigner version · Versión de TouchDesigner
+      placeholder: "e.g. 2025.33230"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: System · Sistema
+      options: [Windows, macOS]
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU · Tarjeta gráfica
+      placeholder: "e.g. RTX 4070 / Apple M2"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens? · ¿Qué pasa?
+      description: What you did, what you expected and what you see. Screenshots help a lot. · Qué hiciste, qué esperabas y qué ves. Las capturas ayudan mucho.
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: Errors (optional) · Errores (opcional)
+      description: Text from the Textport or the red error flag on the operator. · Texto del Textport o del aviso rojo del operador.
+      render: text

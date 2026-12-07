@@ -44,6 +44,7 @@ let manifest = null;
 try { manifest = json(path.join(ROOT, 'manifest.json')); } catch (e) { console.warn('sin manifest.json: las versiones quedan vacías'); }
 const DATA = PO.R.prep(json(path.join(SITE, 'data/tools.json')), manifest);
 const DOCS = json(path.join(SITE, 'data/docs.json'));
+const CHANGES = json(path.join(SITE, 'data/changelog.json'));
 const BYSLUG = Object.fromEntries(DATA.tools.map((t) => [t.slug, t]));
 const T = { index: read(path.join(TPL, 'index.html')), tool: read(path.join(TPL, 'tool.html')), docs: read(path.join(TPL, 'docs.html')),
   tools: read(path.join(TPL, 'tools.html')), install: read(path.join(TPL, 'install.html')) };
@@ -64,6 +65,10 @@ const TXT = {
     docsTitle: 'Docs · PO Tools for TouchDesigner: setup and every parameter',
     docsDesc: 'Technical documentation of PO Tools for TouchDesigner: how each tool works inside, how to connect it, every parameter, styles, tips and troubleshooting.',
     docsHead: 'PO Tools documentation',
+    docsToolTitle: (n) => `${n} docs · how it works and every parameter`,
+    docsToolDesc: (n) => `${n} for TouchDesigner: how it works, setup and every parameter.`,
+    news: 'What\u2019s new', newsTitle: 'What\u2019s new · PO Tools for TouchDesigner',
+    newsDesc: 'New versions of PO Tools for TouchDesigner: what changed in each tool and in the installer.',
     nfTitle: 'Page not found · PO Tools',
     req: 'TouchDesigner 2025.33230 or newer',
     locale: 'en_US'
@@ -82,6 +87,10 @@ const TXT = {
     docsTitle: 'Documentación · PO Tools para TouchDesigner: uso y parámetros',
     docsDesc: 'Documentación técnica de PO Tools para TouchDesigner: cómo funciona cada herramienta por dentro, cómo conectarla, cada parámetro, estilos, consejos y problemas comunes.',
     docsHead: 'Documentación de PO Tools',
+    docsToolTitle: (n) => `${n} · documentación: cómo funciona y cada parámetro`,
+    docsToolDesc: (n) => `${n} para TouchDesigner: cómo funciona, cómo se usa y cada parámetro.`,
+    news: 'Novedades', newsTitle: 'Novedades · PO Tools para TouchDesigner',
+    newsDesc: 'Versiones nuevas de PO Tools para TouchDesigner: qué cambió en cada herramienta y en el instalador.',
     nfTitle: 'Página no encontrada · PO Tools',
     req: 'TouchDesigner 2025.33230 o más nuevo',
     locale: 'es_LA'
@@ -234,7 +243,7 @@ for (const lang of LANGS) {
     const img = t.before ? t.gallery[0][0] : t.gallery[0][0];
     const app = {
       '@type': 'SoftwareApplication', '@id': url(lang, p) + '#app', name: pname(t), url: url(lang, p), description: desc, inLanguage: lang,
-      applicationCategory: 'MultimediaApplication', applicationSubCategory: 'TouchDesigner component', operatingSystem: 'Windows',
+      applicationCategory: 'MultimediaApplication', applicationSubCategory: 'TouchDesigner component', operatingSystem: 'Windows, macOS',
       softwareRequirements: X.req, image: [BASE + OG(t.slug), BASE + PO.img(img)], author: { '@id': PAO['@id'] }, isPartOf: { '@id': BASE + '/#website' },
       isAccessibleForFree: t.tier === 'free', featureList: (t['caps_' + lang] || t.caps_en).join(' · ')
     };
@@ -246,7 +255,7 @@ for (const lang of LANGS) {
     }, { '<!--@MAIN-->': PO.R.tool(DATA, i) }));
   });
 
-  // documentación
+  // documentación: inicio, una página por herramienta y novedades
   if (lang === 'en') pages.push('/docs/');
   write(dir + 'docs/index.html', page(T.docs, {
     lang, p: '/docs/', title: X.docsTitle, desc: X.docsDesc, img: OG('home'), imgAlt: X.homeAlt, type: 'article',
@@ -254,6 +263,22 @@ for (const lang of LANGS) {
       { '@type': 'TechArticle', headline: X.docsHead, description: X.docsDesc, inLanguage: lang, url: url(lang, '/docs/'), image: BASE + OG('home'), author: { '@id': PAO['@id'] }, dateModified: TODAY, about: DOCS.tools.map((x) => ({ '@type': 'SoftwareApplication', name: pname(x), url: url(lang, `/tools/${x.id}/`) })) },
       crumbs(lang, [[X.home, '/'], ['Docs', '/docs/']])]
   }, { '<!--@MAIN-->': PO.R.docs(DOCS, BYSLUG) }));
+  DOCS.tools.forEach((x) => {
+    const p = `/docs/${x.id}/`;
+    if (lang === 'en') pages.push(p);
+    const desc = clip(`${X.docsToolDesc(pname(x))} ${(x.how[lang] || x.how.en)}`);
+    write(dir + `docs/${x.id}/index.html`, page(T.docs, {
+      lang, p, title: X.docsToolTitle(pname(x)), desc, img: OG(x.id), imgAlt: pname(x), type: 'article',
+      ld: [PAO,
+        { '@type': 'TechArticle', headline: X.docsToolTitle(pname(x)), description: desc, inLanguage: lang, url: url(lang, p), image: BASE + OG(x.id), author: { '@id': PAO['@id'] }, dateModified: TODAY, about: { '@type': 'SoftwareApplication', name: pname(x), url: url(lang, `/tools/${x.id}/`) } },
+        crumbs(lang, [[X.home, '/'], ['Docs', '/docs/'], [x.name, p]])]
+    }, { '<!--@MAIN-->': PO.R.docTool(DOCS, BYSLUG, x.id) }));
+  });
+  if (lang === 'en') pages.push('/docs/changelog/');
+  write(dir + 'docs/changelog/index.html', page(T.docs, {
+    lang, p: '/docs/changelog/', title: X.newsTitle, desc: X.newsDesc, img: OG('home'), imgAlt: X.homeAlt, type: 'article',
+    ld: [PAO, crumbs(lang, [[X.home, '/'], ['Docs', '/docs/'], [X.news, '/docs/changelog/']])]
+  }, { '<!--@MAIN-->': PO.R.changelog(CHANGES, DOCS) }));
 }
 
 // 404 (Cloudflare Pages la usa para cualquier dirección que no existe, con estado 404)

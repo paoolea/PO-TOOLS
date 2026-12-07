@@ -1261,6 +1261,26 @@
               "es": "Cualquier operador y sus parámetros se pueden agregar a los planos. * = todos los parámetros; también sirven patrones, por ejemplo basecolor* roughness. Arrastra un operador sobre el panel para agregarlo."
             }
           ]
+        },
+        {
+          "page": "Advanced",
+          "pars": [
+            {
+              "name": "Camera (with presets)",
+              "en": "The camera Shots moves. Its presets are the shots.",
+              "es": "La cámara que mueve Shots. Sus presets son los planos."
+            },
+            {
+              "name": "PO_DOF · PO_LensFX · PO_Particles_POP",
+              "en": "The effects whose values are saved with each shot.",
+              "es": "Los efectos cuyos valores se guardan con cada plano."
+            },
+            {
+              "name": "Delete this shot (effects only)",
+              "en": "Deletes the effect values saved in this shot (not the camera).",
+              "es": "Borra los valores de efectos guardados en este plano (no la cámara)."
+            }
+          ]
         }
       ],
       "panel": [

@@ -1,30 +1,22 @@
-// PO Tools web · documentación técnica (/docs), armada desde data/docs.json
+// PO Tools web · documentación: /docs/ (inicio), /docs/<herramienta>/ y /docs/changelog/ (novedades)
 (function () {
+  // links viejos /docs/#dof → /docs/dof/
+  var m = location.pathname.match(/^(\/es)?\/docs\/?$/), h = location.hash.slice(1);
+  if (m && h && h !== 'basics' && h !== 'issues' && h !== 'tools') { location.replace((m[1] || '') + '/docs/' + h + '/'); return; }
   PO.init();
-  var D, TOOLS = {};
+  var sub = (location.pathname.match(/\/docs\/([a-z0-9-]+)\/?$/) || [])[1] || '';
+  var D, C, TOOLS = {};
   function render() {
-    document.getElementById('docs').innerHTML = PO.R.docs(D, TOOLS);
-    spy();
+    var box = document.getElementById('docs');
+    if (sub === 'changelog') box.innerHTML = PO.R.changelog(C, D);
+    else if (sub) box.innerHTML = PO.R.docTool(D, TOOLS, sub);
+    else box.innerHTML = PO.R.docs(D, TOOLS);
+    PO.reveals(box);
   }
-
-  // resalta en el índice la sección que se está leyendo
-  var io;
-  function spy() {
-    if (io) io.disconnect();
-    var links = {}; document.querySelectorAll('.dside a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-    io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        Object.keys(links).forEach(function (k) { links[k].classList.toggle('on', k === e.target.id); });
-        var a = links[e.target.id]; if (a && a.scrollIntoView && window.innerWidth < 900) a.parentNode.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
-      });
-    }, { rootMargin: '-30% 0px -60% 0px' });
-    document.querySelectorAll('.dsec').forEach(function (s) { io.observe(s); });
-  }
-
-  Promise.all([fetch('/data/docs.json').then(function (r) { return r.json(); }), PO.loadData(), PO.fonts()]).then(function (r) {
-    D = r[0];
-    r[1].tools.forEach(function (x) { TOOLS[x.slug] = x; });
+  var get = function (u) { return fetch(u).then(function (r) { return r.json(); }); };
+  Promise.all([get('/data/docs.json'), sub === 'changelog' ? get('/data/changelog.json') : null, PO.loadData(), PO.fonts()]).then(function (r) {
+    D = r[0]; C = r[1];
+    r[2].tools.forEach(function (x) { TOOLS[x.slug] = x; });
     render();
     if (window.ScrollTrigger) ScrollTrigger.refresh();
     PO.goHash();

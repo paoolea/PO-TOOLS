@@ -1,0 +1,144 @@
+{
+  "current": [
+    {
+      "slug": "po-tools",
+      "name": "PO Tools (PO Bar + Hub + installer)",
+      "version": "0.1.7",
+      "stage": "beta"
+    },
+    {
+      "slug": "particles",
+      "name": "Particles",
+      "version": "0.1.2",
+      "stage": "beta"
+    },
+    {
+      "slug": "dof",
+      "name": "DOF",
+      "version": "0.3.2",
+      "stage": "beta"
+    },
+    {
+      "slug": "lens-fx",
+      "name": "Lens FX",
+      "version": "0.1.2",
+      "stage": "beta"
+    },
+    {
+      "slug": "movie",
+      "name": "Movie",
+      "version": "0.2.2",
+      "stage": "beta"
+    },
+    {
+      "slug": "glass",
+      "name": "Glass",
+      "version": "0.3.1",
+      "stage": "alpha"
+    },
+    {
+      "slug": "palette",
+      "name": "Palette",
+      "version": "0.1.2",
+      "stage": "beta"
+    },
+    {
+      "slug": "shots",
+      "name": "Shots",
+      "version": "0.1.3",
+      "stage": "beta"
+    }
+  ],
+  "releases": [
+    {
+      "title": "Glass 0.3.1 · macOS",
+      "date": "2026-12-07",
+      "items": [
+        {
+          "name": "Glass",
+          "version": "0.3.1",
+          "changes": [
+            {
+              "en": "New modes: Diamond, Blocks, Rings and Tube (9 modes in total).",
+              "es": "Modos nuevos: Diamante, Bloques, Anillos y Tubo (9 modos en total)."
+            },
+            {
+              "en": "Prism made again: each face shows the image shifted, with soft rainbow edges. Shapes: radial, linear or grid.",
+              "es": "Prisma rehecho: cada cara muestra la imagen corrida, con bordes suaves de arcoíris. Formas: radial, lineal o grilla."
+            },
+            {
+              "en": "Cut: keep part of the image clean and the rest behind glass (position, angle, softness).",
+              "es": "Corte: deja una parte de la imagen limpia y el resto detrás del vidrio (posición, ángulo, suavidad)."
+            },
+            {
+              "en": "Frost and Highlights.",
+              "es": "Esmerilado y Brillos."
+            },
+            {
+              "en": "Click the preview to place the glass.",
+              "es": "Haz clic en la vista previa para ubicar el vidrio."
+            },
+            {
+              "en": "Controls that don’t affect the current mode are dimmed.",
+              "es": "Los controles que no afectan al modo actual se ven atenuados."
+            },
+            {
+              "en": "Image edges are mirrored (no black borders). Tunnel mode and the styles were removed.",
+              "es": "Los bordes de la imagen se reflejan (sin negro). Se quitaron el modo Túnel y los estilos."
+            }
+          ]
+        },
+        {
+          "name": "PO Tools",
+          "version": "0.1.7",
+          "changes": [
+            {
+              "en": "Works on macOS: the installer now trusts the system certificates (fixes “certificate verify failed”). Download PO_Tools.tox again once.",
+              "es": "Funciona en macOS: el instalador ahora confía en los certificados del sistema (arregla “certificate verify failed”). Baja PO_Tools.tox de nuevo una vez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PO Tools 0.1.6",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "PO Tools",
+          "version": "0.1.6",
+          "changes": [
+            {
+              "en": "The installer shows the tools that are coming soon (PO Export).",
+              "es": "El instalador muestra las herramientas que vienen pronto (PO Export)."
+            },
+            {
+              "en": "Beta / alpha label next to each version.",
+              "es": "Etiqueta beta / alpha junto a cada versión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PO Tools 0.1.5",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "PO Tools",
+          "version": "0.1.5",
+          "changes": [
+            {
+              "en": "The tool list in the installer scrolls.",
+              "es": "La lista del instalador tiene scroll."
+            },
+            {
+              "en": "Reload icon fixed and a status column.",
+              "es": "Ícono de recarga arreglado y columna de estado."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

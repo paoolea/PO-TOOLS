@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO Movie docs · how it works and every parameter</title>
+<meta name="description" content="PO Movie for TouchDesigner: how it works, setup and every parameter. A film look in one node. A color grade (exposure, contrast, saturation, temperature and…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pao Olea">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.paoolea.com/docs/movie/">
+<link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/movie/">
+<link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/movie/">
+<link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/movie/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PO Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:url" content="https://tools.paoolea.com/docs/movie/">
+<meta property="og:title" content="PO Movie docs · how it works and every parameter">
+<meta property="og:description" content="PO Movie for TouchDesigner: how it works, setup and every parameter. A film look in one node. A color grade (exposure, contrast, saturation, temperature and…">
+<meta property="og:image" content="https://tools.paoolea.com/img/og/movie.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PO Movie">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PO Movie docs · how it works and every parameter">
+<meta name="twitter:description" content="PO Movie for TouchDesigner: how it works, setup and every parameter. A film look in one node. A color grade (exposure, contrast, saturation, temperature and…">
+<meta name="twitter:image" content="https://tools.paoolea.com/img/og/movie.jpg">
+<script>try{var l=localStorage.getItem('po-lang'),x=document.referrer.indexOf(location.origin)!==0;if(!l&&/^es\b/i.test(navigator.language||''))l='es';if(l==='es'&&x)location.replace('/es/docs/movie/'+location.hash)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tools.paoolea.com/#pao","name":"Pao Olea","url":"https://www.paoolea.com","sameAs":["https://www.patreon.com/pao_olea","https://github.com/paoolea"]},{"@type":"TechArticle","headline":"PO Movie docs · how it works and every parameter","description":"PO Movie for TouchDesigner: how it works, setup and every parameter. A film look in one node. A color grade (exposure, contrast, saturation, temperature and…","inLanguage":"en","url":"https://tools.paoolea.com/docs/movie/","image":"https://tools.paoolea.com/img/og/movie.jpg","author":{"@id":"https://tools.paoolea.com/#pao"},"dateModified":"2026-12-07","about":{"@type":"SoftwareApplication","name":"PO Movie","url":"https://tools.paoolea.com/tools/movie/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.paoolea.com/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://tools.paoolea.com/docs/"},{"@type":"ListItem","position":3,"name":"Movie","item":"https://tools.paoolea.com/docs/movie/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/vt.js"></script>
+</head>
+<body>
+<div class="veil" aria-hidden="true"><img class="vmark" src="/img/logo-mark.svg" alt="" width="96" height="81"></div>
+<noscript><style>.veil{display:none}</style></noscript>
+<div class="vt-load" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<nav class="nav solid"><div class="wrap">
+  <a class="logo" href="/"><img class="mark" src="/img/logo-mark.svg" alt="" width="60" height="51">PO Tools</a>
+  <div class="links">
+    <a href="/"><span class="en">Home</span></a>
+    <a href="/tools/"><span class="en">Tools</span></a>
+    <a href="/install/"><span class="en">Install</span></a>
+    <a href="/#patreon">Patreon</a>
+    <a href="/docs/">Docs</a>
+    <a href="https://github.com/paoolea/PO-TOOLS" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="right">
+    <div class="lang"><a href="/docs/movie/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/docs/movie/" hreflang="es" lang="es" data-lang="es">ES</a></div>
+    <a class="btn solid sm" href="https://github.com/paoolea/PO-TOOLS/raw/main/PO_Tools.tox"><span class="en">Download</span></a>
+  </div>
+</div></nav>
+
+<main class="docs"><div class="wrap" id="docs"><header class="dhead"><div class="mono dim">( <a href="/docs/">Docs</a> / Movie )</div><h1>Movie</h1></header><div class="dgrid"><nav class="dside" aria-label="Contents"><div class="mono dim">Contents</div><a href="/docs/">Getting started</a><a href="/docs/particles/"><i>01</i>Particles</a><a href="/docs/dof/"><i>02</i>DOF</a><a href="/docs/lens-fx/"><i>03</i>Lens FX</a><a href="/docs/movie/" class="on"><i>04</i>Movie</a><a href="/docs/glass/"><i>05</i>Glass</a><a href="/docs/palette/"><i>06</i>Palette</a><a href="/docs/shots/"><i>07</i>Shots</a><a href="/docs/#issues">Troubleshooting</a><a href="/docs/changelog/">What’s new</a></nav><div class="dmain"><section class="dsec" id="movie"><div class="dtop"><span class="dnum">04</span><div><h2>Movie <span class="tag patreon">Patreon</span></h2><div class="mono dim">PO_Movie · v0.2.2 · <a href="/tools/movie/">Tool page →</a></div></div></div><h4 class="dsub mono">How it works</h4><p class="dp">A film look in one node. A color grade (exposure, contrast, saturation, temperature and fade) sets the look. For halation, the strongest highlights are extracted at quarter resolution, blurred and added back with a warm tint, like light bouncing inside film. The lens part adds distortion and chromatic aberration, gate weave moves the frame slightly like film in a projector, and Frame adds cinema bars.</p><div class="dflow"><span class="box">Input</span><span class="arr">→</span><span class="box">Grade</span><span class="arr">→</span><span class="box">Halation ¼ res</span><span class="arr">→</span><span class="box">Lens</span><span class="arr">→</span><span class="box">Gate weave</span><span class="arr">→</span><span class="box">Frame</span><span class="arr">→</span><span class="box">Mix</span></div><h4 class="dsub mono">Setup</h4><ol class="dsteps"><li>Put PO_Movie after Lens FX and before Glass.</li><li>Pick a Look, then fine-tune exposure, color and halation.</li><li>Choose a Frame (1.85, 2.00 or 2.39) if you want cinema bars.</li></ol><h4 class="dsub mono">Parameters</h4><div class="dpage"><span class="chip">Movie</span><div class="dtable"><div class="dr"><b>Active · Mix</b><span>On / off, and how much of the look is mixed over the original.</span></div><div class="dr"><b>Look</b><span>Neutral, Warm, Cold, Bleach, Faded, Noir or Custom.</span></div><div class="dr"><b>Exposure · Contrast · Saturation</b><span>The base of the grade.</span></div><div class="dr"><b>Temperature</b><span>Warmer (orange) or colder (blue).</span></div><div class="dr"><b>Fade</b><span>Lifts the blacks, like faded film.</span></div><div class="dr"><b>Halation · Threshold · Radius · Warmth</b><span>Amount of the glow around strong lights, from what brightness it starts, how wide it is and how warm.</span></div><div class="dr"><b>Distortion</b><span>Barrel (bulges) or pincushion lens distortion.</span></div><div class="dr"><b>Chromatic</b><span>Chromatic aberration: color fringes toward the edges.</span></div><div class="dr"><b>Gate weave · Weave speed</b><span>Small movement of the frame, like film in a projector, and its speed.</span></div><div class="dr"><b>Frame</b><span>Off, 1.85, 2.00 or 2.39 cinema bars.</span></div><div class="dr"><b>Reset values</b><span>Back to the defaults.</span></div></div></div><h4 class="dsub mono">Styles</h4><div class="dtable"><div class="dr"><b>Neutral</b><span>Clean base to start from.</span></div><div class="dr"><b>Warm</b><span>Warm, golden tones.</span></div><div class="dr"><b>Cold</b><span>Blue, colder look.</span></div><div class="dr"><b>Bleach</b><span>Bleach bypass: low saturation, high contrast.</span></div><div class="dr"><b>Faded</b><span>Lifted blacks, washed colors.</span></div><div class="dr"><b>Noir</b><span>Black and white.</span></div></div><div class="dcols"><div><h4 class="dsub mono">Tips</h4><ul class="dlist"><li>Halation shines with a 16-bit float render and bright lights.</li><li>Keep Gate weave low: it should be felt more than seen.</li></ul></div><div><h4 class="dsub mono">If something looks wrong</h4><ul class="dlist warn"><li>Halation is invisible: lower Threshold, or use a 16-bit float render so lights go above 1.</li></ul></div></div><a class="tp-doc dreport" href="https://github.com/paoolea/PO-TOOLS/issues/new?template=bug_report.yml&title=%5BMovie%5D%20" target="_blank" rel="noopener"><span class="mono">GitHub</span><span>Something not working? Report a problem ↗</span></a></section><div class="dprevnext"><a href="/docs/lens-fx/"><span class="mono dim">← Previous</span><b>Lens FX</b></a><a href="/docs/glass/"><span class="mono dim">Next →</span><b>Glass</b></a></div></div></div></div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c"><span class="mono dim">PO Tools</span><a href="/tools/"><span class="en">Tools</span></a><a href="/install/"><span class="en">Install</span></a><a href="/docs/">Docs</a><a href="/docs/changelog/"><span class="en">What’s new</span></a><a href="/#faq">FAQ</a></div>
+      <div class="c"><span class="mono dim"><span class="en">Support</span></span><a href="https://www.patreon.com/pao_olea" target="_blank" rel="noopener">Patreon</a><a href="https://www.paypal.com/donate/?hosted_button_id=APTZBVKVYWCEW" target="_blank" rel="noopener">PayPal</a></div>
+      <div class="c"><span class="mono dim">Pao Olea</span><a href="https://www.paoolea.com" target="_blank" rel="noopener">paoolea.com</a><a href="https://github.com/paoolea/PO-TOOLS" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="c"><span class="mono dim">Legal</span><a href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md" target="_blank" rel="noopener"><span class="en">License</span></a><a href="https://github.com/paoolea/PO-TOOLS/issues/new/choose" target="_blank" rel="noopener"><span class="en">Report a problem</span></a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><b>PO</b> TOOLS</div>
+    <div class="foot-b mono dim"><span>© <span id="year">2026</span> Pao Olea</span><span>Santiago, Chile · TouchDesigner</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/render.js"></script>
+<script src="/js/docs.js"></script>
+</body>
+</html>

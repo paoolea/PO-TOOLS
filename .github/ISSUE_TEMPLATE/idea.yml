@@ -1,0 +1,11 @@
+name: Idea or request · Idea o pedido
+description: A feature or a new tool you would like · Algo nuevo que te gustaría
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea · Tu idea
+      description: What would you like and how would you use it? · ¿Qué te gustaría y cómo lo usarías?
+    validations:
+      required: true

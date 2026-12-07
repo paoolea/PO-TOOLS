@@ -83,13 +83,13 @@
             acc(L('What it does', 'Qué hace'), '<ul>' + caps + '</ul>', true) +
             (chips ? acc(t.slug === 'shots' ? L('Transition curves', 'Curvas de transición') : (t.slug === 'palette' ? L('Color order', 'Orden de colores') : L('Styles', 'Estilos')), '<div class="chips">' + chips + '</div>') : '') +
             acc(L('Controls', 'Controles'), ctrls) +
-            acc(L('Requirements', 'Requisitos'), L('TouchDesigner 2025.33230 or newer · tested on Windows.', 'TouchDesigner 2025.33230 o más nuevo · probado en Windows.')) +
+            acc(L('Requirements', 'Requisitos'), L('TouchDesigner 2025.33230 or newer · Windows and macOS.', 'TouchDesigner 2025.33230 o más nuevo · Windows y macOS.')) +
             acc(L('License', 'Licencia'), L('Use it in personal and commercial work and sell what you make. Do not share or resell the tool.', 'Úsala en trabajos personales y comerciales y vende lo que hagas. No compartas ni revendas la herramienta.') + ' <a class="acc" href="https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md">' + L('Full license', 'Licencia completa') + '</a>') +
           '</div>' +
           '<div class="tp-cta">' + cta + '</div>' +
           '<p class="tp-note">' + note + '</p>' +
           (t.video && D.video ? '<a class="tp-doc tp-vid" href="https://youtu.be/' + D.video.id + '?t=' + t.video + '" target="_blank" rel="noopener"><span class="mono">' + L('Video', 'Video') + '</span><span>' + L('Watch it in the video', 'Mírala en el video') + ' · ' + Math.floor(t.video / 60) + ':' + ('0' + t.video % 60).slice(-2) + ' ↗</span></a>' : '') +
-          (t.slug === 'po-bar' ? '' : '<a class="tp-doc" href="' + PO.href('/docs/#' + t.slug) + '"><span class="mono">' + L('Docs', 'Documentación') + '</span><span>' + L('How it works, setup and every parameter', 'Cómo funciona, cómo se usa y cada parámetro') + ' →</span></a>') +
+          (t.slug === 'po-bar' ? '' : '<a class="tp-doc" href="' + PO.href('/docs/' + t.slug + '/') + '"><span class="mono">' + L('Docs', 'Documentación') + '</span><span>' + L('How it works, setup and every parameter', 'Cómo funciona, cómo se usa y cada parámetro') + ' →</span></a>') +
         '</div>' +
         '<div class="viewer">' + main + ((isUI ? 0 : 1) + t.gallery.length > 1 ? '<div class="strip">' + thumbs + '</div>' : '') +
           (isUI ? '' : '<div class="mono dim" style="margin-top:12px">' + L('Drag the line to compare · click a style below', 'Arrastra la línea para comparar · haz clic en un estilo') + '</div>') +
@@ -134,22 +134,74 @@
     return h + '</section>';
   }
 
+  // ---------- documentación: una página de inicio, una por herramienta y "Novedades" ----------
+  R.ISSUES = 'https://github.com/paoolea/PO-TOOLS/issues/new/choose';
+  R.issueUrl = function (name) {
+    return 'https://github.com/paoolea/PO-TOOLS/issues/new?template=bug_report.yml' + (name ? '&title=' + encodeURIComponent('[' + name + '] ') : '');
+  };
+  function report(name) {
+    return '<a class="tp-doc dreport" href="' + R.issueUrl(name) + '"><span class="mono">GitHub</span><span>' +
+      L('Something not working? Report a problem', '¿Algo no funciona? Reporta un problema') + ' ↗</span></a>';
+  }
+  // índice lateral: cur = 'home' | id de herramienta | 'changelog'
+  function dside(D, cur) {
+    var a = function (href, label, on) { return '<a href="' + PO.href(href) + '"' + (on ? ' class="on"' : '') + '>' + label + '</a>'; };
+    return '<nav class="dside" aria-label="' + L('Contents', 'Contenido') + '"><div class="mono dim">' + L('Contents', 'Contenido') + '</div>' +
+      a('/docs/', tx(D.basics.title), cur === 'home') +
+      D.tools.map(function (x, i) { return a('/docs/' + x.id + '/', '<i>' + ('0' + (i + 1)).slice(-2) + '</i>' + PO.esc(x.name), cur === x.id); }).join('') +
+      a('/docs/#issues', L('Troubleshooting', 'Problemas comunes'), false) +
+      a('/docs/changelog/', L('What’s new', 'Novedades'), cur === 'changelog') + '</nav>';
+  }
+  function dhead(kicker, title, text) {
+    return '<header class="dhead"><div class="mono dim">( ' + kicker + ' )</div><h1>' + title + '</h1>' + (text ? '<p>' + text + '</p>' : '') + '</header>';
+  }
+
   // D: docs.json · TOOLS: herramientas por slug (para la versión)
   R.docs = function (D, TOOLS) {
     var b = D.basics;
-    var side = '<nav class="dside" aria-label="' + L('Contents', 'Contenido') + '"><div class="mono dim">' + L('Contents', 'Contenido') + '</div>' +
-      '<a href="#basics">' + tx(b.title) + '</a>' +
-      D.tools.map(function (x, i) { return '<a href="#' + x.id + '"><i>' + ('0' + (i + 1)).slice(-2) + '</i>' + PO.esc(x.name) + '</a>'; }).join('') +
-      '<a href="#issues">' + L('Troubleshooting', 'Problemas comunes') + '</a></nav>';
     var basics = '<section class="dsec" id="basics"><div class="dtop"><span class="dnum">00</span><div><h2>' + tx(b.title) + '</h2><div class="mono dim">' + L('Read this once', 'Léelo una vez') + '</div></div></div>' +
       b.blocks.map(function (k) {
         return '<div class="dblock"><h3>' + tx(k.h) + '</h3>' + (k.p ? '<p class="dp">' + tx(k.p) + '</p>' : '') + (k.list ? list(k.list) : '') + (k.flow ? flow(k.flow) : '') + '</div>';
       }).join('') + '</section>';
+    var cards = '<section class="dsec" id="tools"><div class="dtop"><span class="dnum">01</span><div><h2>' + L('Tools', 'Herramientas') + '</h2><div class="mono dim">' + L('One page per tool', 'Una página por herramienta') + '</div></div></div>' +
+      '<div class="dcards">' + D.tools.map(function (x, i) {
+        var meta = TOOLS[x.id] || {};
+        return '<a class="dcard" href="' + PO.href('/docs/' + x.id + '/') + '"><span class="mono dim">' + ('0' + (i + 1)).slice(-2) + (meta.version ? ' · v' + PO.esc(meta.version) : '') + '</span>' +
+          '<b>' + PO.esc(x.name) + ' <span class="tag ' + x.tier + '">' + (x.tier === 'free' ? 'Free' : 'Patreon') + '</span></b>' +
+          '<span class="dim">' + PO.esc((x.how[PO.lang] || x.how.en).split('. ')[0] + '.') + '</span><span class="mono go">' + L('Open', 'Abrir') + ' →</span></a>';
+      }).join('') + '</div>' +
+      '<a class="tp-doc" href="' + PO.href('/docs/changelog/') + '"><span class="mono">' + L('What’s new', 'Novedades') + '</span><span>' + L('Every version and what changed', 'Cada versión y qué cambió') + ' →</span></a></section>';
     var issues = '<section class="dsec" id="issues"><div class="dtop"><span class="dnum">?</span><div><h2>' + L('Troubleshooting', 'Problemas comunes') + '</h2></div></div>' + list(D.issues, 'dlist warn') +
-      '<p class="dp dim" style="margin-top:20px">' + L('Each tool also has its own list above, under “If something looks wrong”.', 'Cada herramienta tiene además su propia lista arriba, en “Si algo se ve mal”.') + '</p></section>';
-    return '<header class="dhead"><div class="mono dim">( Docs )</div><h1>' + L('Documentation', 'Documentación') + '</h1>' +
-      '<p>' + L('How each tool works inside, how to connect it, and what every parameter does.', 'Cómo funciona cada herramienta por dentro, cómo conectarla y qué hace cada parámetro.') + '</p></header>' +
-      '<div class="dgrid">' + side + '<div class="dmain">' + basics + D.tools.map(function (x, i) { return toolSection(x, i, TOOLS); }).join('') + issues + '</div></div>';
+      '<p class="dp dim" style="margin-top:20px">' + L('Each tool also has its own list, under “If something looks wrong”.', 'Cada herramienta tiene además su propia lista, en “Si algo se ve mal”.') + '</p>' + report('') + '</section>';
+    return dhead('Docs', L('Documentation', 'Documentación'), L('How each tool works inside, how to connect it, and what every parameter does.', 'Cómo funciona cada herramienta por dentro, cómo conectarla y qué hace cada parámetro.')) +
+      '<div class="dgrid">' + dside(D, 'home') + '<div class="dmain">' + basics + cards + issues + '</div></div>';
+  };
+
+  // una herramienta
+  R.docTool = function (D, TOOLS, id) {
+    var i = Math.max(0, D.tools.findIndex(function (x) { return x.id === id; })), x = D.tools[i], n = D.tools.length;
+    var pv = D.tools[(i - 1 + n) % n], nx = D.tools[(i + 1) % n];
+    var nav = '<div class="dprevnext"><a href="' + PO.href('/docs/' + pv.id + '/') + '"><span class="mono dim">← ' + L('Previous', 'Anterior') + '</span><b>' + PO.esc(pv.name) + '</b></a>' +
+      '<a href="' + PO.href('/docs/' + nx.id + '/') + '"><span class="mono dim">' + L('Next', 'Siguiente') + ' →</span><b>' + PO.esc(nx.name) + '</b></a></div>';
+    return dhead('<a href="' + PO.href('/docs/') + '">Docs</a> / ' + PO.esc(x.name), PO.esc(x.name), '') +
+      '<div class="dgrid">' + dside(D, x.id) + '<div class="dmain">' + toolSection(x, i, TOOLS).replace('</section>', report(x.name) + '</section>') + nav + '</div></div>';
+  };
+
+  // novedades (data/changelog.json)
+  R.changelog = function (C, D) {
+    var vers = '<div class="dcards">' + C.current.map(function (c) {
+      return '<a class="dcard" href="' + PO.href(c.slug === 'po-tools' ? '/install/' : '/docs/' + c.slug + '/') + '"><span class="mono dim">' + PO.esc(c.stage || '') + '</span><b>' + PO.esc(c.name) + '</b><span class="mono go">v' + PO.esc(c.version) + '</span></a>';
+    }).join('') + '</div>';
+    var rel = C.releases.map(function (r) {
+      return '<section class="dsec dlog"><div class="dtop"><div><h2>' + PO.esc(r.title) + '</h2><div class="mono dim">' + PO.esc(r.date) + '</div></div></div>' +
+        r.items.map(function (it) {
+          return '<div class="dblock"><h3>' + PO.esc(it.name) + (it.version ? ' <span class="mono dim">v' + PO.esc(it.version) + '</span>' : '') + '</h3>' + list(it.changes) + '</div>';
+        }).join('') + '</section>';
+    }).join('');
+    return dhead('<a href="' + PO.href('/docs/') + '">Docs</a> / ' + L('What’s new', 'Novedades'), L('What’s new', 'Novedades'),
+        L('New versions of PO Tools. Update from the installer: reload, then Update all.', 'Versiones nuevas de PO Tools. Actualiza desde el instalador: recarga y luego Update all.')) +
+      '<div class="dgrid">' + dside(D, 'changelog') + '<div class="dmain"><section class="dsec"><div class="dtop"><div><h2>' + L('Current versions', 'Versiones actuales') + '</h2></div></div>' + vers + '</section>' + rel +
+      '<section class="dsec">' + report('') + '</section></div></div>';
   };
 
   // números y versiones (igual que PO.loadData)

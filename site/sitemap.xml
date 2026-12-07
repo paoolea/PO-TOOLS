@@ -85,6 +85,62 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/"/>
   </url>
   <url>
+    <loc>https://tools.paoolea.com/docs/particles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/particles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/particles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/particles/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/dof/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/dof/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/dof/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/dof/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/lens-fx/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/lens-fx/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/movie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/movie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/movie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/movie/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/glass/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/glass/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/palette/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/palette/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/palette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/palette/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/shots/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/shots/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/shots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/shots/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/docs/changelog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/changelog/"/>
+  </url>
+  <url>
     <loc>https://tools.paoolea.com/es/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/"/>
@@ -167,5 +223,61 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/particles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/particles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/particles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/particles/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/dof/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/dof/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/dof/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/dof/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/lens-fx/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/lens-fx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/lens-fx/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/movie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/movie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/movie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/movie/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/glass/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/glass/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/palette/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/palette/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/palette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/palette/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/shots/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/shots/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/shots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/shots/"/>
+  </url>
+  <url>
+    <loc>https://tools.paoolea.com/es/docs/changelog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.paoolea.com/docs/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tools.paoolea.com/es/docs/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.paoolea.com/docs/changelog/"/>
   </url>
 </urlset>
