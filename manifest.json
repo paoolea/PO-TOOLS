@@ -2,14 +2,14 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-06",
-  "release": "v0.1.5",
+  "release": "v0.1.6",
   "base": {
     "id": "PO_Tools",
     "name": "PO Tools",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "file": "PO_Tools.tox",
     "url": "PO_Tools.tox",
-    "sha256": "ed1055b22d28e0d65df7a1560d61c96dd95582679c1dcc6f3015fef1a21f0862",
+    "sha256": "d8f95514c8db5ec39a7faeb26b18f9c98b99c91ddf5142be75c16706f3b4af23",
     "description_en": "Base: PO Bar, Hub and installer",
     "description_es": "Base: PO Bar, Hub e instalador",
     "stage": "beta"
@@ -101,6 +101,15 @@
       "sha256": "b911789eb6b3ff8870d62e85f97ac2fcda476126cb461205d6072d66e38020f2",
       "td_build": "2025.33230",
       "stage": "beta"
+    }
+  ],
+  "soon": [
+    {
+      "id": "PO_Export",
+      "name": "Export",
+      "tier": "",
+      "description_en": "Export your creature to 3D: OBJ / FBX for Blender, Unity or 3D print",
+      "description_es": "Exporta tu criatura a 3D: OBJ / FBX para Blender, Unity o impresión 3D"
     }
   ]
 }
