@@ -9,13 +9,13 @@
     {
       "slug": "particles",
       "name": "Particles",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "stage": "beta"
     },
     {
       "slug": "dof",
       "name": "DOF",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "stage": "beta"
     },
     {
@@ -27,19 +27,19 @@
     {
       "slug": "movie",
       "name": "Movie",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "stage": "beta"
     },
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "stage": "alpha"
     },
     {
       "slug": "palette",
       "name": "Palette",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "stage": "beta"
     },
     {
@@ -50,6 +50,62 @@
     }
   ],
   "releases": [
+    {
+      "title": "Particles, DOF, Movie, Glass, Palette",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "Particles",
+          "version": "0.1.3",
+          "changes": [
+            {
+              "en": "The status and the help line (“Drag the bar = change…”) moved to the header, so they no longer cover the last controls. When the title is a warning, “by Pao Olea” hides instead of covering “Active”.",
+              "es": "El estado y la ayuda (“Drag the bar = change…”) pasaron al encabezado, así que ya no tapan los últimos controles. Cuando el título es un aviso, “by Pao Olea” se oculta en vez de tapar “Active”."
+            }
+          ]
+        },
+        {
+          "name": "DOF",
+          "version": "0.3.3",
+          "changes": [
+            {
+              "en": "The status and the help line (“Drag the bar = change…”) moved to the header, so they no longer cover the last controls. When the title is a warning, “by Pao Olea” hides instead of covering “Active”.",
+              "es": "El estado y la ayuda (“Drag the bar = change…”) pasaron al encabezado, así que ya no tapan los últimos controles. Cuando el título es un aviso, “by Pao Olea” se oculta en vez de tapar “Active”."
+            }
+          ]
+        },
+        {
+          "name": "Movie",
+          "version": "0.2.3",
+          "changes": [
+            {
+              "en": "The status and the help line (“Drag the bar = change…”) moved to the header, so they no longer cover the last controls. When the title is a warning, “by Pao Olea” hides instead of covering “Active”.",
+              "es": "El estado y la ayuda (“Drag the bar = change…”) pasaron al encabezado, así que ya no tapan los últimos controles. Cuando el título es un aviso, “by Pao Olea” se oculta en vez de tapar “Active”."
+            }
+          ]
+        },
+        {
+          "name": "Glass",
+          "version": "0.3.2",
+          "changes": [
+            {
+              "en": "The status and the help line (“Drag the bar = change…”) moved to the header, so they no longer cover the last controls. When the title is a warning, “by Pao Olea” hides instead of covering “Active”.",
+              "es": "El estado y la ayuda (“Drag the bar = change…”) pasaron al encabezado, así que ya no tapan los últimos controles. Cuando el título es un aviso, “by Pao Olea” se oculta en vez de tapar “Active”."
+            }
+          ]
+        },
+        {
+          "name": "Palette",
+          "version": "0.1.3",
+          "changes": [
+            {
+              "en": "The status and the help line (“Drag the bar = change…”) moved to the header, so they no longer cover the last controls. When the title is a warning, “by Pao Olea” hides instead of covering “Active”.",
+              "es": "El estado y la ayuda (“Drag the bar = change…”) pasaron al encabezado, así que ya no tapan los últimos controles. Cuando el título es un aviso, “by Pao Olea” se oculta en vez de tapar “Active”."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "PO Tools 0.1.10 · 0.1.11",
       "date": "2026-12-09",
