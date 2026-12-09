@@ -48,22 +48,34 @@
 
   // ---------- página Patreon: tabla Gratis / Patreon y lo que se desbloquea ----------
   R.compare = function (D) {
-    var Y = '<span class="cmp-y" aria-label="' + L('Included', 'Incluido') + '">✓</span>', N = '<span class="cmp-n" aria-label="' + L('Not included', 'No incluido') + '">—</span>';
-    var row = function (name, sub, free, pat, href) {
+    var li = function (on, name, sub, href, note) {
       var n = href ? '<a href="' + href + '">' + name + '</a>' : name;
-      return '<tr><th scope="row">' + n + (sub ? '<small>' + sub + '</small>' : '') + '</th><td>' + (free ? Y : N) + '</td><td>' + (pat ? Y : N) + '</td></tr>';
+      return '<li class="' + (on ? 'y' : 'n') + '"><i aria-hidden="true">' + (on ? '✓' : '—') + '</i><span>' + n +
+        (sub ? '<small>' + sub + '</small>' : '') + '</span>' + (note ? '<em>' + note + '</em>' : '') + '</li>';
     };
-    var tools = D.tools.filter(function (t) { return t.slug !== 'po-bar'; }).slice().sort(function (a, b) { return (a.tier === 'free' ? 0 : 1) - (b.tier === 'free' ? 0 : 1); });
-    var head = '<thead><tr><th scope="col"></th><th scope="col">' + L('Free', 'Gratis') + '<small>PO_Tools.tox</small></th><th scope="col" class="pat">Patreon<small>Adventurer+</small></th></tr></thead>';
-    var body = '<tr class="grp"><th colspan="3">' + L('Tools', 'Herramientas') + '</th></tr>' +
-      tools.map(function (t) { return row(PO.esc(t.name), PO.esc(PO.t(t, 'tag')), t.tier === 'free', true, PO.href('/tools/' + t.slug + '/')); }).join('') +
-      '<tr class="grp"><th colspan="3">' + L('Also', 'Además') + '</th></tr>' +
-      row(L('PO Bar, Hub and installer', 'PO Bar, Hub e instalador'), L('Add tools from the top bar and open their panels in one window.', 'Agrega herramientas desde la barra superior y abre sus paneles en una ventana.'), true, true, PO.href('/tools/po-bar/')) +
-      row(L('Updates from the installer', 'Actualizaciones desde el instalador'), L('Paid tools: while your membership is active.', 'Herramientas pagadas: mientras tu membresía esté activa.'), true, true) +
-      row(L('Use in paid work', 'Uso en trabajos pagados'), L('Installations, shows, music videos, client work.', 'Instalaciones, shows, videoclips, trabajos para clientes.'), true, true, 'https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md') +
-      row(L('Docs and video tutorial', 'Documentación y video tutorial'), '', true, true, PO.href('/docs/')) +
-      row(L('New paid tools as they come out', 'Nuevas herramientas pagadas cuando salgan'), '', false, true);
-    return '<table class="cmp">' + head + '<tbody>' + body + '</tbody></table>';
+    var tools = D.tools.filter(function (t) { return t.slug !== 'po-bar'; });
+    var free = tools.filter(function (t) { return t.tier === 'free'; }), paid = tools.filter(function (t) { return t.tier !== 'free'; });
+    var tl = function (t, on, note) { return li(on, PO.esc(t.name), PO.esc(PO.t(t, 'tag')), PO.href('/tools/' + t.slug + '/'), note); };
+    var lic = 'https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md';
+    var boxF = '<div class="plan">' +
+      '<div class="plan-h"><span class="mono">' + L('Free', 'Gratis') + '</span><b>' + L('Free tools', 'Herramientas gratis') + '</b><small>' + L('Comes with PO_Tools.tox. No account needed.', 'Vienen con PO_Tools.tox. Sin cuenta.') + '</small></div>' +
+      '<ul>' + free.map(function (t) { return tl(t, true); }).join('') +
+        li(true, L('PO Bar, Hub and installer', 'PO Bar, Hub e instalador'), '', PO.href('/tools/po-bar/')) +
+        li(true, L('Updates from the installer', 'Actualizaciones desde el instalador')) +
+        li(true, L('Use in paid work', 'Uso en trabajos pagados'), '', lic) +
+        li(true, L('Docs and video tutorial', 'Documentación y video tutorial'), '', PO.href('/docs/')) +
+        paid.map(function (t) { return tl(t, false, 'Patreon'); }).join('') +
+        li(false, L('New paid tools as they come out', 'Nuevas herramientas pagadas cuando salgan'), '', '', 'Patreon') +
+      '</ul><div class="plan-cta"><a class="btn line" href="' + PO.DOWNLOAD + '">' + L('Download free', 'Descargar gratis') + '</a></div></div>';
+    var boxP = '<div class="plan pat">' +
+      '<div class="plan-h"><span class="mono">Patreon · Adventurer+</span><b>' + L('The full kit', 'El kit completo') + '</b><small>' + L('Adventurer tier or higher on Patreon.', 'Nivel Adventurer o superior en Patreon.') + '</small></div>' +
+      '<div class="plan-all mono">' + L('Everything in Free, plus', 'Todo lo gratis, y además') + '</div>' +
+      '<ul>' + paid.map(function (t) { return tl(t, true); }).join('') +
+        li(true, L('Updates of the paid tools', 'Actualizaciones de las pagadas'), L('While your membership is active.', 'Mientras tu membresía esté activa.')) +
+        li(true, L('New paid tools as they come out', 'Nuevas herramientas pagadas cuando salgan')) +
+        li(true, L('You support new tools and tutorials', 'Apoyas nuevas herramientas y tutoriales')) +
+      '</ul><div class="plan-cta"><a class="btn solid" href="' + PO.PATREON + '">' + L('Join on Patreon', 'Únete en Patreon') + '</a></div></div>';
+    return boxF + boxP;
   };
   R.unlock = function (D) {
     return D.tools.filter(function (t) { return t.tier !== 'free'; }).map(function (t) {

@@ -456,21 +456,25 @@ body.menu-open .support-fab { opacity: 0; pointer-events: none; }
 .dlog h2 { font-size: clamp(26px, 2.6vw, 40px); }
 
 /* ---------- página Patreon ---------- */
-.cmp-wrap { border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; background: var(--bg2); }
-.cmp { width: 100%; border-collapse: collapse; font-size: 15px; }
-.cmp th, .cmp td { padding: 16px 22px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
-.cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: 0; }
-.cmp thead th { font: 500 13px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--txt); }
-.cmp thead th.pat { color: var(--lil); }
-.cmp td, .cmp thead th:not(:first-child) { width: 160px; text-align: center; }
-.cmp th small { display: block; margin-top: 4px; font: 400 13px/1.4 var(--disp); color: var(--dim); text-transform: none; letter-spacing: 0; }
-.cmp thead th small { font: 11px var(--mono); }
-.cmp th[scope="row"] { font-weight: 500; }
-.cmp th[scope="row"] a { color: inherit; } .cmp th[scope="row"] a:hover { color: var(--acc); }
-.cmp tr.grp th { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--dim); padding-top: 26px; padding-bottom: 10px; }
-.cmp td:last-child { background: rgba(179, 154, 208, .05); }
-.cmp-y { color: var(--acc); font-size: 18px; } .cmp td:last-child .cmp-y { color: var(--lil); }
-.cmp-n { color: var(--dim2); }
+.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.plan { border: 1px solid var(--line); border-radius: 10px; padding: clamp(24px, 3vw, 40px); background: var(--bg2); display: flex; flex-direction: column; height: 100%; }
+.plan.pat { border-color: rgba(179, 154, 208, .5); background: radial-gradient(circle at 85% 0%, rgba(179, 154, 208, .16), transparent 50%), var(--bg2); }
+.plan-h .mono { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--acc); }
+.plan.pat .plan-h .mono { color: var(--lil); }
+.plan-h b { display: block; margin-top: 14px; font: 400 clamp(32px, 3.4vw, 52px)/1 var(--disp); letter-spacing: -.04em; }
+.plan-h small { display: block; margin-top: 12px; color: var(--dim); font-size: 15px; }
+.plan-all { margin-top: 28px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
+.plan ul { list-style: none; margin-top: 24px; border-top: 1px solid var(--line); flex: 1; }
+.plan-all + ul { margin-top: 12px; }
+.plan li { display: grid; grid-template-columns: 24px 1fr auto; gap: 10px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.plan li i { font-style: normal; color: var(--acc); }
+.plan.pat li i { color: var(--lil); }
+.plan li a { color: inherit; } .plan li a:hover { color: var(--acc); }
+.plan li small { display: block; margin-top: 3px; color: var(--dim); font-size: 13px; line-height: 1.4; }
+.plan li em { font: normal 11px var(--mono); text-transform: uppercase; color: var(--lil); }
+.plan li.n { color: var(--dim2); } .plan li.n i { color: var(--dim2); } .plan li.n small { color: var(--dim2); }
+.plan-cta { margin-top: 28px; }
+@media (max-width: 900px) { .plans { grid-template-columns: 1fr; } }
 .unl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; }
 .unl { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; color: inherit; background: var(--bg2); transition: border-color .3s; }
 .unl:hover { border-color: var(--lil); }
@@ -481,4 +485,4 @@ body.menu-open .support-fab { opacity: 0; pointer-events: none; }
 .unl-t b { display: block; font: 400 22px/1.1 var(--disp); letter-spacing: -.02em; }
 .unl-t span { display: block; margin-top: 6px; color: var(--dim); font-size: 14px; }
 @media (max-width: 1000px) { .unl-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .unl-grid { grid-template-columns: 1fr; } .cmp { font-size: 14px; } .cmp th, .cmp td { padding: 14px 10px; } .cmp th[scope="row"] { padding-left: 14px; } .cmp td, .cmp thead th:not(:first-child) { width: 62px; } .cmp thead th small { display: none; } .cmp thead th { font-size: 11px; } }
+@media (max-width: 560px) { .unl-grid { grid-template-columns: 1fr; } }
