@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "stage": "beta"
     },
     {
@@ -50,6 +50,22 @@
     }
   ],
   "releases": [
+    {
+      "title": "PO Tools 0.1.10",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "PO Tools",
+          "version": "0.1.10",
+          "changes": [
+            {
+              "en": "The Hub lays out correctly the first time you open it after adding a tool (before, it could look small or misaligned until you reopened it).",
+              "es": "El Hub se acomoda bien la primera vez que lo abres después de agregar una herramienta (antes podía verse chico o desordenado hasta volver a abrirlo)."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "PO Tools 0.1.8 · 0.1.9",
       "date": "2026-12-09",
