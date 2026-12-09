@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "stage": "beta"
     },
     {
@@ -51,9 +51,19 @@
   ],
   "releases": [
     {
-      "title": "PO Tools 0.1.8",
+      "title": "PO Tools 0.1.8 · 0.1.9",
       "date": "2026-12-09",
       "items": [
+        {
+          "name": "PO Tools",
+          "version": "0.1.9",
+          "changes": [
+            {
+              "en": "The PO Tools node shows the PO Tools logo in its preview.",
+              "es": "El nodo de PO Tools muestra el logo de PO Tools en su vista previa."
+            }
+          ]
+        },
         {
           "name": "PO Tools",
           "version": "0.1.8",

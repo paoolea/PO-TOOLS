@@ -2,14 +2,14 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-09",
-  "release": "v0.1.8",
+  "release": "v0.1.9",
   "base": {
     "id": "PO_Tools",
     "name": "PO Tools",
-    "version": "0.1.8",
+    "version": "0.1.9",
     "file": "PO_Tools.tox",
     "url": "PO_Tools.tox",
-    "sha256": "dcc35c1e6164bf28e5cf57a02af72d94ccc837b17fc53b6f7184270299f2f376",
+    "sha256": "88e1083cdfde2c89f97e3fe6349b59f48ff8f713728d72dacc1911ed9606da7a",
     "description_en": "Base: PO Bar, Hub and installer",
     "description_es": "Base: PO Bar, Hub e instalador",
     "stage": "beta"
