@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "stage": "beta"
     },
     {
@@ -50,6 +50,22 @@
     }
   ],
   "releases": [
+    {
+      "title": "PO Tools 0.1.8",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "PO Tools",
+          "version": "0.1.8",
+          "changes": [
+            {
+              "en": "The Hub no longer opens empty: in a network with no PO Tools it tells you to press + on the PO Bar to add one.",
+              "es": "El Hub ya no se abre vacío: en una red sin PO Tools te avisa que presiones + en la PO Bar para agregar una."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Glass 0.3.1 · macOS",
       "date": "2026-12-07",
