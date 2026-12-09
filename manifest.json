@@ -102,14 +102,5 @@
       "td_build": "2025.33230",
       "stage": "beta"
     }
-  ],
-  "soon": [
-    {
-      "id": "PO_Export",
-      "name": "Export",
-      "tier": "",
-      "description_en": "Export your creature to 3D: OBJ / FBX for Blender, Unity or 3D print",
-      "description_es": "Exporta tu criatura a 3D: OBJ / FBX para Blender, Unity o impresión 3D"
-    }
   ]
 }

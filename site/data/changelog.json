@@ -221,8 +221,8 @@
           "version": "0.1.6",
           "changes": [
             {
-              "en": "The installer shows the tools that are coming soon (PO Export).",
-              "es": "El instalador muestra las herramientas que vienen pronto (PO Export)."
+              "en": "The installer shows the tools that are coming soon.",
+              "es": "El instalador muestra las herramientas que vienen pronto."
             },
             {
               "en": "Beta / alpha label next to each version.",
