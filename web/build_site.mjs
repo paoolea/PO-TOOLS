@@ -47,7 +47,7 @@ const DOCS = json(path.join(SITE, 'data/docs.json'));
 const CHANGES = json(path.join(SITE, 'data/changelog.json'));
 const BYSLUG = Object.fromEntries(DATA.tools.map((t) => [t.slug, t]));
 const T = { index: read(path.join(TPL, 'index.html')), tool: read(path.join(TPL, 'tool.html')), docs: read(path.join(TPL, 'docs.html')),
-  tools: read(path.join(TPL, 'tools.html')), install: read(path.join(TPL, 'install.html')) };
+  tools: read(path.join(TPL, 'tools.html')), install: read(path.join(TPL, 'install.html')), patreon: read(path.join(TPL, 'patreon.html')) };
 
 // ---------- textos ----------
 const TXT = {
@@ -62,6 +62,8 @@ const TXT = {
     installTitle: 'Install · PO Tools for TouchDesigner in three steps',
     installDesc: 'How to install PO Tools in TouchDesigner: download PO_Tools.tox, pick your tools in the installer and add them from the PO Bar. Updates from inside TouchDesigner.',
     installCrumb: 'Install',
+    patreonTitle: 'Free vs Patreon · PO Tools for TouchDesigner: what each one includes',
+    patreonDesc: 'Compare the free PO Tools with the Patreon ones: what you unlock (DOF, Glass, Movie, Shots), which Patreon tier you need and how to sign in from the installer.',
     docsTitle: 'Docs · PO Tools for TouchDesigner: setup and every parameter',
     docsDesc: 'Technical documentation of PO Tools for TouchDesigner: how each tool works inside, how to connect it, every parameter, styles, tips and troubleshooting.',
     docsHead: 'PO Tools documentation',
@@ -84,6 +86,8 @@ const TXT = {
     installTitle: 'Instalar · PO Tools para TouchDesigner en tres pasos',
     installDesc: 'Cómo instalar PO Tools en TouchDesigner: baja PO_Tools.tox, elige tus herramientas en el instalador y agrégalas desde la PO Bar. Se actualizan desde TouchDesigner.',
     installCrumb: 'Instalar',
+    patreonTitle: 'Gratis vs Patreon · PO Tools para TouchDesigner: qué incluye cada una',
+    patreonDesc: 'Compara las PO Tools gratis con las de Patreon: qué desbloqueas (DOF, Glass, Movie, Shots), qué nivel de Patreon necesitas y cómo entrar desde el instalador.',
     docsTitle: 'Documentación · PO Tools para TouchDesigner: uso y parámetros',
     docsDesc: 'Documentación técnica de PO Tools para TouchDesigner: cómo funciona cada herramienta por dentro, cómo conectarla, cada parámetro, estilos, consejos y problemas comunes.',
     docsHead: 'Documentación de PO Tools',
@@ -234,6 +238,13 @@ for (const lang of LANGS) {
     lang, p: '/install/', title: X.installTitle, desc: X.installDesc, img: OG('home'), imgAlt: X.homeAlt,
     ld: [PAO, crumbs(lang, [[X.home, '/'], [X.installCrumb, '/install/']])]
   }));
+
+  // gratis vs Patreon
+  if (lang === 'en') pages.push('/patreon/');
+  write(dir + 'patreon/index.html', page(T.patreon, {
+    lang, p: '/patreon/', title: X.patreonTitle, desc: X.patreonDesc, img: OG('home'), imgAlt: X.homeAlt,
+    ld: [PAO, crumbs(lang, [[X.home, '/'], ['Patreon', '/patreon/']])]
+  }, { '<!--@COMPARE-->': PO.R.compare(DATA), '<!--@UNLOCK-->': PO.R.unlock(DATA) }));
 
   // una página por herramienta
   DATA.tools.forEach((t, i) => {

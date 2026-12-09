@@ -475,8 +475,8 @@
       "tier": "free",
       "op": "PO_LensFX",
       "how": {
-        "en": "Four lens effects in a row, each on its own page with its own switch: Bloom, Flares, Vignette and Grain. Bloom works at ½, ¼ or ⅛ resolution with a tint and Add or Screen blending. Flares are screen-space: the bright areas of the image create them on their own, no light to place by hand. The brightest parts are isolated at quarter resolution, mirrored around the center into ghosts with a lens-coating color, RGB dispersion and a halo, and stretched into anamorphic streaks. Vignette and Grain are single-pass shaders: the grain is procedural (no Noise TOP), with a film-like distribution and its own response in shadows and highlights.",
-        "es": "Cuatro efectos de lente en fila, cada uno en su página y con su interruptor: Bloom, Flares, Vignette y Grain. Bloom trabaja a ½, ¼ u ⅛ de resolución, con tinte y mezcla Add o Screen. Los destellos son de pantalla: las zonas brillantes de la imagen los generan solas, sin poner una luz a mano. Lo más brillante se aísla a un cuarto de resolución, se refleja alrededor del centro en fantasmas con color de recubrimiento de lente, dispersión RGB y un halo, y se estira en rayas anamórficas. Vignette y Grain son shaders de una pasada: el grano es procedural (sin Noise TOP), con una distribución tipo película y respuesta propia en sombras y luces."
+        "en": "Four lens effects in a row, each on its own page with its own switch: Bloom, Flares, Vignette and Grain. Bloom works at 1/2, 1/4 or 1/8 resolution with a tint and Add or Screen blending. Flares are screen-space: the bright areas of the image create them on their own, no light to place by hand. The brightest parts are isolated at quarter resolution, mirrored around the center into ghosts with a lens-coating color, RGB dispersion and a halo, and stretched into anamorphic streaks. Vignette and Grain are single-pass shaders: the grain is procedural (no Noise TOP), with a film-like distribution and its own response in shadows and highlights.",
+        "es": "Cuatro efectos de lente en fila, cada uno en su página y con su interruptor: Bloom, Flares, Vignette y Grain. Bloom trabaja a 1/2, 1/4 u 1/8 de resolución, con tinte y mezcla Add o Screen. Los destellos son de pantalla: las zonas brillantes de la imagen los generan solas, sin poner una luz a mano. Lo más brillante se aísla a un cuarto de resolución, se refleja alrededor del centro en fantasmas con color de recubrimiento de lente, dispersión RGB y un halo, y se estira en rayas anamórficas. Vignette y Grain son shaders de una pasada: el grano es procedural (sin Noise TOP), con una distribución tipo película y respuesta propia en sombras y luces."
       },
       "flow": [
         "Input",
@@ -531,8 +531,8 @@
             },
             {
               "name": "Quality",
-              "en": "½, ¼ or ⅛ resolution: lower = lighter and wider.",
-              "es": "½, ¼ u ⅛ de resolución: menor = más liviano y más amplio."
+              "en": "1/2, 1/4 or 1/8 resolution: lower = lighter and wider.",
+              "es": "1/2, 1/4 u 1/8 de resolución: menor = más liviano y más amplio."
             }
           ]
         },
@@ -660,8 +660,8 @@
           "es": "Si los fantasmas se ven sucios en un sujeto grande y brillante, baja Ghosts: intensity o sube Threshold."
         },
         {
-          "en": "Quality ⅛ for bloom is very light and still looks good for wide glows.",
-          "es": "Calidad ⅛ en el bloom es muy liviana y se ve bien en brillos amplios."
+          "en": "Quality 1/8 for bloom is very light and still looks good for wide glows.",
+          "es": "Calidad 1/8 en el bloom es muy liviana y se ve bien en brillos amplios."
         }
       ],
       "issues": [

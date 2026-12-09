@@ -454,3 +454,31 @@ body.menu-open .support-fab { opacity: 0; pointer-events: none; }
 .dprevnext a:hover { border-color: var(--acc); }
 .dreport { max-width: 560px; margin-top: 34px; }
 .dlog h2 { font-size: clamp(26px, 2.6vw, 40px); }
+
+/* ---------- página Patreon ---------- */
+.cmp-wrap { border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; background: var(--bg2); }
+.cmp { width: 100%; border-collapse: collapse; font-size: 15px; }
+.cmp th, .cmp td { padding: 16px 22px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: 0; }
+.cmp thead th { font: 500 13px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--txt); }
+.cmp thead th.pat { color: var(--lil); }
+.cmp td, .cmp thead th:not(:first-child) { width: 160px; text-align: center; }
+.cmp th small { display: block; margin-top: 4px; font: 400 13px/1.4 var(--disp); color: var(--dim); text-transform: none; letter-spacing: 0; }
+.cmp thead th small { font: 11px var(--mono); }
+.cmp th[scope="row"] { font-weight: 500; }
+.cmp th[scope="row"] a { color: inherit; } .cmp th[scope="row"] a:hover { color: var(--acc); }
+.cmp tr.grp th { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--dim); padding-top: 26px; padding-bottom: 10px; }
+.cmp td:last-child { background: rgba(179, 154, 208, .05); }
+.cmp-y { color: var(--acc); font-size: 18px; } .cmp td:last-child .cmp-y { color: var(--lil); }
+.cmp-n { color: var(--dim2); }
+.unl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; }
+.unl { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; color: inherit; background: var(--bg2); transition: border-color .3s; }
+.unl:hover { border-color: var(--lil); }
+.unl-m { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
+.unl-m img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.unl:hover .unl-m img { transform: scale(1.04); }
+.unl-t { display: block; padding: 16px 18px 20px; }
+.unl-t b { display: block; font: 400 22px/1.1 var(--disp); letter-spacing: -.02em; }
+.unl-t span { display: block; margin-top: 6px; color: var(--dim); font-size: 14px; }
+@media (max-width: 1000px) { .unl-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .unl-grid { grid-template-columns: 1fr; } .cmp { font-size: 14px; } .cmp th, .cmp td { padding: 14px 10px; } .cmp th[scope="row"] { padding-left: 14px; } .cmp td, .cmp thead th:not(:first-child) { width: 62px; } .cmp thead th small { display: none; } .cmp thead th { font-size: 11px; } }

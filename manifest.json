@@ -18,12 +18,12 @@
     {
       "id": "PO_Particles_POP",
       "name": "Particles",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "tier": "free",
       "file": "PO_Particles_POP.tox",
       "description_en": "POP particles for your creature",
       "description_es": "Partículas POP para tu criatura",
-      "sha256": "b03a41ec347d343e94a18539bf32e7e5ce00398c6647a362d0cbcdb89b05c200",
+      "sha256": "d8fc530b7f62fce34bd132949540b973e2815c129a0919ecbc79245cc8dc12ec",
       "td_build": "2025.33230",
       "url": "tools/PO_Particles_POP.tox",
       "stage": "beta"
@@ -43,12 +43,12 @@
     {
       "id": "PO_LensFX",
       "name": "Lens FX",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "tier": "free",
       "file": "PO_LensFX.tox",
       "description_en": "Bloom, flares, vignette and grain",
       "description_es": "Bloom, destellos, viñeta y grano",
-      "sha256": "56c0a8340c891952006ac610cacc8831a7f487e97f1fb805610bb8742ec0d794",
+      "sha256": "4403ad1f9a38eb0043722724e528c305918e08c50c9e9e064dd675a1b05e1ab4",
       "td_build": "2025.33230",
       "url": "tools/PO_LensFX.tox",
       "stage": "beta"
