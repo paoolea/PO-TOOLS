@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "stage": "beta"
     },
     {
@@ -51,9 +51,23 @@
   ],
   "releases": [
     {
-      "title": "PO Tools 0.1.10",
+      "title": "PO Tools 0.1.10 · 0.1.11",
       "date": "2026-12-09",
       "items": [
+        {
+          "name": "PO Tools",
+          "version": "0.1.11",
+          "changes": [
+            {
+              "en": "New preview image on the PO Tools node, with its version.",
+              "es": "Nueva imagen en el nodo de PO Tools, con su versión."
+            },
+            {
+              "en": "The Hub window opens at full size the first time (before, it could open small in a corner).",
+              "es": "La ventana del Hub se abre de su tamaño completo la primera vez (antes podía abrirse chica en una esquina)."
+            }
+          ]
+        },
         {
           "name": "PO Tools",
           "version": "0.1.10",
