@@ -141,7 +141,8 @@
         ]
       ],
       "ui": "ui_dof",
-      "video": 573
+      "video": 573,
+      "min_tier": "Traveler"
     },
     {
       "slug": "lens-fx",
@@ -322,7 +323,8 @@
         ]
       ],
       "ui": "ui_movie",
-      "video": 1197
+      "video": 1197,
+      "min_tier": "Traveler"
     },
     {
       "slug": "glass",
@@ -398,7 +400,8 @@
           "Diopter"
         ]
       ],
-      "ui": "ui_glass"
+      "ui": "ui_glass",
+      "min_tier": "Traveler"
     },
     {
       "slug": "palette",
@@ -554,7 +557,8 @@
         ]
       ],
       "ui": "ui_shots",
-      "video": 1424
+      "video": 1424,
+      "min_tier": "Adventurer"
     },
     {
       "slug": "po-bar",

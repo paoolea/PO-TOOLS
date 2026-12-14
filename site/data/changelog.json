@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "stage": "beta"
     },
     {
@@ -50,6 +50,36 @@
     }
   ],
   "releases": [
+    {
+      "title": "PO Tools 0.1.14 · Patreon tiers",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "name": "PO Tools (PO Bar + Hub + installer)",
+          "version": "0.1.14",
+          "changes": [
+            {
+              "en": "The installer shows which Patreon tier each paid tool needs.",
+              "es": "El instalador muestra qué nivel de Patreon necesita cada herramienta de pago."
+            },
+            {
+              "en": "Clearer messages when your tier does not include a tool or you need to sign in again.",
+              "es": "Mensajes más claros cuando tu nivel no incluye una herramienta o tienes que volver a entrar."
+            }
+          ]
+        },
+        {
+          "name": "Patreon",
+          "version": "",
+          "changes": [
+            {
+              "en": "DOF, Glass and Movie: Traveler tier and up. Shots: Adventurer tier and up.",
+              "es": "DOF, Glass y Movie: desde el nivel Traveler. Shots: desde el nivel Adventurer."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "PO Tools 0.1.13 · Glass 0.3.5",
       "date": "2026-12-14",

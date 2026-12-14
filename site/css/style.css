@@ -465,6 +465,7 @@ body.menu-open .support-fab { opacity: 0; pointer-events: none; }
 .plan-h small { display: block; margin-top: 8px; color: var(--dim); font-size: 14px; }
 .plan-all { margin-top: 22px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
 .pchips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pchips + .plan-all { margin-top: 16px; }
 .pchip { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .03em; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(179, 224, 163, .45); color: var(--acc); transition: background .25s, color .25s; }
 .pchip:hover { background: var(--acc); color: var(--bg); }
 .plan.pat .pchip { border-color: rgba(179, 154, 208, .55); color: var(--lil); }

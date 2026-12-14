@@ -2,14 +2,14 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-14",
-  "release": "v0.1.13",
+  "release": "v0.1.14",
   "base": {
     "id": "PO_Tools",
     "name": "PO Tools",
-    "version": "0.1.13",
+    "version": "0.1.14",
     "file": "PO_Tools.tox",
     "url": "PO_Tools.tox",
-    "sha256": "60edc80a904da9a5cb56697af62c6a4893d8dc636407b3fa46a0451f50ed5998",
+    "sha256": "75a257086ecd475fe1a9dde320381842966d154f129bab19e80032104e3d616d",
     "description_en": "Base: PO Bar, Hub and installer",
     "description_es": "Base: PO Bar, Hub e instalador",
     "stage": "beta"
@@ -38,7 +38,8 @@
       "description_es": "Profundidad de campo con bokeh",
       "sha256": "f9e3d72f39f88be787bfb84441448bdc5b0d3599a5287ce6d6d158a9ca7071a3",
       "td_build": "2025.33230",
-      "stage": "beta"
+      "stage": "beta",
+      "min_tier": "Traveler"
     },
     {
       "id": "PO_LensFX",
@@ -63,7 +64,8 @@
       "description_es": "Look de cine: color, halación, lente y formato",
       "sha256": "043b4e217e03a4ed029b7685b3492614eeb5d9dbcedfa336050a8510a6f66e0c",
       "td_build": "2025.33230",
-      "stage": "beta"
+      "stage": "beta",
+      "min_tier": "Traveler"
     },
     {
       "id": "PO_Glass",
@@ -75,7 +77,8 @@
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
       "sha256": "11b7cba226e38c96d5d4d0029f92db5d6bcbeda98a7f79273d68be76b97c1e3b",
       "td_build": "2025.33230",
-      "stage": "alpha"
+      "stage": "alpha",
+      "min_tier": "Traveler"
     },
     {
       "id": "PO_Palette",
@@ -100,7 +103,9 @@
       "description_es": "Planos de cámara: cues, reproducción y curvas",
       "sha256": "48397c1c21c1949c0095af629ac620dce99f72b98296dc79e2955a1d99723d1b",
       "td_build": "2025.33230",
-      "stage": "beta"
+      "stage": "beta",
+      "min_tier": "Adventurer",
+      "min_cents": 1700
     }
   ]
 }
