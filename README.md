@@ -142,12 +142,14 @@ The DOF tool is based on ideas from:
 - Jorge Jimenez, *Next Generation Post Processing in Call of Duty: Advanced Warfare* (SIGGRAPH 2014)
 - Guillaume Abadie, *A Life of a Bokeh* (SIGGRAPH 2018)
 
+The film grain in Lens FX uses a hash function adapted from *Hash without Sine* by Dave Hoskins (MIT License, notice in [LICENSE.md](LICENSE.md)).
+
 Implementation by Pao Olea · Implementación de Pao Olea.
 
 ## License · Licencia
 
-Use the tools in personal and commercial work and sell what you make. You can't share or resell the tools themselves. See [LICENSE.md](LICENSE.md).
+Use the tools in personal and commercial work and sell what you make. You can deliver a project that contains a tool to the client or venue that commissioned it. You can't share or resell the tools themselves. See [LICENSE.md](LICENSE.md).
 
-Úsalas en trabajos personales y comerciales y vende lo que hagas. No puedes compartir ni revender las herramientas. Ver [LICENSE.md](LICENSE.md).
+Úsalas en trabajos personales y comerciales y vende lo que hagas. Puedes entregar un proyecto que contiene una herramienta al cliente o sala que lo encargó. No puedes compartir ni revender las herramientas. Ver [LICENSE.md](LICENSE.md).
 
 © 2026 Pao Olea · [paoolea.com](https://paoolea.com) · [Patreon](https://www.patreon.com/pao_olea)
