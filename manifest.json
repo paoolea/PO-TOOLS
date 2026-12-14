@@ -2,14 +2,14 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-14",
-  "release": "v0.1.12",
+  "release": "v0.1.13",
   "base": {
     "id": "PO_Tools",
     "name": "PO Tools",
-    "version": "0.1.12",
+    "version": "0.1.13",
     "file": "PO_Tools.tox",
     "url": "PO_Tools.tox",
-    "sha256": "aada504ddf3c4d00494ec1daa779422cc2d6fb804de4aa8614db2d9ea7aa3063",
+    "sha256": "60edc80a904da9a5cb56697af62c6a4893d8dc636407b3fa46a0451f50ed5998",
     "description_en": "Base: PO Bar, Hub and installer",
     "description_es": "Base: PO Bar, Hub e instalador",
     "stage": "beta"
@@ -68,12 +68,12 @@
     {
       "id": "PO_Glass",
       "name": "Glass",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "tier": "patreon",
       "file": "PO_Glass.tox",
       "description_en": "Glass refraction: shape, optics and depth",
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "b484e729ed22ac3bd1005de22b30fd2b5348b108f412a829ee3f5eb3c8a17a18",
+      "sha256": "11b7cba226e38c96d5d4d0029f92db5d6bcbeda98a7f79273d68be76b97c1e3b",
       "td_build": "2025.33230",
       "stage": "alpha"
     },

@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "stage": "beta"
     },
     {
@@ -33,7 +33,7 @@
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "stage": "alpha"
     },
     {
@@ -50,6 +50,36 @@
     }
   ],
   "releases": [
+    {
+      "title": "PO Tools 0.1.13 · Glass 0.3.5",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "name": "PO Tools (PO Bar + Hub + installer)",
+          "version": "0.1.13",
+          "changes": [
+            {
+              "en": "Safer installer: it only downloads over https from GitHub and the PO Tools gate, and every download must pass its checksum.",
+              "es": "Instalador más seguro: solo descarga por https desde GitHub y el gate de PO Tools, y toda descarga debe pasar su verificación."
+            },
+            {
+              "en": "Your Patreon access is only ever sent to the PO Tools gate.",
+              "es": "Tu acceso de Patreon solo se envía al gate de PO Tools."
+            }
+          ]
+        },
+        {
+          "name": "Glass",
+          "version": "0.3.5",
+          "changes": [
+            {
+              "en": "Now starts in Prism mode.",
+              "es": "Ahora parte en modo Prism."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "PO Tools 0.1.12 · all tools",
       "date": "2026-12-14",
