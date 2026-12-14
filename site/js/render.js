@@ -48,32 +48,26 @@
 
   // ---------- página Patreon: tabla Gratis / Patreon y lo que se desbloquea ----------
   R.compare = function (D) {
-    var li = function (on, name, sub, href, note) {
-      var n = href ? '<a href="' + href + '">' + name + '</a>' : name;
-      return '<li class="' + (on ? 'y' : 'n') + '"><i aria-hidden="true">' + (on ? '✓' : '—') + '</i><span>' + n +
-        (sub ? '<small>' + sub + '</small>' : '') + '</span>' + (note ? '<em>' + note + '</em>' : '') + '</li>';
-    };
+    var li = function (b, rest) { return '<li><i aria-hidden="true">✓</i><span><b>' + b + '</b> ' + rest + '</span></li>'; };
+    var chip = function (name, slug) { return '<a class="pchip" href="' + PO.href('/tools/' + slug + '/') + '">' + PO.esc(name) + '</a>'; };
     var tools = D.tools.filter(function (t) { return t.slug !== 'po-bar'; });
-    var free = tools.filter(function (t) { return t.tier === 'free'; }), paid = tools.filter(function (t) { return t.tier !== 'free'; });
-    var tl = function (t, on, note) { return li(on, PO.esc(t.name), PO.esc(PO.t(t, 'tag')), PO.href('/tools/' + t.slug + '/'), note); };
-    var lic = 'https://github.com/paoolea/PO-TOOLS/blob/main/LICENSE.md';
+    var free = tools.filter(function (t) { return t.tier === 'free'; }).map(function (t) { return chip(t.name, t.slug); }).join('') + chip('PO Bar + Hub', 'po-bar');
+    var paid = tools.filter(function (t) { return t.tier !== 'free'; }).map(function (t) { return chip(t.name, t.slug); }).join('');
     var boxF = '<div class="plan">' +
-      '<div class="plan-h"><span class="mono">' + L('Free', 'Gratis') + '</span><b>' + L('Free tools', 'Herramientas gratis') + '</b><small>' + L('Comes with PO_Tools.tox. No account needed.', 'Vienen con PO_Tools.tox. Sin cuenta.') + '</small></div>' +
-      '<ul>' + free.map(function (t) { return tl(t, true); }).join('') +
-        li(true, L('PO Bar, Hub and installer', 'PO Bar, Hub e instalador'), '', PO.href('/tools/po-bar/')) +
-        li(true, L('Updates from the installer', 'Actualizaciones desde el instalador')) +
-        li(true, L('Use in paid work', 'Uso en trabajos pagados'), '', lic) +
-        li(true, L('Docs and video tutorial', 'Documentación y video tutorial'), '', PO.href('/docs/')) +
-        paid.map(function (t) { return tl(t, false, 'Patreon'); }).join('') +
-        li(false, L('New paid tools as they come out', 'Nuevas herramientas pagadas cuando salgan'), '', '', 'Patreon') +
+      '<div class="plan-h"><span class="mono">' + L('Free', 'Gratis') + '</span><b>' + L('Free tools', 'Herramientas gratis') + '</b><small>' + L('They come with PO_Tools.tox.', 'Vienen con PO_Tools.tox.') + '</small></div>' +
+      '<div class="plan-all mono">' + L('Includes', 'Incluye') + '</div><div class="pchips">' + free + '</div>' +
+      '<ul>' +
+        li(L('No account.', 'Sin cuenta.'), L('Download and use.', 'Descargas y usas.')) +
+        li(L('Updates', 'Se actualizan'), L('from the installer.', 'desde el instalador.')) +
+        li(L('Paid work allowed.', 'Trabajos pagados.'), L('Installations, shows, client work.', 'Instalaciones, shows, clientes.')) +
       '</ul><div class="plan-cta"><a class="btn line" href="' + PO.DOWNLOAD + '">' + L('Download free', 'Descargar gratis') + '</a></div></div>';
     var boxP = '<div class="plan pat">' +
       '<div class="plan-h"><span class="mono">Patreon · Traveler+</span><b>' + L('The full kit', 'El kit completo') + '</b><small>' + L('Traveler tier or higher on Patreon.', 'Nivel Traveler o superior en Patreon.') + '</small></div>' +
-      '<div class="plan-all mono">' + L('Everything in Free, plus', 'Todo lo gratis, y además') + '</div>' +
-      '<ul>' + paid.map(function (t) { return tl(t, true); }).join('') +
-        li(true, L('Updates of the paid tools', 'Actualizaciones de las pagadas'), L('While your membership is active.', 'Mientras tu membresía esté activa.')) +
-        li(true, L('New paid tools as they come out', 'Nuevas herramientas pagadas cuando salgan')) +
-        li(true, L('You support new tools and tutorials', 'Apoyas nuevas herramientas y tutoriales')) +
+      '<div class="plan-all mono">' + L('Everything in Free, plus', 'Todo lo gratis, y además') + '</div><div class="pchips">' + paid + '</div>' +
+      '<ul>' +
+        li(L('Same installer.', 'Mismo instalador.'), L('Sign in once with Patreon.', 'Entras una vez con Patreon.')) +
+        li(L('Early access.', 'Acceso anticipado.'), L('New tools reach members first.', 'Las herramientas nuevas llegan primero a los mecenas.')) +
+        li(L('You support', 'Apoyas'), L('new tools and tutorials.', 'nuevas herramientas y tutoriales.')) +
       '</ul><div class="plan-cta"><a class="btn solid" href="' + PO.PATREON + '">' + L('Join on Patreon', 'Únete en Patreon') + '</a></div></div>';
     return boxF + boxP;
   };
