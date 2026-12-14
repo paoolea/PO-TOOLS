@@ -42,7 +42,7 @@
   R.toolRows = function (D) { return D.tools.map(R.toolRow).join(''); };
   R.tierList = function (D) {
     return D.tools.map(function (t) {
-      return '<li><a href="' + PO.href('/tools/' + t.slug + '/') + '">' + PO.esc(t.name) + '</a><span class="' + (t.tier === 'free' ? 'acc' : '') + '" style="' + (t.tier === 'free' ? '' : 'color:var(--lil)') + '">' + (t.tier === 'free' ? 'Free' : 'Adventurer+') + '</span></li>';
+      return '<li><a href="' + PO.href('/tools/' + t.slug + '/') + '">' + PO.esc(t.name) + '</a><span class="' + (t.tier === 'free' ? 'acc' : '') + '" style="' + (t.tier === 'free' ? '' : 'color:var(--lil)') + '">' + (t.tier === 'free' ? 'Free' : 'Traveler+') + '</span></li>';
     }).join('');
   };
 
@@ -68,7 +68,7 @@
         li(false, L('New paid tools as they come out', 'Nuevas herramientas pagadas cuando salgan'), '', '', 'Patreon') +
       '</ul><div class="plan-cta"><a class="btn line" href="' + PO.DOWNLOAD + '">' + L('Download free', 'Descargar gratis') + '</a></div></div>';
     var boxP = '<div class="plan pat">' +
-      '<div class="plan-h"><span class="mono">Patreon · Adventurer+</span><b>' + L('The full kit', 'El kit completo') + '</b><small>' + L('Adventurer tier or higher on Patreon.', 'Nivel Adventurer o superior en Patreon.') + '</small></div>' +
+      '<div class="plan-h"><span class="mono">Patreon · Traveler+</span><b>' + L('The full kit', 'El kit completo') + '</b><small>' + L('Traveler tier or higher on Patreon.', 'Nivel Traveler o superior en Patreon.') + '</small></div>' +
       '<div class="plan-all mono">' + L('Everything in Free, plus', 'Todo lo gratis, y además') + '</div>' +
       '<ul>' + paid.map(function (t) { return tl(t, true); }).join('') +
         li(true, L('Updates of the paid tools', 'Actualizaciones de las pagadas'), L('While your membership is active.', 'Mientras tu membresía esté activa.')) +
@@ -98,7 +98,7 @@
       : '<a class="btn solid" href="' + PO.PATREON + '">' + L('Get it on Patreon', 'Obtener en Patreon') + '</a><a class="btn line" href="' + PO.DOWNLOAD + '">' + L('Start with the free tools', 'Empieza con las gratis') + '</a>';
     var note = free
       ? L('Free with PO_Tools.tox. Install it from the installer.', 'Gratis con PO_Tools.tox. Se instala desde el instalador.')
-      : L('For Patreon members from the Adventurer tier up. Sign in from the installer and it downloads like the free ones.', 'Para mecenas desde el nivel Adventurer. Entra desde el instalador y se descarga igual que las gratis.');
+      : L('For Patreon members from the Traveler tier up. Sign in from the installer and it downloads like the free ones.', 'Para mecenas desde el nivel Traveler. Entra desde el instalador y se descarga igual que las gratis.');
     var acc = function (title, body, open) {
       return '<div class="acc-item' + (open ? ' open' : '') + '"><button aria-expanded="' + !!open + '"><span>' + title + '</span><i class="pm"></i></button><div class="acc-body" style="height:' + (open ? 'auto' : '0') + '"><div>' + body + '</div></div></div>';
     };
@@ -115,7 +115,7 @@
     return '<div class="tp-top mono dim"><a href="' + PO.href('/tools/') + '">← ' + L('All tools', 'Todas las herramientas') + '</a><span>' + L('Tool', 'Herramienta') + ' ' + t.num + ' / ' + ('0' + n).slice(-2) + '</span><span>' + (t.version ? 'v' + PO.esc(t.version) : '') + '</span></div>' +
       '<div class="tp-grid">' +
         '<div class="tp-info">' +
-          '<div class="row"><span class="mono dim">' + PO.esc(PO.t(t, 'stage')) + '</span><span class="tag ' + t.tier + '">' + (free ? 'Free' : 'Patreon · Adventurer+') + '</span></div>' +
+          '<div class="row"><span class="mono dim">' + PO.esc(PO.t(t, 'stage')) + '</span><span class="tag ' + t.tier + '">' + (free ? 'Free' : 'Patreon · Traveler+') + '</span></div>' +
           '<div class="bignum" id="bignum" aria-hidden="true">' + t.num + '</div>' +
           '<h1>' + PO.esc(t.name) + '</h1>' +
           '<p class="lead">' + PO.esc(PO.t(t, 'tag')) + ' ' + PO.esc(PO.t(t, 'desc')) + '</p>' +
