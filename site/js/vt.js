@@ -1,4 +1,4 @@
-// PO Tools web · transición entre páginas «banda que invierte» (View Transitions entre documentos)
+// PO Tools web · transición entre páginas «tres líneas» (View Transitions entre documentos)
 // Va en el <head> para escuchar pageswap / pagereveal antes del primer dibujo.
 (function () {
   var html = document.documentElement;
@@ -29,14 +29,16 @@
   window.POVT.ready = function () { st.done = true; resume(); };
   if (!ok) return;
 
-  // página que se va: agrega la banda con el color de la página de destino
+  // página que se va: agrega las tres líneas
   window.addEventListener('pageswap', function (e) {
     if (!e.viewTransition) return;
-    // la banda es transparente en esta página (así no hay pestañazo antes de la captura);
-    // el color lo pinta la página nueva sobre ::view-transition-old(po-band)
-    var b = document.createElement('div');
-    b.className = 'vt-band';
-    document.body.appendChild(b);
+    // son transparentes en esta página (así no hay pestañazo antes de la captura);
+    // el color lo pinta la página nueva sobre ::view-transition-old(po-band…)
+    ['', ' b2', ' b3'].forEach(function (c) {
+      var b = document.createElement('div');
+      b.className = 'vt-band' + c;
+      document.body.appendChild(b);
+    });
   });
 
   // página que llega: congela la transición hasta que esté lista

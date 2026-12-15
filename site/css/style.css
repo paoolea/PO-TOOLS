@@ -25,7 +25,7 @@ body.es .en, body:not(.es) .es { display: none !important; }
 .acc { color: var(--acc); }
 .rule { height: 1px; background: var(--line); transform-origin: left center; }
 
-/* ---------- transición entre páginas: banda diagonal que invierte ---------- */
+/* ---------- transición entre páginas: tres líneas diagonales (el trazo del logo) ---------- */
 @view-transition { navigation: auto; }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 :root { --vt-ease: cubic-bezier(.45, .05, .55, .95); --vt-dur: .85s; }
@@ -34,13 +34,19 @@ body.es .en, body:not(.es) .es { display: none !important; }
 ::view-transition-image-pair(root) { isolation: auto; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 ::view-transition-new(root) { animation: vt-reveal var(--vt-dur) var(--vt-ease) both; }
-/* la banda nace en la página que se va (pageswap) y cruza encima de todo */
+/* las líneas nacen en la página que se va (pageswap) y cruzan encima de todo: blanca, gris claro y gris, como el logo.
+   La página nueva aparece detrás de la primera; las otras dos pasan un poco después. */
 .vt-band { position: fixed; inset: 0; z-index: 999; pointer-events: none; background: transparent; view-transition-name: po-band; }
-::view-transition-group(po-band) { animation: none; mix-blend-mode: difference; }
-::view-transition-old(po-band) { background: var(--vt-color, #8f8cf0); animation: vt-band var(--vt-dur) var(--vt-ease) both; }
-@keyframes vt-band {
-  from { clip-path: polygon(-34% 0, 0 0, -20% 100%, -54% 100%); }
-  to   { clip-path: polygon(126% 0, 160% 0, 140% 100%, 106% 100%); }
+.vt-band.b2 { view-transition-name: po-band2; }
+.vt-band.b3 { view-transition-name: po-band3; }
+::view-transition-group(po-band), ::view-transition-group(po-band2), ::view-transition-group(po-band3) { animation: none; }
+::view-transition-old(po-band), ::view-transition-old(po-band2), ::view-transition-old(po-band3) { animation: vt-line var(--vt-dur) var(--vt-ease) both; }
+::view-transition-old(po-band) { background: #fff; }
+::view-transition-old(po-band2) { background: #b3b3b3; animation-delay: .09s; }
+::view-transition-old(po-band3) { background: #777; animation-delay: .18s; }
+@keyframes vt-line {
+  from { clip-path: polygon(-.7% 0, 0 0, -20% 100%, -20.7% 100%); }
+  to   { clip-path: polygon(159.3% 0, 160% 0, 140% 100%, 139.3% 100%); }
 }
 @keyframes vt-reveal {
   from { clip-path: polygon(0 0, 0 0, -20% 100%, 0 100%); }
