@@ -376,7 +376,7 @@
           "Active, Filter, Mix, Cuts, Seed, Rotation, Fan, Cut spread, Center X / Y, Shift, Mirror copies, Seam softness, Face falloff, Veil, Defocus, Clean zone defocus, Streak, Dispersion, Lens fringe, Seam light, Rainbow flare, Grain, Vignette, Quality"
         ]
       ],
-      "before": "v_particles",
+      "before": "v_glass_before",
       "after": "v_glass_prism",
       "gallery": [
         [
@@ -388,12 +388,12 @@
           "Shards"
         ],
         [
-          "v_glass_fluted",
-          "Fluted"
+          "v_glass_split",
+          "Split"
         ],
         [
-          "v_glass_ring",
-          "Ring echo"
+          "v_glass_fluted",
+          "Fluted"
         ]
       ],
       "ui": "ui_glass",
