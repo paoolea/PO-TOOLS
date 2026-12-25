@@ -9,13 +9,13 @@
     {
       "slug": "particles",
       "name": "Particles",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "stage": "beta"
     },
     {
       "slug": "dof",
       "name": "DOF",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "stage": "beta"
     },
     {
@@ -27,13 +27,13 @@
     {
       "slug": "movie",
       "name": "Movie",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "stage": "beta"
     },
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "stage": "alpha"
     },
     {
@@ -50,6 +50,52 @@
     }
   ],
   "releases": [
+    {
+      "title": "Glass 0.3.7 · DOF 0.3.7 · Movie 0.2.7 · Particles 0.1.8",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "Glass",
+          "version": "0.3.7",
+          "changes": [
+            {
+              "en": "Fixed the name of the tool: in the previous update it was added to your project as FINAL instead of PO_Glass.",
+              "es": "Arreglo del nombre de la herramienta: en la actualización anterior llegaba a tu proyecto como FINAL en vez de PO_Glass."
+            }
+          ]
+        },
+        {
+          "name": "DOF",
+          "version": "0.3.7",
+          "changes": [
+            {
+              "en": "Fixed the name of the tool: in the previous update it was added to your project as F_PO_DOF instead of PO_DOF.",
+              "es": "Arreglo del nombre de la herramienta: en la actualización anterior llegaba a tu proyecto como F_PO_DOF en vez de PO_DOF."
+            }
+          ]
+        },
+        {
+          "name": "Movie",
+          "version": "0.2.7",
+          "changes": [
+            {
+              "en": "Fixed the name of the tool: in the previous update it was added to your project as F_PO_Movie instead of PO_Movie.",
+              "es": "Arreglo del nombre de la herramienta: en la actualización anterior llegaba a tu proyecto como F_PO_Movie en vez de PO_Movie."
+            }
+          ]
+        },
+        {
+          "name": "Particles",
+          "version": "0.1.8",
+          "changes": [
+            {
+              "en": "Fixed the name of the tool: in the previous update it was added to your project as F_PO_Particles_POP instead of PO_Particles_POP.",
+              "es": "Arreglo del nombre de la herramienta: en la actualización anterior llegaba a tu proyecto como F_PO_Particles_POP en vez de PO_Particles_POP."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Glass 0.3.6 · DOF 0.3.6 · Movie 0.2.6 · Particles 0.1.7",
       "date": "2026-12-25",
