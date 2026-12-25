@@ -105,7 +105,7 @@
       var hover = function (on) { a.classList.toggle('on', on); lb.classList.toggle('on', on); };
       [a, lb].forEach(function (el) { el.addEventListener('pointerenter', function () { hover(true); }); el.addEventListener('pointerleave', function () { hover(false); }); });
     });
-    document.addEventListener('po:lang', function () { T.forEach(function (lb, i) { lb.querySelector('small').textContent = PO.t(P[i], 'sub'); }); });
+    document.addEventListener('po:lang', function () { T.forEach(function (lb, i) { lb.querySelector('small').textContent = PO.t(P[i], 'sub'); }); layout(); });
 
     var st = { gap: 10, s: 1, G: 100, cx: 0, cy: 0 };
     var arcA = document.createElementNS('http://www.w3.org/2000/svg', 'path'), arcB = document.createElementNS('http://www.w3.org/2000/svg', 'path');
@@ -120,7 +120,16 @@
       var head = stage.querySelector('.head h2'), hb = head ? head.getBoundingClientRect().bottom - stage.getBoundingClientRect().top : 120;
       var topLim = hb + 16, botLim = H - 56;       // el stack queda entre el título y el borde de abajo
       st.G = Math.max(30, Math.min(110, (botLim - topLim - face) / (N - 1)));
-      st.cx = W * (mob ? .42 : .55); st.cy = topLim + face / 2 + MID * st.G;
+      // textos laterales: cerca del stack, no pegados a los bordes de la pantalla
+      var half = 212 * st.s, sA = document.getElementById('sideShots'), sB = document.getElementById('sidePal');
+      st.gut = Math.max(16, Math.min(48, W * .032));
+      var sideW = Math.max(sA.offsetWidth, sB.offsetWidth) || 210, labW = 0;
+      T.forEach(function (lb) { labW = Math.max(labW, lb.offsetWidth); });
+      st.dL = half * 1.9 + 34 + sideW;                               // del centro al borde izquierdo de Shots / Palette (flechas + texto)
+      st.dR = Math.max(st.dL, half * 1.26 + 40 + labW);               // del centro al borde derecho de las etiquetas
+      // centrado cuando hay espacio; si no, se corre a la derecha como antes para que quepa lo de la izquierda
+      st.cx = mob ? W * .42 : Math.max(W / 2, Math.min(W * .55, st.dL + st.gut));
+      st.cy = topLim + face / 2 + MID * st.G;
       stack.style.setProperty('--s', st.s);
       stack.style.left = st.cx + 'px'; stack.style.top = st.cy + 'px';
       place(); placeStatic();
@@ -130,10 +139,11 @@
       L.forEach(function (a, i) { a.style.transform = 'translateY(' + yOf(i) + 'px)'; });
     }
     function placeStatic() {
-      var half = 212 * st.s, W = stage.clientWidth;
+      var half = 212 * st.s, W = stage.clientWidth, mob = W < 760;
       T.forEach(function (lb, i) {
         var y = st.cy + (MID - i) * st.G;
         lb.style.top = y + 'px';
+        lb.style.right = mob ? '' : Math.max(st.gut, W - (st.cx + st.dR)) + 'px';
         var left = lb.offsetLeft, tick = Math.max(0, left - (st.cx + half * .62) - 14);
         lb.querySelector('.tick').style.width = tick + 'px';
       });
@@ -149,10 +159,12 @@
       var sA = document.getElementById('sideShots'), sB = document.getElementById('sidePal');
       sA.style.top = (st.cy - st.G * 1.1) + 'px';
       sB.style.top = (st.cy + st.G * .7) + 'px';
+      sA.style.left = sB.style.left = Math.max(st.gut, st.cx - st.dL) + 'px';
       sA.style.display = sB.style.display = (W < 760 ? 'none' : '');
     }
     window.addEventListener('resize', layout);
     layout();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);   // los anchos cambian cuando carga la tipografía
 
     // flotan suavemente, siempre (se siente vivo)
     if (window.gsap && !PO.reduce) {

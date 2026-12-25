@@ -1,7 +1,7 @@
 {
   "name": "PO Tools",
   "author": "Pao Olea",
-  "updated": "2026-12-14",
+  "updated": "2026-12-25",
   "release": "v0.1.14",
   "base": {
     "id": "PO_Tools",
@@ -18,12 +18,12 @@
     {
       "id": "PO_Particles_POP",
       "name": "Particles",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "tier": "free",
       "file": "PO_Particles_POP.tox",
       "description_en": "POP particles for your creature",
       "description_es": "Partículas POP para tu criatura",
-      "sha256": "ba63ffe2c764062c2ae633d946996f01dd8ec5e0a5f941d8f780575dbc3f95ee",
+      "sha256": "7e360c8b0e6e0a6ee1575ad5cdd775f641976e966fe8fc5c122532f73f7e842c",
       "td_build": "2025.33230",
       "url": "tools/PO_Particles_POP.tox",
       "stage": "beta"
@@ -31,12 +31,12 @@
     {
       "id": "PO_DOF",
       "name": "DOF",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "tier": "patreon",
       "file": "PO_DOF.tox",
       "description_en": "Depth of field with bokeh",
       "description_es": "Profundidad de campo con bokeh",
-      "sha256": "f9e3d72f39f88be787bfb84441448bdc5b0d3599a5287ce6d6d158a9ca7071a3",
+      "sha256": "2d0a481e65f1dc1f1d18175c5515ecf75490399d51ec9d4ae4f399fd1b1cbe54",
       "td_build": "2025.33230",
       "stage": "beta",
       "min_tier": "Traveler"
@@ -57,12 +57,12 @@
     {
       "id": "PO_Movie",
       "name": "Movie",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "tier": "patreon",
       "file": "PO_Movie.tox",
       "description_en": "Film look: grade, halation, lens and frame",
       "description_es": "Look de cine: color, halación, lente y formato",
-      "sha256": "043b4e217e03a4ed029b7685b3492614eeb5d9dbcedfa336050a8510a6f66e0c",
+      "sha256": "182a2ad8dbce8d70d38f3fc6e2042022511547d594c716a5d9e43b5cf8f6bf27",
       "td_build": "2025.33230",
       "stage": "beta",
       "min_tier": "Traveler"
@@ -70,12 +70,12 @@
     {
       "id": "PO_Glass",
       "name": "Glass",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "tier": "patreon",
       "file": "PO_Glass.tox",
       "description_en": "Glass refraction: shape, optics and depth",
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "11b7cba226e38c96d5d4d0029f92db5d6bcbeda98a7f79273d68be76b97c1e3b",
+      "sha256": "06886a655ec380c66731b59fcaaed5321666037c2f11e4cc377372aeeb518381",
       "td_build": "2025.33230",
       "stage": "alpha",
       "min_tier": "Traveler"

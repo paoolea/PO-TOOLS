@@ -9,13 +9,13 @@
     {
       "slug": "particles",
       "name": "Particles",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "stage": "beta"
     },
     {
       "slug": "dof",
       "name": "DOF",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "stage": "beta"
     },
     {
@@ -27,13 +27,13 @@
     {
       "slug": "movie",
       "name": "Movie",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "stage": "beta"
     },
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "stage": "alpha"
     },
     {
@@ -50,6 +50,56 @@
     }
   ],
   "releases": [
+    {
+      "title": "Glass 0.3.6 · DOF 0.3.6 · Movie 0.2.6 · Particles 0.1.7",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "Glass",
+          "version": "0.3.6",
+          "changes": [
+            {
+              "en": "Fixed thin colored lines that could show up near the edges of the frame (Facets, Blocks, Rings and others).",
+              "es": "Arreglo: ya no aparecen líneas finas de color cerca de los bordes del cuadro (Facets, Blocks, Rings y otros)."
+            },
+            {
+              "en": "Reset values no longer turns the effect off.",
+              "es": "Reset values ya no apaga el efecto."
+            }
+          ]
+        },
+        {
+          "name": "DOF",
+          "version": "0.3.6",
+          "changes": [
+            {
+              "en": "Reset values no longer turns the effect off.",
+              "es": "Reset values ya no apaga el efecto."
+            }
+          ]
+        },
+        {
+          "name": "Movie",
+          "version": "0.2.6",
+          "changes": [
+            {
+              "en": "Reset values no longer turns the effect off.",
+              "es": "Reset values ya no apaga el efecto."
+            }
+          ]
+        },
+        {
+          "name": "Particles",
+          "version": "0.1.7",
+          "changes": [
+            {
+              "en": "Reset values no longer turns the effect off.",
+              "es": "Reset values ya no apaga el efecto."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "PO Tools 0.1.14 · Patreon tiers",
       "date": "2026-12-14",
