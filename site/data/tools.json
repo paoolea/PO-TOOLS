@@ -404,6 +404,7 @@
         ]
       ],
       "ui": "ui_glass",
+      "video": 1280,
       "min_tier": "Traveler"
     },
     {
@@ -674,7 +675,7 @@
     }
   ],
   "video": {
-    "id": "P3KD2_67hng",
+    "id": "sGx2FHjw8ro",
     "install": 271,
     "hub": 1606
   },
