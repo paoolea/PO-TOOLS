@@ -33,7 +33,7 @@
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "stage": "alpha"
     },
     {
@@ -50,6 +50,30 @@
     }
   ],
   "releases": [
+    {
+      "title": "Glass 0.4.1 · Styles are back",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "Glass",
+          "version": "0.4.1",
+          "changes": [
+            {
+              "en": "New Style section, like the first Glass had: Soft, Music video, Dream, Crystal and Chaos. One click picks a filter and sets up the whole look. Custom leaves everything as it is.",
+              "es": "Nueva sección Style, como tenía el primer Glass: Soft, Music video, Dream, Crystal y Chaos. Un clic elige un filtro y deja armado todo el look. Custom deja todo como está."
+            },
+            {
+              "en": "Soft uses Split, Music video uses Prism, Dream uses Ring echo, Crystal uses Fluted and Chaos uses Shards. Styles do not touch Seed, the center, grain or vignette. If you pick another filter by hand, Style goes back to Custom.",
+              "es": "Soft usa Split, Music video usa Prism, Dream usa Ring echo, Crystal usa Fluted y Chaos usa Shards. Los estilos no tocan Seed, el centro, el grano ni la viñeta. Si eliges otro filtro a mano, Style vuelve a Custom."
+            },
+            {
+              "en": "In the panel, Filter and Style now sit side by side, and Mix is under Style. The effect itself did not change: the same values give the same image.",
+              "es": "En el panel, Filter y Style ahora van lado a lado, y Mix queda bajo Style. El efecto no cambió: los mismos valores dan la misma imagen."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Glass 0.4.0 · A new glass",
       "date": "2026-12-25",

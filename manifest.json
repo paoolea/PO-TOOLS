@@ -70,12 +70,12 @@
     {
       "id": "PO_Glass",
       "name": "Glass",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "tier": "patreon",
       "file": "PO_Glass.tox",
       "description_en": "Cut glass in front of the lens: shards, prism, fluted and echoes",
       "description_es": "Vidrio tallado frente al lente: esquirlas, prisma, acanalado y ecos",
-      "sha256": "df91249f3b07677bf952cfca8ffc8eb8d8bc66d530ef1d8c1733382992a77782",
+      "sha256": "76a153050a8c5d804ca2dd5095413eaeacbdfce21bf969a84806e0c48c8b89b6",
       "td_build": "2025.33230",
       "stage": "alpha",
       "min_tier": "Traveler"

@@ -854,8 +854,8 @@
           "es": "Pon PO_Glass al final de la cadena, después de Movie."
         },
         {
-          "en": "Choose a Filter: each one starts from its own look. Click the preview to place the glass, then adjust Shift, Defocus and Mix. The controls change name with the filter, and the ones it does not use are dimmed.",
-          "es": "Elige un Filter: cada uno parte de su propio look. Haz clic en la vista previa para ubicar el vidrio y después ajusta Shift, Defocus y Mix. Los controles cambian de nombre según el filtro, y los que no usa se ven atenuados."
+          "en": "Choose a Filter: each one starts from its own look. Or pick a Style to get a whole look in one click. Click the preview to place the glass, then adjust Shift, Defocus and Mix. The controls change name with the filter, and the ones it does not use are dimmed.",
+          "es": "Elige un Filter: cada uno parte de su propio look. O elige un Style para tener un look completo con un clic. Haz clic en la vista previa para ubicar el vidrio y después ajusta Shift, Defocus y Mix. Los controles cambian de nombre según el filtro, y los que no usa se ven atenuados."
         },
         {
           "en": "Optional: type a name above the preview and press Save to keep your look as a preset.",
@@ -875,6 +875,11 @@
               "name": "Filter",
               "en": "Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo or Motion: the kind of glass. Changing it sets that filter’s starting values.",
               "es": "Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo o Motion: el tipo de vidrio. Al cambiarlo se ponen los valores de partida de ese filtro."
+            },
+            {
+              "name": "Style",
+              "en": "A ready-made look in one click. Soft: Split with gentle side copies. Music video: Prism with mirrored copies and rainbow flares. Dream: Ring echo under a milky veil. Crystal: crisp Fluted glass with bright seams. Chaos: Shards with many cuts and strong color. Each one picks the filter and sets its values, without touching Seed, the center, grain or vignette. Custom changes nothing, and Style goes back to Custom when you pick a filter by hand.",
+              "es": "Un look listo con un clic. Soft: Split con copias suaves a los lados. Music video: Prism con copias en espejo y destellos arcoíris. Dream: Ring echo bajo un velo lechoso. Crystal: vidrio Fluted nítido con uniones brillantes. Chaos: Shards con muchos cortes y color fuerte. Cada uno elige el filtro y pone sus valores, sin tocar Seed, el centro, el grano ni la viñeta. Custom no cambia nada, y Style vuelve a Custom cuando eliges un filtro a mano."
             },
             {
               "name": "Cuts",

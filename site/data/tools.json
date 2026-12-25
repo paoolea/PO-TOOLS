@@ -347,33 +347,40 @@
         "9 glass filters",
         "Click to place",
         "Rainbow dispersion",
-        "Presets"
+        "6 styles"
       ],
       "icons_es": [
         "9 filtros de vidrio",
         "Clic para ubicar",
         "Dispersión arcoíris",
-        "Presets"
+        "6 estilos"
       ],
       "caps_en": [
         "Filters: Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo and Motion. Each one starts from its own look",
         "Click the preview to set the center · the controls change name with the filter, and the ones it does not use are dimmed",
         "Optics: defocus per face, streak, rainbow dispersion and lens fringe, mixed in linear light so highlights open like in a lens",
-        "Soft seams between faces, seam light, rainbow flare, veil, mirror copies and face falloff",
-        "Film grain and vignette built in · presets to save your own looks"
+        "Soft seams between faces, seam light, rainbow flare, veil, mirror copies, face falloff, film grain and vignette",
+        "Styles: Soft, Music video, Dream, Crystal and Chaos set up a whole look in one click · presets to save your own"
       ],
       "caps_es": [
         "Filtros: Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo y Motion. Cada uno parte de su propio look",
         "Clic en la vista previa para el centro · los controles cambian de nombre según el filtro, y los que no usa se ven atenuados",
         "Óptica: fuera de foco por cara, estela, dispersión arcoíris y franja del lente, mezclado en luz lineal para que las luces se abran como en un lente",
-        "Uniones suaves entre caras, luz en las uniones, destello arcoíris, velo, copias en espejo y caída de luz",
-        "Grano de película y viñeta incluidos · presets para guardar tus looks"
+        "Uniones suaves entre caras, luz en las uniones, destello arcoíris, velo, copias en espejo, caída de luz, grano de película y viñeta",
+        "Estilos: Soft, Music video, Dream, Crystal y Chaos arman un look completo con un clic · presets para guardar los tuyos"
       ],
-      "styles": [],
+      "styles": [
+        "Soft",
+        "Music video",
+        "Dream",
+        "Crystal",
+        "Chaos",
+        "Custom"
+      ],
       "controls": [
         [
           "Glass",
-          "Active, Filter, Mix, Cuts, Seed, Rotation, Fan, Cut spread, Center X / Y, Shift, Mirror copies, Seam softness, Face falloff, Veil, Defocus, Clean zone defocus, Streak, Dispersion, Lens fringe, Seam light, Rainbow flare, Grain, Vignette, Quality"
+          "Active, Filter, Style, Mix, Cuts, Seed, Rotation, Fan, Cut spread, Center X / Y, Shift, Mirror copies, Seam softness, Face falloff, Veil, Defocus, Clean zone defocus, Streak, Dispersion, Lens fringe, Seam light, Rainbow flare, Grain, Vignette, Quality"
         ]
       ],
       "before": "v_glass_before",
