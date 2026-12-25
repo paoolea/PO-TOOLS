@@ -41,7 +41,21 @@
       return '<a href="' + PO.href('/tools/' + s + '/') + '" class="' + (s === cur ? 'on' : '') + '">' + PO.esc(x.name.toUpperCase()) + '<small>' + PO.esc(PO.t(x, 'stage')) + '</small></a>';
     }).join('');
   };
-  R.toolRows = function (D) { return D.tools.map(R.toolRow).join(''); };
+  // herramienta que viene pronto (tools.json: soon): la misma fila, sin página propia ni botones
+  R.soonRow = function (t) {
+    return '<article class="trow soon">' +
+      '<div class="info">' +
+        '<div class="num"><b>' + t.num + '</b><span class="vline"></span></div>' +
+        '<h3>' + PO.esc(t.name) + ' <span class="tag soon">' + L('Soon', 'Pronto') + '</span></h3>' +
+        '<p>' + PO.esc(PO.t(t, 'tag')) + ' ' + PO.esc(PO.t(t, 'desc')) + '</p>' +
+        '<div class="stagel mono dim">↳ ' + PO.esc(PO.t(t, 'stage')) + '</div>' +
+        '<div class="more"></div>' +
+      '</div>' +
+      '<div class="media clip"><img class="a" src="' + PO.img(t.img, true) + '" alt="' + PO.esc(t.name + ' · ' + PO.t(t, 'tag')) + '" loading="lazy">' +
+        '<span class="lab"><span class="al">' + L('Soon', 'Pronto') + '</span></span></div>' +
+    '</article>';
+  };
+  R.toolRows = function (D) { return D.tools.map(R.toolRow).join('') + (D.soon || []).map(R.soonRow).join(''); };
   R.tierList = function (D) {
     return D.tools.map(function (t) {
       return '<li><a href="' + PO.href('/tools/' + t.slug + '/') + '">' + PO.esc(t.name) + '</a><span class="' + (t.tier === 'free' ? 'acc' : '') + '" style="' + (t.tier === 'free' ? '' : 'color:var(--lil)') + '">' + (t.tier === 'free' ? 'Free' : PO.esc(R.tierOf(t)) + '+') + '</span></li>';
@@ -256,6 +270,7 @@
       if (t.tier !== 'free' && need[t.id]) t.min_tier = need[t.id];   // el manifiesto manda; si no, vale tools.json
       t.version = ver[t.id] || (t.id === 'PO_Bar' && m ? String(m.release || '').replace(/^v/, '') : '');
     });
+    (d.soon || []).forEach(function (t, i) { t.num = ('0' + (d.tools.length + i + 1)).slice(-2); });   // siguen la numeración
     d.release = m ? m.release : '';
     return d;
   };

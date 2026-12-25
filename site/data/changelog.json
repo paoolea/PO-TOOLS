@@ -33,7 +33,7 @@
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.3.8",
+      "version": "0.4.0",
       "stage": "alpha"
     },
     {
@@ -50,6 +50,44 @@
     }
   ],
   "releases": [
+    {
+      "title": "Glass 0.4.0 · A new glass",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "Glass",
+          "version": "0.4.0",
+          "changes": [
+            {
+              "en": "Glass is new from the ground up: cut glass in front of the lens. Each face shifts the image, throws it out of focus and splits the colors, and the seams melt into each other.",
+              "es": "Glass es nuevo desde cero: vidrio tallado frente al lente. Cada cara corre la imagen, la saca de foco y separa los colores, y las uniones se funden entre sí."
+            },
+            {
+              "en": "Nine filters: Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo and Motion. Each one starts from its own look, and the controls change name with the filter.",
+              "es": "Nueve filtros: Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo y Motion. Cada uno parte de su propio look, y los controles cambian de nombre según el filtro."
+            },
+            {
+              "en": "New controls: defocus per face, streak, lens fringe, seam light, rainbow flare, veil, mirror copies, grain and vignette.",
+              "es": "Controles nuevos: fuera de foco por cara, estela, franja del lente, luz en las uniones, destello arcoíris, velo, copias en espejo, grano y viñeta."
+            },
+            {
+              "en": "Prism is now a three-face prism around a clean center. The old modes Facets, Diopter, Diamond, Blocks, Rings and Tube, the Cut and the Depth TOP are gone. A Glass you already added to a project stays as it is: the update only changes the one you add from now on. Presets and Shots scenes made with the old Glass do not carry over.",
+              "es": "Prism ahora es un prisma de tres caras alrededor de un centro limpio. Los modos antiguos Facets, Diopter, Diamond, Blocks, Rings y Tube, el Cut y el Depth TOP ya no están. Un Glass que ya agregaste a un proyecto queda como está: la actualización solo cambia el que agregues desde ahora. Los presets y las escenas de Shots hechos con el Glass antiguo no se traspasan."
+            }
+          ]
+        },
+        {
+          "name": "Coming soon",
+          "version": "",
+          "changes": [
+            {
+              "en": "Patterns: a collage tool that cuts the image into strips, rings, hexagons and mirror mosaics. It shows as Coming soon in the installer and on the web.",
+              "es": "Patterns: una herramienta de collage que corta la imagen en franjas, anillos, hexágonos y mosaicos de espejos. Aparece como Pronto en el instalador y en la web."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Presets in every tool · PO Tools 0.1.16",
       "date": "2026-12-25",

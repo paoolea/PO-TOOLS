@@ -834,16 +834,17 @@
       "tier": "patreon",
       "op": "PO_Glass",
       "how": {
-        "en": "A glass filter in front of the lens, made in a single GLSL pass. The image is copied and bent through the shape you choose. Each copy can carry RGB dispersion, blur and falloff, and the glass edges catch light. With a Depth TOP, far objects bend more than near ones. With Active off or Mix at 0 the image passes straight through and costs nothing.",
-        "es": "Un filtro de vidrio delante del lente, hecho en una sola pasada GLSL. La imagen se copia y se dobla a través de la forma que elijas. Cada copia puede llevar dispersión RGB, desenfoque y caída, y los bordes del vidrio atrapan luz. Con un Depth TOP, lo lejano se dobla más que lo cercano. Con Active apagado o Mix en 0, la imagen pasa directo y no cuesta nada."
+        "en": "A piece of cut glass in front of the lens, made in a single GLSL pass. Straight cuts divide the frame into faces. Each face shifts the image like a wedge of glass, throws it out of focus and splits the colors along its shift; where two faces meet, their copies melt into each other. Everything is mixed in linear light, so highlights open up like in a real lens. With Active off or Mix at 0 the image passes straight through and costs nothing.",
+        "es": "Un vidrio tallado delante del lente, hecho en una sola pasada GLSL. Unos cortes rectos dividen el cuadro en caras. Cada cara corre la imagen como una cuña de vidrio, la saca de foco y separa los colores a lo largo de su desvío; donde dos caras se juntan, sus copias se funden. Todo se mezcla en luz lineal, así las luces se abren como en un lente real. Con Active apagado o Mix en 0, la imagen pasa directo y no cuesta nada."
       },
       "flow": [
         "Input",
-        "Glass shape",
-        "Copies + dispersion",
-        "Frost + highlights",
-        "Edge light",
-        "Cut",
+        "Filter shape",
+        "Shift per face",
+        "Defocus + streak",
+        "Dispersion",
+        "Seams + light",
+        "Grain + vignette",
         "Mix",
         "out"
       ],
@@ -853,12 +854,12 @@
           "es": "Pon PO_Glass al final de la cadena, después de Movie."
         },
         {
-          "en": "Choose a Mode, click the preview to place the glass, then adjust Copies, Spread and Mix. Controls that don't affect the mode are dimmed.",
-          "es": "Elige un Mode, haz clic en la vista previa para ubicar el vidrio y después ajusta Copies, Spread y Mix. Los controles que no afectan al modo se ven atenuados."
+          "en": "Choose a Filter: each one starts from its own look. Click the preview to place the glass, then adjust Shift, Defocus and Mix. The controls change name with the filter, and the ones it does not use are dimmed.",
+          "es": "Elige un Filter: cada uno parte de su propio look. Haz clic en la vista previa para ubicar el vidrio y después ajusta Shift, Defocus y Mix. Los controles cambian de nombre según el filtro, y los que no usa se ven atenuados."
         },
         {
-          "en": "Optional: in Advanced, set a Depth TOP and raise Depth amount so the bend changes with distance.",
-          "es": "Opcional: en Advanced, elige un Depth TOP y sube Depth amount para que la curvatura cambie con la distancia."
+          "en": "Optional: type a name above the preview and press Save to keep your look as a preset.",
+          "es": "Opcional: escribe un nombre arriba de la vista previa y presiona Save para guardar tu look como preset."
         }
       ],
       "pages": [
@@ -871,34 +872,29 @@
               "es": "Encendido / apagado, y cuánto vidrio se mezcla sobre la imagen original."
             },
             {
-              "name": "Mode",
-              "en": "Prism, Split, Fluted, Facets, Diopter, Diamond, Blocks, Rings or Tube: the shape of the glass.",
-              "es": "Prism, Split, Fluted, Facets, Diopter, Diamond, Blocks, Rings o Tube: la forma del vidrio."
+              "name": "Filter",
+              "en": "Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo or Motion: the kind of glass. Changing it sets that filter’s starting values.",
+              "es": "Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo o Motion: el tipo de vidrio. Al cambiarlo se ponen los valores de partida de ese filtro."
             },
             {
-              "name": "Prism shape",
-              "en": "Radial, Linear or Grid: how the faces of the prism are arranged.",
-              "es": "Radial, Linear o Grid: cómo se ordenan las caras del prisma."
+              "name": "Cuts",
+              "en": "How many cuts divide the glass. It becomes Bands in Linear, Copies in Split and Echoes in Ring echo.",
+              "es": "Cuántos cortes dividen el vidrio. Pasa a ser Bands en Linear, Copies en Split y Echoes en Ring echo."
             },
             {
-              "name": "Copies · Spread",
-              "en": "How many copies of the image and how far apart they are.",
-              "es": "Cuántas copias de la imagen y qué tan separadas."
+              "name": "Seed",
+              "en": "Each number is a different piece of glass.",
+              "es": "Cada número es un vidrio distinto."
             },
             {
-              "name": "Rotation · Zoom",
-              "en": "Rotates and scales the glass pattern.",
-              "es": "Gira y escala el patrón del vidrio."
+              "name": "Rotation · Fan",
+              "en": "Angle of the glass, and how free the cuts are: 0 = all parallel, 1 = each at its own angle. In Motion, Rotation is the direction of the sweep; in Ring echo, Fan becomes Twist.",
+              "es": "Ángulo del vidrio, y qué tan libres son los cortes: 0 = todos paralelos, 1 = cada uno con su ángulo. En Motion, Rotation es la dirección del barrido; en Ring echo, Fan pasa a ser Twist."
             },
             {
-              "name": "Strip / cell size",
-              "en": "Width of the strips (Fluted), size of the cells (Facets, Diamond, Blocks) or of the rings.",
-              "es": "Ancho de las franjas (Fluted), tamaño de las celdas (Facets, Diamond, Blocks) o de los anillos."
-            },
-            {
-              "name": "Tube: hole size",
-              "en": "Size of the clear center in Tube mode.",
-              "es": "Tamaño del centro nítido en el modo Tube."
+              "name": "Cut spread",
+              "en": "How far from the center the cuts fall. Depending on the filter it is the size of the clean zone, the spacing, the cut position or the rib width.",
+              "es": "Qué tan lejos del centro caen los cortes. Según el filtro es el tamaño de la zona limpia, la separación, la posición del corte o el ancho de la varilla."
             },
             {
               "name": "Center X · Center Y",
@@ -906,108 +902,108 @@
               "es": "Centro del efecto. También puedes hacer clic en la vista previa."
             },
             {
-              "name": "Cut · position · angle · softness",
-              "en": "Keeps part of the image clean and the rest behind glass. Works in every mode.",
-              "es": "Deja una parte de la imagen limpia y el resto detrás del vidrio. Sirve en todos los modos."
+              "name": "Shift",
+              "en": "How far each face moves the image: this is what makes the copies. Echo step in Ring echo, Spread in Split, Refraction in Fluted.",
+              "es": "Cuánto mueve la imagen cada cara: de aquí salen las copias. Echo step en Ring echo, Spread en Split, Refraction en Fluted."
             },
             {
-              "name": "Dispersion",
-              "en": "Splits red, green and blue on the bends, like real glass.",
-              "es": "Separa rojo, verde y azul en las curvas, como un vidrio real."
+              "name": "Mirror copies",
+              "en": "The copies come out mirrored, like inside a real prism.",
+              "es": "Las copias salen reflejadas, como dentro de un prisma real."
             },
             {
-              "name": "Copy blur · Copy falloff",
-              "en": "Blur on the copies, and how much weaker each copy gets.",
-              "es": "Desenfoque de las copias, y cuánto se debilita cada una."
+              "name": "Seam softness",
+              "en": "How softly neighbouring faces melt into each other.",
+              "es": "Qué tan suave se funden las caras vecinas."
             },
             {
-              "name": "Frost · Highlights",
-              "en": "Frosted glass blur, and small sparkles on the glass.",
-              "es": "Desenfoque de vidrio esmerilado, y pequeños brillos sobre el vidrio."
+              "name": "Face falloff · Veil",
+              "en": "Some faces come out darker, and a milky veil over everything that is not the clean zone.",
+              "es": "Algunas caras salen más oscuras, y un velo lechoso sobre todo lo que no es la zona limpia."
             },
             {
-              "name": "Edge light",
-              "en": "Bright lines on the edges of the glass.",
-              "es": "Líneas brillantes en los bordes del vidrio."
+              "name": "Defocus · Clean zone defocus",
+              "en": "Throws the faces out of focus. With Clean zone defocus at 0 the clean zone stays sharp.",
+              "es": "Saca de foco las caras. Con Clean zone defocus en 0 la zona limpia queda nítida."
             },
             {
-              "name": "Imperfection",
-              "en": "Small irregularities, so the glass doesn't look perfect.",
-              "es": "Pequeñas irregularidades, para que el vidrio no se vea perfecto."
+              "name": "Streak",
+              "en": "Each face stretches the light along its shift. In Motion it is the length of the sweep.",
+              "es": "Cada cara estira la luz a lo largo de su desvío. En Motion es el largo del barrido."
             },
             {
-              "name": "Depth amount",
-              "en": "How much the Depth TOP changes the bend (far bends more).",
-              "es": "Cuánto cambia la curvatura el Depth TOP (lo lejano se dobla más)."
+              "name": "Dispersion · Lens fringe",
+              "en": "Splits the colors like a prism, and adds color fringes that grow toward the edges of the image.",
+              "es": "Separa los colores como un prisma, y suma franjas de color que crecen hacia los bordes de la imagen."
+            },
+            {
+              "name": "Seam light · Rainbow flare",
+              "en": "Light caught by the edges of the glass, and stretches of the edge that open the light into a rainbow.",
+              "es": "Luz que atrapan los bordes del vidrio, y tramos del borde que abren la luz en arcoíris."
+            },
+            {
+              "name": "Grain · Vignette",
+              "en": "Film grain and darker corners. Set them to 0 if Lens FX or Movie already do it.",
+              "es": "Grano de película y esquinas más oscuras. Ponlos en 0 si Lens FX o Movie ya lo hacen."
             },
             {
               "name": "Quality",
-              "en": "Fast, Medium or High: 1, 4 or 8 samples.",
-              "es": "Fast, Medium o High: 1, 4 u 8 muestras."
+              "en": "Fast, Medium or High: 12, 20 or 36 samples per face.",
+              "es": "Fast, Medium o High: 12, 20 o 36 muestras por cara."
             },
             {
               "name": "Reset values",
-              "en": "Back to the defaults.",
-              "es": "Vuelve a los valores iniciales."
-            }
-          ]
-        },
-        {
-          "page": "Advanced",
-          "pars": [
-            {
-              "name": "Depth TOP",
-              "en": "A depth image (for example from your Render TOP) for depth-aware glass.",
-              "es": "Una imagen de profundidad (por ejemplo de tu Render TOP) para un vidrio que usa la profundidad."
+              "en": "Back to the defaults. It does not turn the tool off.",
+              "es": "Vuelve a los valores iniciales. No apaga la herramienta."
             }
           ]
         }
       ],
       "styles": [
         {
+          "name": "Shards",
+          "en": "Random straight cuts, like a broken piece of glass. Seed changes the piece.",
+          "es": "Cortes rectos al azar, como un vidrio roto. Seed cambia el vidrio."
+        },
+        {
           "name": "Prism",
-          "en": "Each face of the glass shows the image shifted, with soft rainbow edges. Shapes: radial, linear or grid.",
-          "es": "Cada cara del vidrio muestra la imagen corrida, con bordes suaves de arcoíris. Formas: radial, lineal o grilla."
+          "en": "A prism: three faces around a clean center, with mirrored copies and rainbow flares.",
+          "es": "Un prisma: tres caras alrededor de un centro limpio, con copias en espejo y destellos arcoíris."
+        },
+        {
+          "name": "Linear",
+          "en": "Parallel cuts: the image echoes to one side.",
+          "es": "Cortes paralelos: la imagen hace eco hacia un lado."
         },
         {
           "name": "Split",
-          "en": "The image split into shifted parts.",
-          "es": "La imagen dividida en partes desplazadas."
+          "en": "Parallel strips: the center stays clean and each strip repeats the image a little further.",
+          "es": "Franjas paralelas: el centro queda limpio y cada franja repite la imagen un poco más corrida."
         },
         {
           "name": "Fluted",
-          "en": "Reeded glass: parallel strips that each bend the image.",
-          "es": "Vidrio acanalado: franjas paralelas que doblan la imagen cada una."
+          "en": "Reeded glass: glass rods side by side that each squeeze what is behind them.",
+          "es": "Vidrio acanalado: varillas de vidrio una al lado de la otra que comprimen lo que tienen detrás."
         },
         {
-          "name": "Facets",
-          "en": "Cells like a cut crystal.",
-          "es": "Celdas como un cristal tallado."
+          "name": "Half",
+          "en": "One cut: half the frame clean, half behind glass.",
+          "es": "Un corte: la mitad del cuadro limpia, la otra detrás del vidrio."
         },
         {
-          "name": "Diopter",
-          "en": "A split-diopter lens: part of the frame looks through a different lens.",
-          "es": "Un lente split-diopter: una parte del cuadro se ve a través de otro lente."
+          "name": "Center strip",
+          "en": "Two cuts: a clean strip in the middle, glass on both sides.",
+          "es": "Dos cortes: una franja limpia al medio, vidrio a los dos lados."
         },
         {
-          "name": "Diamond",
-          "en": "Embossed glass made of small pyramids with highlights (rotate 45 for diamonds).",
-          "es": "Vidrio en relieve de pequeñas pirámides con brillos (rota 45 para rombos)."
+          "name": "Ring echo",
+          "en": "A sharp center and, around it, larger and fainter ghost copies of the image.",
+          "es": "Un centro nítido y, alrededor, copias fantasma de la imagen, más grandes y más tenues."
         },
         {
-          "name": "Blocks",
-          "en": "Each block is a small lens. Add Frost for a frosted block look.",
-          "es": "Cada bloque es un pequeño lente. Súmale Frost para bloques esmerilados."
-        },
-        {
-          "name": "Rings",
-          "en": "Concentric rings, each with the image shifted.",
-          "es": "Anillos concéntricos, cada uno con la imagen corrida."
-        },
-        {
-          "name": "Tube",
-          "en": "Looking through a thick glass tube: sharp center, a wall that turns the image with rainbow edges, blurred outside.",
-          "es": "Mirar por un tubo de vidrio grueso: centro nítido, una pared que gira la imagen con arcoíris, afuera desenfocado."
+          "name": "Motion",
+          "en": "A clean round zone, and outside it the image swept in one direction, like a long exposure.",
+          "es": "Una zona redonda limpia, y afuera la imagen barrida en una dirección, como una exposición larga."
         }
       ],
       "tips": [
@@ -1020,14 +1016,22 @@
           "es": "Anima Rotation o Center para videoclips."
         },
         {
+          "en": "Ring echo reads best when there is air around the subject.",
+          "es": "Ring echo se lee mejor cuando hay aire alrededor del sujeto."
+        },
+        {
           "en": "Use Fast while you design and High for the final render.",
           "es": "Usa Fast mientras diseñas y High para el render final."
         }
       ],
       "issues": [
         {
-          "en": "Depth amount does nothing: set a Depth TOP in Advanced.",
-          "es": "Depth amount no hace nada: elige un Depth TOP en Advanced."
+          "en": "Double grain or vignette: Glass has its own. Set Grain and Vignette to 0 here, or turn them off in Lens FX or Movie.",
+          "es": "Grano o viñeta doble: Glass trae los suyos. Pon Grain y Vignette en 0 aquí, o apágalos en Lens FX o Movie."
+        },
+        {
+          "en": "Most of the old modes are gone: Glass 0.4 is a new glass with new controls. Presets and Shots scenes made with Glass 0.3 do not carry over.",
+          "es": "Casi todos los modos antiguos ya no están: Glass 0.4 es un vidrio nuevo con controles nuevos. Los presets y las escenas de Shots hechos con Glass 0.3 no se traspasan."
         }
       ]
     },

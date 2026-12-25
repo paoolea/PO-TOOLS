@@ -335,69 +335,65 @@
       "stage_es": "Último paso",
       "tag_en": "Look at your scene through glass.",
       "tag_es": "Mira tu escena a través de un vidrio.",
-      "desc_en": "Prisms, fluted glass, diamond, blocks, rings and a glass tube with real optics: RGB dispersion, frost, highlights, light on the edges and small imperfections. Click the preview to place the glass. Perfect for music videos and dreamy shots.",
-      "desc_es": "Prismas, vidrio acanalado, diamante, bloques, anillos y un tubo de vidrio con óptica real: dispersión RGB, esmerilado, brillos, luz en los bordes y pequeñas imperfecciones. Haz clic en la vista previa para ubicar el vidrio. Ideal para videoclips y planos de ensueño.",
+      "desc_en": "Cut glass in front of the lens: shards, a prism, split and fluted glass, ghost echoes and a motion sweep. Each face shifts the image, throws it out of focus and splits the colors, and the seams melt into each other. Click the preview to place the glass. Perfect for music videos and dreamy shots.",
+      "desc_es": "Vidrio tallado frente al lente: esquirlas, un prisma, vidrio dividido y acanalado, ecos fantasma y un barrido de movimiento. Cada cara corre la imagen, la saca de foco y separa los colores, y las uniones se funden entre sí. Haz clic en la vista previa para ubicar el vidrio. Ideal para videoclips y planos de ensueño.",
       "icons": [
         "prism",
         "focus",
         "color",
-        "depth"
+        "styles"
       ],
       "icons_en": [
-        "9 glass modes",
+        "9 glass filters",
         "Click to place",
-        "RGB dispersion",
-        "Depth aware"
+        "Rainbow dispersion",
+        "Presets"
       ],
       "icons_es": [
-        "9 tipos de vidrio",
+        "9 filtros de vidrio",
         "Clic para ubicar",
-        "Dispersión RGB",
-        "Usa profundidad"
+        "Dispersión arcoíris",
+        "Presets"
       ],
       "caps_en": [
-        "Modes: Prism (radial, linear, grid), Split, Fluted, Facets, Diopter, Diamond, Blocks, Rings and Tube",
-        "Click the preview to set the center · controls that don't affect the mode are dimmed",
-        "Cut: keep half of the image clean, with position, angle and softness",
-        "Dispersion, copy blur, frost, highlights, falloff, edge light and imperfection",
-        "Optional depth TOP so near and far objects bend differently"
+        "Filters: Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo and Motion. Each one starts from its own look",
+        "Click the preview to set the center · the controls change name with the filter, and the ones it does not use are dimmed",
+        "Optics: defocus per face, streak, rainbow dispersion and lens fringe, mixed in linear light so highlights open like in a lens",
+        "Soft seams between faces, seam light, rainbow flare, veil, mirror copies and face falloff",
+        "Film grain and vignette built in · presets to save your own looks"
       ],
       "caps_es": [
-        "Modos: Prisma (radial, lineal, grilla), Split, Acanalado, Facetas, Dioptría, Diamante, Bloques, Anillos y Tubo",
-        "Clic en la vista previa para el centro · los controles que no afectan al modo se ven atenuados",
-        "Corte: deja la mitad de la imagen limpia, con posición, ángulo y suavidad",
-        "Dispersión, blur de copias, esmerilado, brillos, caída, luz de borde e imperfección",
-        "Depth TOP opcional para que lo cercano y lo lejano se doblen distinto"
+        "Filtros: Shards, Prism, Linear, Split, Fluted, Half, Center strip, Ring echo y Motion. Cada uno parte de su propio look",
+        "Clic en la vista previa para el centro · los controles cambian de nombre según el filtro, y los que no usa se ven atenuados",
+        "Óptica: fuera de foco por cara, estela, dispersión arcoíris y franja del lente, mezclado en luz lineal para que las luces se abran como en un lente",
+        "Uniones suaves entre caras, luz en las uniones, destello arcoíris, velo, copias en espejo y caída de luz",
+        "Grano de película y viñeta incluidos · presets para guardar tus looks"
       ],
       "styles": [],
       "controls": [
         [
           "Glass",
-          "Active, Mode, Mix, Prism shape, Copies, Spread, Rotation, Zoom, Strip / cell size, Tube: hole size, Center X / Y, Cut, Cut position, Cut angle, Cut softness, Dispersion, Copy blur, Frost, Highlights, Copy falloff, Edge light, Imperfection, Depth amount, Quality"
-        ],
-        [
-          "Advanced",
-          "Depth TOP"
+          "Active, Filter, Mix, Cuts, Seed, Rotation, Fan, Cut spread, Center X / Y, Shift, Mirror copies, Seam softness, Face falloff, Veil, Defocus, Clean zone defocus, Streak, Dispersion, Lens fringe, Seam light, Rainbow flare, Grain, Vignette, Quality"
         ]
       ],
       "before": "v_particles",
-      "after": "v_glass_fluted",
+      "after": "v_glass_prism",
       "gallery": [
+        [
+          "v_glass_prism",
+          "Prism"
+        ],
+        [
+          "v_glass_shards",
+          "Shards"
+        ],
         [
           "v_glass_fluted",
           "Fluted"
         ],
         [
-          "v_glass_split",
-          "Split"
-        ],
-        [
-          "v_glass_facets",
-          "Facets"
-        ],
-        [
-          "v_glass_diopter",
-          "Diopter"
+          "v_glass_ring",
+          "Ring echo"
         ]
       ],
       "ui": "ui_glass",
@@ -674,5 +670,19 @@
     "id": "P3KD2_67hng",
     "install": 271,
     "hub": 1606
-  }
+  },
+  "soon": [
+    {
+      "id": "PO_Patterns",
+      "name": "Patterns",
+      "slug": "patterns",
+      "img": "v_patterns",
+      "tag_en": "Cut your image into pieces.",
+      "tag_es": "Corta tu imagen en piezas.",
+      "desc_en": "A collage tool: strips, rings, grids, diamonds, hexagons, mirror mosaics and chevrons. Each piece shows the image shifted, zoomed, turned or mirrored, or a second image you connect. In the works.",
+      "desc_es": "Una herramienta de collage: franjas, anillos, grillas, rombos, hexágonos, mosaicos de espejos y chevrones. Cada pieza muestra la imagen corrida, con zoom, girada o en espejo, o una segunda imagen que conectes. En desarrollo.",
+      "stage_en": "Coming soon",
+      "stage_es": "Pronto"
+    }
+  ]
 }

@@ -70,12 +70,12 @@
     {
       "id": "PO_Glass",
       "name": "Glass",
-      "version": "0.3.8",
+      "version": "0.4.0",
       "tier": "patreon",
       "file": "PO_Glass.tox",
-      "description_en": "Glass refraction: shape, optics and depth",
-      "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "7d4c376c240fc9f95cd63d022bc3e50a244fc15aa8ae64936c3b23d456273cba",
+      "description_en": "Cut glass in front of the lens: shards, prism, fluted and echoes",
+      "description_es": "Vidrio tallado frente al lente: esquirlas, prisma, acanalado y ecos",
+      "sha256": "df91249f3b07677bf952cfca8ffc8eb8d8bc66d530ef1d8c1733382992a77782",
       "td_build": "2025.33230",
       "stage": "alpha",
       "min_tier": "Traveler"
@@ -106,6 +106,15 @@
       "stage": "beta",
       "min_tier": "Adventurer",
       "min_cents": 1700
+    }
+  ],
+  "soon": [
+    {
+      "id": "PO_Patterns",
+      "name": "Patterns",
+      "tier": "",
+      "description_en": "Cut the image into pieces: strips, rings, hexagons and mirror mosaics",
+      "description_es": "Corta la imagen en piezas: franjas, anillos, hexágonos y mosaicos de espejos"
     }
   ]
 }

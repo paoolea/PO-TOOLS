@@ -50,6 +50,7 @@ Conéctalas en este orden después de tu Render TOP: **Render TOP → DOF → Le
 | 06 | **[Palette](https://tools.paoolea.com/tools/palette/)** | Extract a color palette from any image (HEX, PNG, ASE, JSON) | Extrae la paleta de cualquier imagen (HEX, PNG, ASE, JSON) | Free |
 | 07 | **[Shots](https://tools.paoolea.com/tools/shots/)** | Camera shots, cues, timeline and scenes | Planos de cámara, cues, línea de tiempo y escenas | Patreon |
 | 08 | **[PO Bar](https://tools.paoolea.com/tools/po-bar/)** | All your PO tools one click away, in TouchDesigner's top bar | Todas tus herramientas PO a un clic, en la barra superior de TD | Free |
+| 09 | **Patterns** | Cut your image into pieces: strips, rings, hexagons and mirror mosaics | Corta tu imagen en piezas: franjas, anillos, hexágonos y mosaicos de espejos | Soon · Pronto |
 | · | **Hub** | Every tool in one window (comes inside PO Tools) | Todas las herramientas en una ventana (viene en PO Tools) | Free |
 
 Patreon tools are for members from the **Traveler** tier up (Shots from **Adventurer**) and are not in this repository: install them from the installer with **Sign in with Patreon**.

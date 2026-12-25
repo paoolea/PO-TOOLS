@@ -200,7 +200,9 @@ section { position: relative; }
 .trow .vline { position: absolute; left: clamp(26px, 3.4vw, 52px); top: 20%; bottom: -1px; width: 1px; background: var(--line2); }
 .trow h3 { font: 300 clamp(36px, 4.2vw, 64px)/1 var(--disp); letter-spacing: -.04em; margin: 26px 0 14px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
 .trow .tag { font: 500 10px var(--mono); padding: 4px 8px; border-radius: 4px; letter-spacing: .06em; border: 1px solid currentColor; text-transform: uppercase; }
-.tag.free { color: var(--acc); } .tag.patreon { color: var(--lil); }
+.tag.free { color: var(--acc); } .tag.patreon { color: var(--lil); } .tag.soon { color: #a0a09c; }
+.trow.soon .num b { opacity: .38; }
+.trow.soon .media:hover img { transform: none; }
 .trow p { color: #c4c4c1; max-width: 460px; }
 .trow .stagel { margin-top: 12px; }
 .trow .icons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }

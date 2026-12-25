@@ -36,6 +36,7 @@ PO.loadData = function () {
       t.num = ('0' + (i + 1)).slice(-2);
       t.version = ver[t.id] || (t.id === 'PO_Bar' && m ? String(m.release || '').replace(/^v/, '') : '');
     });
+    (d.soon || []).forEach(function (t, i) { t.num = ('0' + (d.tools.length + i + 1)).slice(-2); });   // las que vienen pronto siguen la numeración
     d.release = m ? m.release : '';
     return d;
   });
