@@ -3,7 +3,7 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "stage": "beta"
     },
     {
@@ -50,6 +50,26 @@
     }
   ],
   "releases": [
+    {
+      "title": "PO Tools 0.1.15 · Smoother Hub",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "PO Tools (PO Bar + Hub + installer)",
+          "version": "0.1.15",
+          "changes": [
+            {
+              "en": "Hub: switching between tools is now instant. Before, every click on a tab rearranged all the tools at once and the computer froze for a moment.",
+              "es": "Hub: cambiar de una herramienta a otra ahora es instantáneo. Antes, cada clic en una pestaña reacomodaba todas las herramientas a la vez y el computador se congelaba un momento."
+            },
+            {
+              "en": "Hub: opening the window and resizing it are lighter too.",
+              "es": "Hub: abrir la ventana y cambiarle el tamaño también es más liviano."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Glass 0.3.7 · DOF 0.3.7 · Movie 0.2.7 · Particles 0.1.8",
       "date": "2026-12-25",
