@@ -28,7 +28,16 @@ YOU CANNOT
   - Remove this license or present the tool as your own work.
 
 Each person or studio needs its own copy obtained directly from Pao Olea.
-The tool is provided "as is", without warranty of any kind.
+
+NO WARRANTY
+The tool is provided "as is", without warranty of any kind, express or implied.
+Pao Olea is not liable for any damage, data loss, lost income or other problem
+caused by using the tool or by not being able to use it.
+
+QUESTIONS AND PERMISSIONS
+Questions about what is allowed, or permission for something this license does
+not cover (redistribution, packs, studio or school licenses): write to Pao Olea
+at https://paoolea.com or by message at https://www.patreon.com/pao_olea
 
 =============================  LICENCIA (ES)  ==============================
 
@@ -58,7 +67,16 @@ NO PUEDES
   - Quitar esta licencia ni presentar la herramienta como trabajo propio.
 
 Cada persona o estudio necesita su propia copia obtenida directamente de Pao Olea.
-La herramienta se entrega "tal cual", sin garantías de ningún tipo.
+
+SIN GARANTÍA
+La herramienta se entrega "tal cual", sin garantías de ningún tipo, expresas o
+implícitas. Pao Olea no responde por daños, pérdida de datos, pérdida de ingresos
+u otros problemas causados por usar la herramienta o por no poder usarla.
+
+DUDAS Y PERMISOS
+Dudas sobre lo que está permitido, o permiso para algo que esta licencia no
+cubre (redistribución, packs, licencias para estudios o escuelas): escribe a
+Pao Olea en https://paoolea.com o por mensaje en https://www.patreon.com/pao_olea
 
 ==========================  THIRD-PARTY NOTICES  ===========================
 ========================  AVISOS DE TERCEROS  ==============================

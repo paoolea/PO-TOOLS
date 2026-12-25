@@ -2,14 +2,14 @@
   "name": "PO Tools",
   "author": "Pao Olea",
   "updated": "2026-12-25",
-  "release": "v0.1.15",
+  "release": "v0.1.16",
   "base": {
     "id": "PO_Tools",
     "name": "PO Tools",
-    "version": "0.1.15",
+    "version": "0.1.16",
     "file": "PO_Tools.tox",
     "url": "PO_Tools.tox",
-    "sha256": "22b82aa301c72a95caf94ccd42176f45be7fa35e9fc11766c1def1e137e3460c",
+    "sha256": "f36063b46ddd9b8101cd0fa7d84425613c8ca5dc0cd57a84afb398bd113cafab",
     "description_en": "Base: PO Bar, Hub and installer",
     "description_es": "Base: PO Bar, Hub e instalador",
     "stage": "beta"
@@ -18,12 +18,12 @@
     {
       "id": "PO_Particles_POP",
       "name": "Particles",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "tier": "free",
       "file": "PO_Particles_POP.tox",
       "description_en": "POP particles for your creature",
       "description_es": "Partículas POP para tu criatura",
-      "sha256": "95d322c55b39f000776a3efc2d6e0cb2eeba7b45c2ff8e9b23b655e824ec1e68",
+      "sha256": "4caacd1718ae7692672cd5b5d0e6fe64de1f576d7aeb67374bdb6e0526716ebe",
       "td_build": "2025.33230",
       "url": "tools/PO_Particles_POP.tox",
       "stage": "beta"
@@ -31,12 +31,12 @@
     {
       "id": "PO_DOF",
       "name": "DOF",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "tier": "patreon",
       "file": "PO_DOF.tox",
       "description_en": "Depth of field with bokeh",
       "description_es": "Profundidad de campo con bokeh",
-      "sha256": "f06e641fc3fb3b9da9613c79efb4a3f264bd891af64cc49745f8147dfe56b218",
+      "sha256": "c61d998961ace01293fc61e443d20c98ca801e087fb8696a0faf832ddbb2d23e",
       "td_build": "2025.33230",
       "stage": "beta",
       "min_tier": "Traveler"
@@ -44,12 +44,12 @@
     {
       "id": "PO_LensFX",
       "name": "Lens FX",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "tier": "free",
       "file": "PO_LensFX.tox",
       "description_en": "Bloom, flares, vignette and grain",
       "description_es": "Bloom, destellos, viñeta y grano",
-      "sha256": "1bd9f84a5c4fed5e7cf79d01fd0f359ac64ee70deddcf2133fc5fc665d50e89d",
+      "sha256": "b4669feb172d64254842ea3777f873bc233a248f9c9d57bd0a2af83a557036cc",
       "td_build": "2025.33230",
       "url": "tools/PO_LensFX.tox",
       "stage": "beta"
@@ -57,12 +57,12 @@
     {
       "id": "PO_Movie",
       "name": "Movie",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "tier": "patreon",
       "file": "PO_Movie.tox",
       "description_en": "Film look: grade, halation, lens and frame",
       "description_es": "Look de cine: color, halación, lente y formato",
-      "sha256": "b488889cd4b73e8a555b72fb08ae19be360a9cf021309fbcb256bf00891cd19c",
+      "sha256": "7536590a93aa532c02ecd2441fbec618ece254d21cdc883e551057eabe0dce8e",
       "td_build": "2025.33230",
       "stage": "beta",
       "min_tier": "Traveler"
@@ -70,12 +70,12 @@
     {
       "id": "PO_Glass",
       "name": "Glass",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "tier": "patreon",
       "file": "PO_Glass.tox",
       "description_en": "Glass refraction: shape, optics and depth",
       "description_es": "Refracción tipo vidrio: forma, óptica y profundidad",
-      "sha256": "c91fb31c56d6fed54d65d8b9c74c03eb0ffc8c58cbc465940e6ff30474499047",
+      "sha256": "7d4c376c240fc9f95cd63d022bc3e50a244fc15aa8ae64936c3b23d456273cba",
       "td_build": "2025.33230",
       "stage": "alpha",
       "min_tier": "Traveler"
@@ -83,12 +83,12 @@
     {
       "id": "PO_Palette",
       "name": "Palette",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "tier": "free",
       "file": "PO_Palette.tox",
       "description_en": "Extract a color palette from an image",
       "description_es": "Extrae la paleta de colores de una imagen",
-      "sha256": "f41eed4d3ddedaf2d6661158a4a1660932bfdc1cefd9408c3f9d946def35ff5e",
+      "sha256": "42804b247254209de45390c250a12e45a0064ff3eacea8fe625e64fa14fce08a",
       "td_build": "2025.33230",
       "url": "tools/PO_Palette.tox",
       "stage": "beta"

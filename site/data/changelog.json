@@ -3,43 +3,43 @@
     {
       "slug": "po-tools",
       "name": "PO Tools (PO Bar + Hub + installer)",
-      "version": "0.1.15",
+      "version": "0.1.16",
       "stage": "beta"
     },
     {
       "slug": "particles",
       "name": "Particles",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "stage": "beta"
     },
     {
       "slug": "dof",
       "name": "DOF",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "stage": "beta"
     },
     {
       "slug": "lens-fx",
       "name": "Lens FX",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "stage": "beta"
     },
     {
       "slug": "movie",
       "name": "Movie",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "stage": "beta"
     },
     {
       "slug": "glass",
       "name": "Glass",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "stage": "alpha"
     },
     {
       "slug": "palette",
       "name": "Palette",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "stage": "beta"
     },
     {
@@ -50,6 +50,114 @@
     }
   ],
   "releases": [
+    {
+      "title": "Presets in every tool · PO Tools 0.1.16",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "Presets",
+          "version": "",
+          "changes": [
+            {
+              "en": "New in DOF, Glass, Movie, Lens FX, Particles and Palette: type a name and press Save to keep the look you have now. The arrows go through your presets, and the v button opens the list to pick one.",
+              "es": "Nuevo en DOF, Glass, Movie, Lens FX, Particles y Palette: escribe un nombre y presiona Save para guardar el look que tienes. Las flechas recorren tus presets y el botón v abre la lista para elegir uno."
+            },
+            {
+              "en": "Presets live in a folder on your computer (PO_Tools/presets, next to your PO Tools library), one small file each. They work in all your projects, stay when you update a tool, and you can share one by copying its file.",
+              "es": "Los presets quedan en una carpeta de tu computador (PO_Tools/presets, junto a tu librería PO Tools), un archivo pequeño por cada uno. Sirven en todos tus proyectos, no se pierden al actualizar una herramienta y puedes compartir uno copiando su archivo."
+            },
+            {
+              "en": "Loading a preset does not turn the tool on or off. Delete asks twice and moves the file to a _removed folder, so nothing is lost by mistake.",
+              "es": "Cargar un preset no enciende ni apaga la herramienta. Delete pide dos clics y mueve el archivo a una carpeta _removed, así no se pierde nada por error."
+            },
+            {
+              "en": "Presets cost nothing while you work: they only act when you click. Shots keeps its own scenes and has no presets.",
+              "es": "Los presets no cuestan nada mientras trabajas: solo actúan cuando haces clic. Shots guarda sus propias escenas y no lleva presets."
+            }
+          ]
+        },
+        {
+          "name": "PO Tools (PO Bar + Hub + installer)",
+          "version": "0.1.16",
+          "changes": [
+            {
+              "en": "Hub: the tabs always keep the same order, with Shots first.",
+              "es": "Hub: las pestañas siempre van en el mismo orden, con Shots primero."
+            }
+          ]
+        },
+        {
+          "name": "DOF",
+          "version": "0.3.8",
+          "changes": [
+            {
+              "en": "Presets: save your own looks, pick them from a list and delete them, right above the preview.",
+              "es": "Presets: guarda tus propios looks, elígelos de una lista y bórralos, justo arriba de la vista previa."
+            }
+          ]
+        },
+        {
+          "name": "Glass",
+          "version": "0.3.8",
+          "changes": [
+            {
+              "en": "Presets: save your own looks, pick them from a list and delete them, right above the preview.",
+              "es": "Presets: guarda tus propios looks, elígelos de una lista y bórralos, justo arriba de la vista previa."
+            }
+          ]
+        },
+        {
+          "name": "Movie",
+          "version": "0.2.8",
+          "changes": [
+            {
+              "en": "Presets: save your own looks, pick them from a list and delete them, right above the preview.",
+              "es": "Presets: guarda tus propios looks, elígelos de una lista y bórralos, justo arriba de la vista previa."
+            }
+          ]
+        },
+        {
+          "name": "Lens FX",
+          "version": "0.1.5",
+          "changes": [
+            {
+              "en": "Presets: save your own looks, pick them from a list and delete them, right above the preview.",
+              "es": "Presets: guarda tus propios looks, elígelos de una lista y bórralos, justo arriba de la vista previa."
+            }
+          ]
+        },
+        {
+          "name": "Particles",
+          "version": "0.1.9",
+          "changes": [
+            {
+              "en": "Presets: save your own looks, pick them from a list and delete them, right above the preview.",
+              "es": "Presets: guarda tus propios looks, elígelos de una lista y bórralos, justo arriba de la vista previa."
+            }
+          ]
+        },
+        {
+          "name": "Palette",
+          "version": "0.1.6",
+          "changes": [
+            {
+              "en": "Presets: save your own looks, pick them from a list and delete them, right above the preview.",
+              "es": "Presets: guarda tus propios looks, elígelos de una lista y bórralos, justo arriba de la vista previa."
+            }
+          ]
+        },
+        {
+          "name": "License",
+          "version": "",
+          "changes": [
+            {
+              "en": "The license now says in full that the tools come with no warranty, and where to write for questions or for permissions it does not cover.",
+              "es": "La licencia ahora dice completo que las herramientas se entregan sin garantía, y a dónde escribir por dudas o por permisos que no cubre."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "PO Tools 0.1.15 · Smoother Hub",
       "date": "2026-12-25",

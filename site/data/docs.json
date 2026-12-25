@@ -93,6 +93,16 @@
           "en": "Each effect sits behind a Switch TOP: with Active off (or its amount at 0) the image passes straight through and the effect does not cook. The shaders are embedded in the .tox, so a tool works in any project without extra files.",
           "es": "Cada efecto está detrás de un Switch TOP: con Active apagado (o su cantidad en 0) la imagen pasa directo y el efecto no cocina. Los shaders van dentro del .tox, así que la herramienta funciona en cualquier proyecto sin archivos extra."
         }
+      },
+      {
+        "h": {
+          "en": "8 · Presets",
+          "es": "8 · Presets"
+        },
+        "p": {
+          "en": "Above the preview of DOF, Glass, Movie, Lens FX, Particles and Palette there is a preset row. Type a name and press Save to keep the look you have now; saving with the same name updates it. The < and > arrows go through your presets and the v button opens the list to pick one. Delete asks twice. Presets are small files in the PO_Tools/presets folder, next to your PO Tools library, so they work in every project and you can share them. Loading a preset does not change Active. Shots keeps its own scenes.",
+          "es": "Arriba de la vista previa de DOF, Glass, Movie, Lens FX, Particles y Palette hay una fila de presets. Escribe un nombre y presiona Save para guardar el look que tienes; si guardas con el mismo nombre, se actualiza. Las flechas < y > recorren tus presets y el botón v abre la lista para elegir uno. Delete pide dos clics. Los presets son archivos pequeños en la carpeta PO_Tools/presets, junto a tu librería PO Tools, así que sirven en todos tus proyectos y los puedes compartir. Cargar un preset no cambia Active. Shots guarda sus propias escenas."
+        }
       }
     ]
   },
