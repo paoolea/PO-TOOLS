@@ -681,16 +681,77 @@
   },
   "soon": [
     {
+      "id": "PO_Style",
+      "name": "Style",
+      "slug": "style",
+      "img": "v_style_riso",
+      "tag_en": "Turn your render into a drawing.",
+      "tag_es": "Convierte tu render en un dibujo.",
+      "desc_en": "One tool, twelve looks: comic, manga, pencil, engraving, blueprint, watercolor, grain, riso, pixel, neon and more. It reads the depth of your render, so the lines follow the shape.",
+      "desc_es": "Una herramienta, doce estéticas: cómic, manga, lápiz, grabado, plano, acuarela, granulado, riso, pixel, neón y más. Lee la profundidad de tu render, así las líneas siguen la forma.",
+      "stage_en": "Coming soon",
+      "stage_es": "Pronto",
+      "looks": [
+        {
+          "img": "v_style_riso",
+          "label_en": "Riso",
+          "label_es": "Riso"
+        },
+        {
+          "img": "v_style_blueprint",
+          "label_en": "Blueprint",
+          "label_es": "Plano"
+        },
+        {
+          "img": "v_style_lines",
+          "label_en": "Line art",
+          "label_es": "Solo línea"
+        },
+        {
+          "img": "v_style_manga",
+          "label_en": "Manga",
+          "label_es": "Manga"
+        },
+        {
+          "img": "v_style_grain",
+          "label_en": "Grain",
+          "label_es": "Granulado"
+        },
+        {
+          "img": "v_style_neon",
+          "label_en": "Neon",
+          "label_es": "Neón"
+        }
+      ]
+    },
+    {
       "id": "PO_Patterns",
       "name": "Patterns",
       "slug": "patterns",
       "img": "v_patterns",
       "tag_en": "Cut your image into pieces.",
       "tag_es": "Corta tu imagen en piezas.",
-      "desc_en": "A collage tool: strips, rings, grids, diamonds, hexagons, mirror mosaics and chevrons. Each piece shows the image shifted, zoomed, turned or mirrored, or a second image you connect. In the works.",
-      "desc_es": "Una herramienta de collage: franjas, anillos, grillas, rombos, hexágonos, mosaicos de espejos y chevrones. Cada pieza muestra la imagen corrida, con zoom, girada o en espejo, o una segunda imagen que conectes. En desarrollo.",
+      "desc_en": "A collage tool: strips, rings, grids, diamonds, hexagons, mirror mosaics and chevrons. Each piece shows the image shifted, zoomed, turned or mirrored, or a second image you connect.",
+      "desc_es": "Una herramienta de collage: franjas, anillos, grillas, rombos, hexágonos, mosaicos de espejos y chevrones. Cada pieza muestra la imagen corrida, con zoom, girada o en espejo, o una segunda imagen que conectes.",
       "stage_en": "Coming soon",
-      "stage_es": "Pronto"
+      "stage_es": "Pronto",
+      "looks": [
+        {
+          "img": "v_patterns",
+          "label_en": "Chevrons",
+          "label_es": "Chevrones"
+        },
+        {
+          "img": "v_patterns_strips",
+          "label_en": "Strips",
+          "label_es": "Franjas"
+        },
+        {
+          "img": "v_patterns_grid",
+          "label_en": "Grid",
+          "label_es": "Grilla"
+        }
+      ]
     }
   ]
 }

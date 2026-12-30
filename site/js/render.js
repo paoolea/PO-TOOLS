@@ -41,21 +41,27 @@
       return '<a href="' + PO.href('/tools/' + s + '/') + '" class="' + (s === cur ? 'on' : '') + '">' + PO.esc(x.name.toUpperCase()) + '<small>' + PO.esc(PO.t(x, 'stage')) + '</small></a>';
     }).join('');
   };
-  // herramienta que viene pronto (tools.json: soon): la misma fila, sin página propia ni botones
-  R.soonRow = function (t) {
-    return '<article class="trow soon">' +
-      '<div class="info">' +
-        '<div class="num"><b>' + t.num + '</b><span class="vline"></span></div>' +
-        '<h3>' + PO.esc(t.name) + ' <span class="tag soon">' + L('Soon', 'Pronto') + '</span></h3>' +
-        '<p>' + PO.esc(PO.t(t, 'tag')) + ' ' + PO.esc(PO.t(t, 'desc')) + '</p>' +
-        '<div class="stagel mono dim">↳ ' + PO.esc(PO.t(t, 'stage')) + '</div>' +
-        '<div class="more"></div>' +
-      '</div>' +
-      '<div class="media clip"><img class="a" src="' + PO.img(t.img, true) + '" alt="' + PO.esc(t.name + ' · ' + PO.t(t, 'tag')) + '" loading="lazy">' +
-        '<span class="lab"><span class="al">' + L('Soon', 'Pronto') + '</span></span></div>' +
-    '</article>';
+  // herramientas que vienen (tools.json: soon): galería de la página /soon/. Sin número, página propia ni botones
+  R.soonGal = function (D) {
+    return (D.soon || []).map(function (t) {
+      var looks = (t.looks || []).map(function (k) {
+        return '<figure><img src="' + PO.img(k.img, true) + '" alt="' + PO.esc(t.name + ' · ' + PO.t(k, 'label')) + '" width="800" height="450" loading="lazy">' +
+          '<figcaption>' + PO.esc(PO.t(k, 'label')) + '</figcaption></figure>';
+      }).join('');
+      return '<article class="lgal n' + (t.looks || []).length + '" id="' + PO.esc(t.slug) + '">' +
+        '<div class="info"><h2>' + PO.esc(t.name) + ' <span class="tag soon">' + L('Soon', 'Pronto') + '</span></h2>' +
+        '<p class="lead">' + PO.esc(PO.t(t, 'tag')) + '</p><p>' + PO.esc(PO.t(t, 'desc')) + '</p></div>' +
+        '<div class="strip">' + looks + '</div>' +
+      '</article>';
+    }).join('');
   };
-  R.toolRows = function (D) { return D.tools.map(R.toolRow).join('') + (D.soon || []).map(R.soonRow).join(''); };
+  // al final de la lista de Tools: una línea que lleva a /soon/
+  R.soonLink = function (D) {
+    if (!(D.soon || []).length) return '';
+    return '<a class="soonlink" href="' + PO.href('/soon/') + '"><b>' + L('What’s next', 'Lo que viene') + '</b>' +
+      '<span>' + D.soon.map(function (t) { return PO.esc(t.name); }).join(' · ') + '</span><i>→</i></a>';
+  };
+  R.toolRows = function (D) { return D.tools.map(R.toolRow).join('') + R.soonLink(D); };
   R.tierList = function (D) {
     return D.tools.map(function (t) {
       return '<li><a href="' + PO.href('/tools/' + t.slug + '/') + '">' + PO.esc(t.name) + '</a><span class="' + (t.tier === 'free' ? 'acc' : '') + '" style="' + (t.tier === 'free' ? '' : 'color:var(--lil)') + '">' + (t.tier === 'free' ? 'Free' : PO.esc(R.tierOf(t)) + '+') + '</span></li>';
@@ -270,7 +276,6 @@
       if (t.tier !== 'free' && need[t.id]) t.min_tier = need[t.id];   // el manifiesto manda; si no, vale tools.json
       t.version = ver[t.id] || (t.id === 'PO_Bar' && m ? String(m.release || '').replace(/^v/, '') : '');
     });
-    (d.soon || []).forEach(function (t, i) { t.num = ('0' + (d.tools.length + i + 1)).slice(-2); });   // siguen la numeración
     d.release = m ? m.release : '';
     return d;
   };
