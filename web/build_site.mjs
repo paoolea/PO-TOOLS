@@ -213,6 +213,13 @@ function faq(tpl, lang) {
   return out;
 }
 
+// inicio: línea chica "+ 02 soon →" bajo "08 tools · 04 free"; el número sale de tools.json (soon). Sin herramientas en camino, no aparece
+function soonMini() {
+  const n = (DATA.soon || []).length;
+  if (!n) return '';
+  return `<div><a class="soonmini" href="/soon/"><b>+ ${('0' + n).slice(-2)}</b> <span class="en">soon</span><span class="es">pronto</span> →</a></div>`;
+}
+
 for (const lang of LANGS) {
   PO.lang = lang;
   const X = TXT[lang];
@@ -227,7 +234,7 @@ for (const lang of LANGS) {
       { '@type': 'ItemList', name: 'PO Tools', itemListElement: DATA.tools.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: pname(t), url: url(lang, `/tools/${t.slug}/`) })) },
       { '@type': 'FAQPage', inLanguage: lang, mainEntity: faq(T.index, lang) }
     ]
-  }, { '<!--@MINIPIPE-->': PO.R.miniPipe(DATA, ''), '<!--@TIERS-->': PO.R.tierList(DATA) }));
+  }, { '<!--@MINIPIPE-->': PO.R.miniPipe(DATA, ''), '<!--@TIERS-->': PO.R.tierList(DATA), '<!--@SOONMINI-->': soonMini() }));
 
   // lista de herramientas
   if (lang === 'en') pages.push('/tools/');

@@ -128,6 +128,9 @@ body.es .en, body:not(.es) .es { display: none !important; }
 .hero-grid .coords { grid-column: span 5; text-align: right; }
 .coords .big { font: 300 clamp(40px, 6vw, 96px)/.9 var(--disp); letter-spacing: -.04em; color: transparent; -webkit-text-stroke: 1px var(--dim); }
 .coords .big b { font-weight: 300; color: var(--txt); -webkit-text-stroke: 0; }
+.coords .soonmini { display: inline-flex; gap: 8px; align-items: baseline; margin-top: 18px; font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--dim); transition: color .2s; }
+.coords .soonmini b { color: var(--txt); font-weight: 500; }
+.coords .soonmini:hover { color: var(--acc); }
 @media (max-width: 900px) {
   .hero-grid .meta, .hero-grid .cta, .hero-grid .coords { grid-column: 1 / -1; text-align: left; }
   .hero h1 .ind { padding-left: .5em; }
